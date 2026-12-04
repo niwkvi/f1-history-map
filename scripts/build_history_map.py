@@ -1,0 +1,604 @@
+"""Build docs/f1_history_data.js for the interactive F1 history map.
+
+Every fact comes from downloaded files, nothing is typed in by hand:
+
+* F1DB (https://github.com/f1db/f1db, CC BY 4.0) in data/f1db/ — results, drivers,
+  constructors, team chronology (lineage), engines, countries, standings, numbers.
+* Wikipedia in data/wiki/ — "List of Formula One fatalities" and the articles of
+  "Category:Formula One controversies" (intro text and links).
+
+Reviewed historical notes, nickname origins, and team bases live in sources/.
+
+    python scripts/build_history_map.py
+"""
+
+import argparse
+import html
+import json
+import re
+import urllib.parse
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+F1DB = ROOT / "data" / "f1db"
+WIKI = ROOT / "data" / "wiki"
+SITE = ROOT / "docs"
+SOURCES = ROOT / "sources"
+OUT = SITE / "f1_history_data.js"
+
+
+def t(name):
+    return pd.read_csv(F1DB / f"f1db-{name}.csv", keep_default_na=True, low_memory=False)
+
+
+# Livery colours, for drawing only (keyed by F1DB constructor id).
+COLORS = {
+    "ferrari": "#e8002d", "mclaren": "#ff8000", "williams": "#1868db", "tyrrell": "#1f4e9c", "bar": "#b8bcc4",
+    "honda": "#d9d9d9", "brawn": "#c8e600", "mercedes": "#00d2be", "stewart": "#dcdcdc", "jaguar": "#0d6b3f",
+    "red-bull": "#3671c6", "minardi": "#e8b800", "toro-rosso": "#1e41a8", "alphatauri": "#4e7c9b", "rb": "#6692ff",
+    "racing-bulls": "#6692ff", "jordan": "#f2d200", "midland": "#c0392b", "spyker": "#ff6a00",
+    "force-india": "#ff5f0f", "racing-point": "#f596c8", "aston-martin": "#229971", "toleman": "#2a4fa2",
+    "benetton": "#00a651", "renault": "#ffd800", "lotus-f1": "#b8962e", "alpine": "#2293d1", "sauber": "#2f6fe0",
+    "bmw-sauber": "#8fb1e3", "alfa-romeo": "#a4161a", "kick-sauber": "#52e252", "audi": "#bb0a30", "haas": "#b6babd",
+    "cadillac": "#7d8a96", "lotus": "#0a6b3d", "brabham": "#2e57b8", "ligier": "#2b6bd6", "prost": "#1d3fae",
+    "arrows": "#f38b00", "footwork": "#c9ced6", "march": "#ff6b35", "leyton-house": "#4fd1c5", "cooper": "#0b5a2b",
+    "matra": "#1d57b8", "brm": "#3d7a52", "maserati": "#8b1a1a", "vanwall": "#0c5c3c", "shadow": "#5a5a5a",
+    "surtees": "#c7c7c7", "hesketh": "#d4d4d4", "wolf": "#1d2b5e", "wolf-williams": "#1d2b5e",
+    "iso-marlboro": "#c8102e", "frank-williams-racing-cars": "#5b7bb5", "politoys": "#5b7bb5",
+    "fittipaldi": "#e8c100", "ensign": "#c23b22", "penske": "#2a5caa", "osella": "#3d3d8f", "fondmetal": "#5b5ba8",
+    "zakspeed": "#e30613", "larrousse": "#00a0e3", "dallara": "#cc2222", "toyota": "#cc0000", "super-aguri": "#e60012",
+    "hrt": "#b39b5e", "virgin": "#c8102e", "marussia": "#7b1113", "manor": "#3e6fb0", "lotus-racing": "#006a43",
+    "caterham": "#0b6e3c", "talbot-lago": "#1f4fa0", "gordini": "#2a62c9", "simca": "#2a62c9", "porsche": "#a8a8a8",
+    "lancia": "#b3262e", "eagle": "#1e3f8c", "lola": "#c8352a", "connaught": "#2f6b3a", "hwm": "#3a7a4a",
+    "era": "#2b6e44", "theodore": "#a83232", "ats": "#d8b400", "hill": "#e8e8e8", "spirit": "#d9d9d9", "ram": "#e9e9e9",
+    "ags": "#2b4f9e", "coloni": "#e6c200", "eurobrun": "#d8d8d8", "rial": "#2a5db0", "onyx": "#1aa7e0", "life": "#cc2222",
+    "lambo": "#d8d8d8", "pacific": "#2a8fd6", "simtek": "#6f4aa8", "forti": "#f0d000", "andrea-moda": "#555555",
+    "de-tomaso": "#c8102e", "kurtis-kraft": "#9a7b4f",
+}
+ENGINE_COLORS = {
+    "ferrari": "#e8002d", "mercedes": "#00d2be", "renault": "#ffd800", "honda": "#f2f2f2", "honda-rbpt": "#3671c6",
+    "rbpt": "#3671c6", "red-bull-ford": "#3671c6", "ford": "#2b6fd6", "cosworth": "#2b6fd6", "bmw": "#7fb2ff",
+    "tag": "#b0b0b0", "porsche": "#b0b0b0", "climax": "#2fa36b", "brm": "#3d7a52", "maserati": "#8b1a1a",
+    "alfa-romeo": "#a4161a", "matra": "#1d57b8", "repco": "#c49a2c", "toyota": "#cc0000", "peugeot": "#6e7fa8",
+    "yamaha": "#5a3fd1", "judd": "#8a6d3b", "hart": "#9e9e9e", "lamborghini": "#d9a400", "mugen-honda": "#f2f2f2",
+    "audi": "#bb0a30", "petronas": "#00a19c", "ilmor": "#00a3a3", "supertec": "#e0c040", "mecachrome": "#e0c040",
+    "playlife": "#e0c040", "megatron": "#7fb2ff", "weslake": "#5b8fd6", "offenhauser": "#9a7b4f", "tag-heuer": "#ffd800",
+}
+
+TYRE_COLORS = {"goodyear": "#1d4fa0", "firestone": "#d62828", "michelin": "#16a3d9", "bridgestone": "#5a5a5a",
+               "pirelli": "#f2c500", "dunlop": "#e07b00", "avon": "#5b9a3a", "englebert": "#8a6d3b", "continental": "#ff8c00"}
+
+CONTROVERSY_WORDS = re.compile(
+    r"controvers|disqualif|boycott|protest|penalt|banned|\bban\b|scandal|accus|team order|fine[ds]? |illegal|"
+    r"exclu|cheat|espionage|collid|collision|crash|withdr|dispute|appeal|stewards|legal|investigat|fatal|died|killed|"
+    r"injur|criticis|deliberate|safety car|tyre|outcry|forfeit|spygate|crashgate", re.I)
+MAJOR = re.compile(r"controvers|dispute|war\b|protests|allegation|death of|scandal", re.I)
+NOT_EVENTS = {"Formula 1 97", "Caterham F1"}
+GENERIC = re.compile(r"^[A-Z][A-Za-z ]+ Grand Prix$")
+
+
+def sentences(text):
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'(])", text.replace("\n", " ")) if s.strip()]
+
+
+def wiki_controversies(reviewed):
+    cat = json.loads((WIKI / "controversies_cat.json").read_text())["query"]["categorymembers"]
+    ext = json.loads((WIKI / "controversies_extracts.json").read_text())
+    out = []
+    for m in cat:
+        title = m["title"]
+        if GENERIC.match(title) or title in NOT_EVENTS:  # series pages, a video game, a team page
+            continue
+        e = ext.get(title) or {}
+        text = e.get("extract", "")
+        my = re.match(r"(\d{4}) ", title)
+        years = [int(y) for y in re.findall(r"\b(19[5-9]\d|20[0-2]\d)\b", text)]
+        year = int(my.group(1)) if my else (years[0] if years else None)
+        if year is None:
+            continue
+        ss = sentences(text)
+        hot = [s for s in ss if CONTROVERSY_WORDS.search(s)]
+        if not hot:  # intro never describes an incident: a car or race page without the story
+            continue
+        summary = " ".join(hot[:3])
+        if len(summary) > 700:
+            summary = summary[:697].rsplit(" ", 1)[0] + "…"
+        major = bool(MAJOR.search(title))
+        out.append({"y": year, "t": title, "s": summary, "u": e.get("url"), "k": "controversy", "major": major})
+    events = {event["t"]: event for event in out}
+    for event in reviewed:
+        events[event["t"]] = {**event, "k": "controversy"}
+    return list(events.values())
+
+
+def wiki_fatalities():
+    page = json.loads((WIKI / "fatalities.json").read_text())["parse"]["text"]
+    tables = re.findall(r'<table class="wikitable.*?</table>', page, re.S)
+
+    def txt(c):
+        c = re.sub(r"<sup.*?</sup>", "", c, flags=re.S)
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c))).strip()
+
+    out = []
+    for tb in tables:
+        rows = re.findall(r"<tr.*?</tr>", tb, re.S)
+        head = [txt(c) for c in re.findall(r"<t[hd].*?</t[hd]>", rows[0], re.S)]
+        if head[:2] != ["Driver", "Date of accident"]:
+            continue
+        for r in rows[1:]:
+            cells = dict(zip(head, [txt(c) for c in re.findall(r"<t[hd].*?</t[hd]>", r, re.S)]))
+            date = pd.to_datetime(cells["Date of accident"], errors="coerce")
+            if pd.isna(date):
+                continue
+            ev = cells.get("Event", "")
+            raw = dict(zip(head, re.findall(r"<t[hd].*?</t[hd]>", r, re.S))).get("Event", "")
+            kind = "test" if "‡" in raw else ("non-championship" if "†" in raw else "championship")
+            name = re.sub(r"\s*\(.*?\)\s*", "", cells["Driver"]).strip()
+            rawc = dict(zip(head, re.findall(r"<t[hd].*?</t[hd]>", r, re.S)))
+
+            def link(col):  # the cell's first article link, as a full Wikipedia URL
+                m = re.search(r'href="(/wiki/[^"#]+)"', rawc.get(col, ""))
+                return "https://en.wikipedia.org" + html.unescape(m.group(1)) if m and ":" not in m.group(1)[6:] else None
+            out.append({
+                "y": int(date.year), "date": date.strftime("%Y-%m-%d"), "name": name,
+                "event": ev.strip("†‡# "), "circuit": cells.get("Circuit", ""), "car": cells.get("Car", ""),
+                "session": cells.get("Session", ""), "age": cells.get("Age", ""), "kind": kind,
+                "du": link("Driver"), "eu": link("Event"),
+            })
+    return out
+
+
+def cell_grid(table):
+    """Expand a wikitable (rowspan/colspan) into a list of text rows."""
+    rows, carry = [], {}
+    for tr in re.findall(r"<tr.*?</tr>", table, re.S):
+        out, col = [], 0
+        cells = re.findall(r"<(t[hd])([^>]*)>(.*?)</t[hd]>", tr, re.S)
+        it = iter(cells)
+        while True:
+            while col in carry:
+                txt, left = carry[col]
+                out.append(txt)
+                carry[col] = (txt, left - 1)
+                if left - 1 == 0:
+                    del carry[col]
+                col += 1
+            c = next(it, None)
+            if c is None:
+                break
+            _, attrs, body = c
+            txt = clean(body)
+            rs = int((re.search(r'rowspan="?(\d+)', attrs) or [0, 1])[1])
+            cs = int((re.search(r'colspan="?(\d+)', attrs) or [0, 1])[1])
+            for _ in range(cs):
+                out.append(txt)
+                if rs > 1:
+                    carry[col] = (txt, rs - 1)
+                col += 1
+        rows.append(out)
+    return rows
+
+
+def clean(c):
+    c = re.sub(r"<sup.*?</sup>|<style.*?</style>", "", c, flags=re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c))).strip()
+
+
+def wiki_eras():
+    page = json.loads((WIKI / "history.json").read_text())["parse"]
+    text, url = page["text"], "https://en.wikipedia.org/wiki/History_of_Formula_One"
+    out = []
+    for sec in page["sections"]:
+        m = re.search(r"\((\d{4})(?:–(\d{4}))?\)$", sec["line"])
+        if sec["toclevel"] != 2 or not m:
+            continue
+        y0, y1 = int(m[1]), int(m[2] or m[1])
+        if y1 < 1950:
+            continue
+        name = clean(sec["line"])
+        # first paragraph after the heading
+        pos = text.find(f'id="{sec["anchor"]}"')
+        paras = [clean(p) for p in re.findall(r"<p>(.*?)</p>", text[pos:pos + 20000], re.S)] if pos >= 0 else []
+        first = sentences(next((p for p in paras if len(p) > 40), ""))[:2]
+        out.append({"y0": max(y0, 1950), "y1": y1, "t": re.sub(r"\s*\(\d{4}(–\d{4})?\)$", "", name),
+                    "s": " ".join(first), "u": url + "#" + urllib.parse.quote(sec["anchor"])})
+    return out
+
+
+def wiki_engine_eras(after):
+    """Engine-era sections of "Formula One engines" for seasons the history article does not cover yet."""
+    f = WIKI / "engines.json"
+    if not f.exists():
+        return []
+    page = json.loads(f.read_text())["parse"]
+    text, url = page["text"], "https://en.wikipedia.org/wiki/Formula_One_engines"
+    out = []
+    for sec in page["sections"]:
+        m = re.match(r"(\d{4})–(\d{4})$", sec["line"])
+        if not m or int(m[1]) <= after:
+            continue
+        pos = text.find(f'id="{sec["anchor"]}"')
+        paras = [clean(p) for p in re.findall(r"<p>(.*?)</p>", text[pos:pos + 20000], re.S)] if pos >= 0 else []
+        first = sentences(next((p for p in paras if len(p) > 40), ""))[:2]
+        out.append({"y0": int(m[1]), "y1": int(m[2]), "t": f"{m[1]}–{m[2]} power-unit regulations", "s": " ".join(first),
+                    "u": url + "#" + urllib.parse.quote(sec["anchor"])})
+    return out
+
+
+def wiki_season_regs(reviewed):
+    """'Regulation changes' of each season article: [{h: subsection, s: text}] per year."""
+    f = WIKI / "seasons_regs.json"
+    out = {}
+    seasons = json.loads(f.read_text()) if f.exists() else {}
+    for y, v in seasons.items():
+        if not v["html"]:
+            continue
+        parts = re.split(r"<h[2345][^>]*>(.*?)</h[2345]>", v["html"])
+        items = []
+        for i in range(1, len(parts), 2):
+            body = parts[i + 1]
+            txt = " ".join(clean(x) for x in re.findall(r"<p>(.*?)</p>|<li>(.*?)</li>", body, re.S) for x in x if x)
+            if len(txt) < 30:
+                continue
+            if len(txt) > 1500:
+                txt = txt[:1500].rsplit(". ", 1)[0] + ". …"
+            items.append({"h": clean(parts[i]), "s": txt})
+        if items:
+            out[y] = {"u": "https://en.wikipedia.org/wiki/" + v["page"] + "#Regulation_changes", "items": items}
+    for year, sections in reviewed.items():
+        season = out.setdefault(year, {"items": []})
+        items = {item["h"]: item for item in season["items"]}
+        for heading, note in sections.items():
+            items[heading] = {"h": heading, **note}
+        season["items"] = list(items.values())
+    return out
+
+
+def nickname_origins():
+    """Load reviewed names, explanations and direct source URLs."""
+    path = (SOURCES / "nickname_origins.json")
+    origins = json.loads(path.read_text(encoding="utf-8"))
+    result = {"d": {}, "c": {}}
+    for key, notes in origins.items():
+        kind, entity_id = key.split(":", 1)
+        result[kind][entity_id] = [[note["name"], note["source"], note["why"]] for note in notes]
+    return result
+
+
+def wiki_season_intros():
+    f = WIKI / "seasons_intro.json"
+    if not f.exists():
+        return {}
+    out = {}
+    for y, v in json.loads(f.read_text()).items():
+        ss = sentences(v.get("extract", ""))
+        txt = " ".join(ss[:6])
+        if len(txt) > 900:
+            txt = txt[:900].rsplit(". ", 1)[0] + "."
+        if txt:
+            out[y] = {"s": txt, "u": v.get("url")}
+    return out
+
+
+def wiki_points():
+    page = json.loads((WIKI / "points.json").read_text())["parse"]["text"]
+    table = re.findall(r'<table class="wikitable.*?</table>', page, re.S)[0]
+    grid = cell_grid(table)
+    head = grid[0]
+    out = []
+    for r in grid[1:]:
+        if not r or not re.match(r"\d{4}", r[0]):
+            continue
+        y = int(r[0][:4])
+        pts = [r[i] for i, h in enumerate(head) if re.match(r"\d+(st|nd|rd|th)$", h) and i < len(r)]
+        pts = [p for p in pts if p not in ("–", "")]
+        fl = r[head.index("Fastest lap")] if "Fastest lap" in head and head.index("Fastest lap") < len(r) else ""
+        item = {"y": y, "seasons": r[0], "pts": "-".join(re.sub(r"\s*\(.*?\)", "", p) for p in pts),
+                "fl": fl if fl not in ("–", "") else "",
+                "u": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"}
+        if out and out[-1]["seasons"] == item["seasons"]:
+            continue  # 1961: second row is the constructors' variant; keep the drivers' system
+        if out and out[-1]["pts"] == item["pts"] and out[-1]["fl"] == item["fl"]:
+            continue  # same system as before: not a change
+        out.append(item)
+    return out
+
+
+def main():
+    history_notes = json.loads((SOURCES / "history_notes.json").read_text(encoding="utf-8"))
+    races = t("races")
+    gp = t("grands-prix").set_index("id")
+    res = t("races-race-results")
+    spr = t("races-sprint-race-results")
+    drivers = t("drivers").set_index("id")
+    cons = t("constructors").set_index("id")
+    chron = t("constructors-chronology")
+    countries = t("countries").set_index("id")
+    emf = t("engine-manufacturers").set_index("id")
+    engines = t("engines").set_index("id")
+    see = t("seasons-entrants-engines")
+    sds = t("seasons-driver-standings")
+    scs = t("seasons-constructor-standings")
+    fam = t("drivers-family-relationships")
+
+    races["gpName"] = races.grandPrixId.map(gp["name"])
+    rinfo = races.set_index("id")[["date", "grandPrixId", "gpName"]]
+    res = res.join(rinfo, on="raceId")
+    res["indy"] = res.grandPrixId.eq("indianapolis")
+
+    def a2(cid):
+        return countries.alpha2Code.get(cid) if isinstance(cid, str) else None
+
+    # ---- lineages from F1DB chronology --------------------------------------
+    spans = defaultdict(list)  # constructorId -> [(y0, y1, lineageKey)]
+    for parent, g in chron.groupby("parentConstructorId"):
+        g = g.sort_values("positionDisplayOrder")
+        key = g.constructorId.iloc[-1]  # current / last identity names the lineage
+        for _, r in g.iterrows():
+            span = (int(r.yearFrom), int(r.yearTo) if pd.notna(r.yearTo) else 9999, key)
+            if span not in spans[r.constructorId]:
+                spans[r.constructorId].append(span)
+
+    indy_share = res.groupby("constructorId").indy.mean()
+    indy_only = set(indy_share[indy_share > 0.9].index)
+
+    def lineage(cid, year):
+        if cid in indy_only:
+            return "indy"
+        for y0, y1, key in spans.get(cid, []):
+            if y0 <= year <= y1:
+                return key
+        if cid in spans:  # same name, different era (e.g. Renault 1977-85)
+            first = min(s[0] for s in spans[cid])
+            return f"{cid}~early" if year < first else f"{cid}~late"
+        return cid
+
+    res["lin"] = [lineage(c, y) for c, y in zip(res.constructorId, res.year)]
+
+    # ---- drivers ------------------------------------------------------------
+    pj = SITE / "img" / "photos.json"
+    photos = json.loads(pj.read_text()) if pj.exists() else {}
+    photos = {k: v for k, v in photos.items() if (pj.parent / "d" / f"{k}.jpg").exists()}  # file -> attribution
+    used = sorted(res.driverId.unique())
+    didx = {d: i for i, d in enumerate(used)}
+    heads = json.loads((pj.parent / "headshots.json").read_text()) if (pj.parent / "headshots.json").exists() else {}
+    D = []
+    for d in used:
+        m = drivers.loc[d]
+        photo = photos.get(d, {})
+        D.append([
+            m["name"], m.abbreviation, a2(m.nationalityCountryId), a2(m.secondNationalityCountryId),
+            m.dateOfBirth if isinstance(m.dateOfBirth, str) else "",
+            m.dateOfDeath if isinstance(m.dateOfDeath, str) else "",
+            int(m.permanentNumber) if pd.notna(m.permanentNumber) else None,
+            m.placeOfBirth if isinstance(m.placeOfBirth, str) else "", d,
+            photo.get("file") or (1 if (pj.parent / "d" / f"{d}.jpg").exists() else None),
+            a2(m.countryOfBirthCountryId),
+            # official formula1.com portrait (in that season's team kit): the season it was taken
+            (heads.get(d) or {}).get("year") if (pj.parent / "d" / f"{d}.png").exists() else None,
+        ])
+        if photo.get("source") and photo.get("page"):
+            D[-1].append([photo["source"], photo["page"]])
+    family = defaultdict(list)
+    for _, r in fam.iterrows():
+        if r.parentDriverId in didx and r.driverId in didx:
+            family[didx[r.parentDriverId]].append([didx[r.driverId], r.type])
+
+    pos = defaultdict(dict)
+    for _, r in sds.iterrows():
+        if r.driverId in didx:
+            pos[didx[r.driverId]][int(r.year)] = [r.positionText, float(r.points)]
+
+    # ---- seasons ------------------------------------------------------------
+    eng_spec = see.join(engines[["capacity", "configuration", "aspiration"]], on="engineId")
+    eng_spec = eng_spec[~eng_spec.constructorId.isin(indy_only)]
+    asp_name = {"NATURALLY_ASPIRATED": "", "SUPERCHARGED": " supercharged", "TURBOCHARGED": " turbo",
+                "TURBOCHARGED_HYBRID": " turbo hybrid"}
+
+    Y = {}
+    done = races[races.id.isin(res.raceId)].groupby("year")["round"].max()
+    total = races.groupby("year")["round"].max()
+    for y in sorted(races.year.unique()):
+        y = int(y)
+        w = sds[(sds.year == y) & (sds.championshipWon == True)]  # noqa: E712
+        c = scs[(scs.year == y) & (scs.championshipWon == True)]  # noqa: E712
+        lead = sds[(sds.year == y) & (sds.positionNumber == 1)]
+        es = eng_spec[eng_spec.year == y].dropna(subset=["capacity"])
+        specs = Counter(f"{r.capacity:.1f} L {r.configuration}{asp_name.get(r.aspiration, '')}" for r in es.itertuples())
+        asp = Counter(r.aspiration for r in es.itertuples())
+        Y[y] = {
+            "wdc": didx.get(w.driverId.iloc[0]) if len(w) else None,
+            "leader": didx.get(lead.driverId.iloc[0]) if len(lead) else None,
+            "wcc": c.constructorId.iloc[0] if len(c) else None,
+            "wccEng": c.engineManufacturerId.iloc[0] if len(c) else None,
+            "wccLin": lineage(c.constructorId.iloc[0], y) if len(c) else None,
+            "done": int(done.get(y, 0)), "total": int(total[y]),
+            "spec": specs.most_common(1)[0][0] if specs else None,
+            "specs": specs.most_common(4),
+            "turbo": round((asp.get("TURBOCHARGED", 0) + asp.get("TURBOCHARGED_HYBRID", 0)) / max(1, sum(asp.values())), 2),
+        }
+
+    # ---- calendar (winners, poles, fastest laps) and full constructors' table ----
+    circ = t("circuits").set_index("id")
+    fl = t("races-fastest-laps")
+    fl1 = fl[fl.positionNumber == 1].groupby("raceId").driverId.first()
+    win = res[res.positionNumber == 1].groupby("raceId")
+    pole = res[res.polePosition == True].groupby("raceId").driverId.first()  # noqa: E712
+    ran = set(res.raceId)
+    for r in races.sort_values(["year", "round"]).itertuples():
+        y = int(r.year)
+        w = win.get_group(r.id) if r.id in win.groups else None
+        Y[y].setdefault("races", []).append([
+            int(r.round), r.gpName, a2(gp.countryId.get(r.grandPrixId)), r.date,
+            circ["name"].get(r.circuitId, ""),
+            [didx[d] for d in w.driverId] if w is not None else [],
+            list(dict.fromkeys(w.constructorId)) if w is not None else [],
+            didx.get(pole.get(r.id)), didx.get(fl1.get(r.id)), r.id in ran,
+        ])
+    for y, g in scs.groupby("year"):
+        Y[int(y)]["cs"] = [[r.constructorId, r.engineManufacturerId, r.positionText, float(r.points)]
+                           for r in g.sort_values("positionDisplayOrder").itertuples()]
+
+    # ---- lineage cells ------------------------------------------------------
+    sp = spr.groupby(["year", "driverId", "constructorId"]).points.sum()
+    res["win"] = res.positionNumber.eq(1)
+    res["pod"] = res.positionNumber.le(3)
+    lanes = {}
+    for (lin, y), g in res.groupby(["lin", "year"], sort=False):
+        y = int(y)
+        segs = []
+        for cid, gg in sorted(g.groupby("constructorId"), key=lambda kv: kv[1].date.min()):
+            em = gg.engineManufacturerId.value_counts()
+            tm = gg.tyreManufacturerId.value_counts()
+            segs.append([cid, [[e, int(n)] for e, n in em.items()], [[x, int(n)] for x, n in tm.items()]])
+        rows = []
+        for did, gg in g.groupby("driverId"):
+            nums = Counter(str(n) for n in gg.driverNumber.dropna())
+            pts = float(gg.points.fillna(0).sum()) + sum(sp.get((y, did, c), 0) for c in gg.constructorId.unique())
+            best = gg.positionNumber.min()
+            rows.append([
+                didx[did], len(gg), int(gg.win.sum()), int(gg.pod.sum()), round(pts, 1),
+                int(best) if pd.notna(best) else None, nums.most_common(1)[0][0] if nums else None,
+                gg.date.min(), gg.constructorId.value_counts().index[0],
+            ])
+        rows.sort(key=lambda r: (-r[1], -r[4], r[7]))
+        lanes.setdefault(lin, {})[y] = {"s": segs, "d": rows, "w": Y[y]["wcc"] in {s[0] for s in segs}}
+
+    # ---- seats: drivers of one entry who never raced in the same round share a car ----
+    sed = t("seasons-entrants-drivers")
+    sed = sed[sed.testDriver != True]  # noqa: E712
+    for (y, ent, cid), g in sed.groupby(["year", "entrantId", "constructorId"]):
+        lin = lineage(cid, int(y))
+        cell = lanes.get(lin, {}).get(int(y))
+        if not cell:
+            continue
+        present = {r[0] for r in cell["d"]}
+        drv = []
+        for r in g.itertuples():
+            if r.driverId in didx and didx[r.driverId] in present:
+                rounds = sorted(int(x) for x in str(r.rounds).split(";") if x.strip().isdigit())
+                if rounds:
+                    drv.append((rounds, didx[r.driverId], r.roundsText))
+        drv.sort(key=lambda x: (x[0][0], -len(x[0])))
+        seats = []
+        for rounds, d, txt in drv:
+            seat = next((st for st in seats if st[-1][0][-1] < rounds[0]), None)
+            if seat is None:
+                seats.append([(rounds, d, txt)])
+            else:
+                seat.append((rounds, d, txt))
+        cell.setdefault("st", []).extend([[[d, txt] for _, d, txt in seat] for seat in seats])
+    for cells in lanes.values():
+        for y, cell in cells.items():
+            st = cell.setdefault("st", [])
+            seated = {d for seat in st for d, _ in seat}
+            st.extend([[[r[0], ""]] for r in cell["d"] if r[0] not in seated])
+            starts = {r[0]: r[1] for r in cell["d"]}
+            st.sort(key=lambda seat: -sum(starts.get(d, 0) for d, _ in seat))
+
+    L = []
+    for lin, cells in lanes.items():
+        ys = sorted(cells)
+        base = lin.split("~")[0]
+        title = "Indianapolis 500 specials" if lin == "indy" else cons.loc[base, "name"]
+        if "~" in lin:
+            title = f"{title} ({ys[0]}–{ys[-1]})" if ys[0] != ys[-1] else f"{title} ({ys[0]})"
+        chain = []
+        for y in ys:
+            for s in cells[y]["s"]:
+                if not chain or chain[-1] != s[0]:
+                    if s[0] not in chain[-1:]:
+                        chain.append(s[0])
+        L.append({
+            "k": lin, "t": title, "y0": ys[0], "y1": ys[-1],
+            "n": int(sum(sum(r[1] for r in c["d"]) for c in cells.values())),
+            "chain": chain, "c": {str(y): cells[y] for y in ys},
+        })
+
+    # tyre suppliers: teams (lineages) per supplier per season
+    for y, g in res[~res.lin.eq("indy")].groupby("year"):
+        main_tyre = g.groupby("lin").tyreManufacturerId.agg(lambda s: s.value_counts().index[0] if s.notna().any() else None)
+        Y[int(y)]["tyres"] = [[k, int(v)] for k, v in main_tyre.value_counts().items()]
+    tmf = t("tyre-manufacturers").set_index("id")
+    T = {k: [tmf.loc[k, "name"], a2(tmf.loc[k, "countryId"]), TYRE_COLORS.get(k)] for k in res.tyreManufacturerId.dropna().unique()}
+
+    # per-driver race list for head-to-head: [year*100+round, finishing order, qualifying position, classified]
+    rr = res.sort_values(["year", "round"])
+    RR = defaultdict(list)
+    for r in rr.itertuples():
+        q = r.qualificationPositionNumber
+        RR[didx[r.driverId]] += [int(r.year) * 100 + int(r.round), int(r.positionDisplayOrder),
+                                 int(q) if pd.notna(q) else 0, 1 if pd.notna(r.positionNumber) else 0]
+    TOT = {}
+    for d in used:
+        m = drivers.loc[d]
+        TOT[didx[d]] = [int(m.totalPolePositions), int(m.totalFastestLaps), int(m.totalGrandSlams),
+                        int(m.totalDriverOfTheDay), int(m.totalRaceEntries), int(m.totalRaceStarts)]
+
+    bases = json.loads((SOURCES / "team_bases.json").read_text())
+    C = {}
+    used_c = set(res.constructorId)
+    for cid in used_c:
+        m = cons.loc[cid]
+        C[cid] = [m["name"], a2(m.countryId), m.fullName if isinstance(m.fullName, str) else m["name"], COLORS.get(cid),
+                  (2 if (SITE / "img" / "t" / f"{cid}-w.png").exists() else 1)
+                  if (SITE / "img" / "t" / f"{cid}.png").exists() else 0,
+                  (bases.get(cid) or {}).get("base")]
+    E = {}
+    for eid in set(res.engineManufacturerId.dropna()):
+        m = emf.loc[eid]
+        E[eid] = [m["name"], a2(m.countryId), ENGINE_COLORS.get(eid)]
+    CN = {r.alpha2Code: r.name for r in countries.itertuples() if isinstance(r.alpha2Code, str)}
+
+    # ---- events -------------------------------------------------------------
+    norm = lambda s: re.sub(r"[^a-z]", "", s.lower())  # noqa: E731
+    byname = {}
+    for d in used:
+        byname.setdefault(norm(drivers.loc[d, "name"]), d)
+        byname.setdefault(norm(drivers.loc[d, "fullName"]), d)
+    fat = wiki_fatalities()
+    years_of = res.groupby("driverId").year.agg(["min", "max"])
+    for f in fat:
+        d = byname.get(norm(f["name"]))
+        if d is None:  # same surname, raced in F1 within a year of the accident
+            sur = norm(f["name"].split()[-1])
+            cand = [x for x in used if norm(drivers.loc[x, "lastName"]) == sur
+                    and years_of.loc[x, "min"] - 1 <= f["y"] <= years_of.loc[x, "max"] + 1]
+            d = cand[0] if len(cand) == 1 else None
+        f["d"] = didx.get(d) if d else None
+    con = wiki_controversies(history_notes["events"])
+
+    last = races[races.id.isin(res.raceId)].sort_values("date").iloc[-1]
+    latest_number_rows = res.dropna(subset=["driverNumber"]).sort_values(
+        ["year", "round", "positionDisplayOrder"]
+    ).drop_duplicates("driverId", keep="last")
+    latest_numbers = {
+        didx[row.driverId]: [str(row.driverNumber), int(row.year)]
+        for row in latest_number_rows.itertuples()
+    }
+    out = {
+        "D": D, "C": C, "E": E, "T": T, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
+        "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
+        "fatal": fat, "contro": con, "eras": (eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), "points": wiki_points(),
+        "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
+        "meta": {
+            "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,
+            "f1db": (F1DB / "checksums_sha256.txt").exists() and "v2026.22.0",
+            "built": pd.Timestamp.now().strftime("%Y-%m-%d"),
+        },
+    }
+    OUT.write_text("window.F1=" + json.dumps(out, separators=(",", ":"), ensure_ascii=False, default=str) + ";\n")
+    print(f"wrote {OUT.name} ({OUT.stat().st_size / 1e6:.2f} MB): {len(D)} drivers, {len(L)} lanes, "
+          f"{len(fat)} fatalities ({sum(f['d'] is not None for f in fat)} matched), {len(con)} controversies")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
+    args = parser.parse_args()
+    F1DB = args.data_dir / "f1db"
+    WIKI = args.data_dir / "wiki"
+    main()

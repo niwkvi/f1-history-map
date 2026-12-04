@@ -1,0 +1,977 @@
+{
+  "afm": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:AFM.gif",
+    "page": "https://www.f1technical.net/f1db/teams/1",
+    "source": "F1Technical"
+  },
+  "ags": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:AGS.gif",
+    "page": "https://www.f1technical.net/f1db/teams/22",
+    "source": "F1Technical"
+  },
+  "alfa-romeo": {
+    "article": "Alfa Romeo in Formula One",
+    "author": "Alfa Romeo - Sauber Group",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Alfa Romeo F1 Team Stake Logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_F1_Team_Stake_Logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "alfa-special": {
+    "article": "Alfa Romeo in Formula One",
+    "author": "Alfa Romeo - Sauber Group",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Alfa Romeo F1 Team Stake Logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_F1_Team_Stake_Logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "alphatauri": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:scuderia-alpha-tauri.svg",
+    "page": "https://worldvectorlogo.com/logo/scuderia-alpha-tauri",
+    "source": "Worldvectorlogo"
+  },
+  "alpine": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026alpinelogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "alta": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Alta.gif",
+    "page": "https://www.f1technical.net/f1db/teams/55",
+    "source": "F1Technical"
+  },
+  "amon": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Amon.gif",
+    "page": "https://www.f1technical.net/f1db/teams/66",
+    "source": "F1Technical"
+  },
+  "andrea-moda": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Andrea_Moda.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Andrea_Moda.png",
+    "source": "Wikimedia Commons"
+  },
+  "arrows": {
+    "article": "Arrows Grand Prix International",
+    "author": "Arrows Grand Prix International",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Arrows Grand Prix logo.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png",
+    "source": "Wikimedia Commons"
+  },
+  "aston-martin": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026astonmartinlogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "ats": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:ATS%20%28I%29.gif",
+    "page": "https://www.f1technical.net/f1db/teams/14",
+    "source": "F1Technical"
+  },
+  "ats-wheels": {
+    "author": "The original uploader was Vici at Finnish Wikipedia.",
+    "changes": "Resized or converted to PNG",
+    "file": "File:ATS_logo.gif",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:ATS_logo.gif",
+    "source": "Wikimedia Commons"
+  },
+  "audi": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026audilogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "bar": {
+    "changes": "Resized or converted to PNG",
+    "file": "british-american-racing-logo-png_seeklogo-472061.png",
+    "page": "https://seeklogo.com/vector-logo/472061/british-american-racing",
+    "source": "Seeklogo"
+  },
+  "bellasi": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Bellasi.gif",
+    "page": "https://www.f1technical.net/f1db/teams/15",
+    "source": "F1Technical"
+  },
+  "benetton": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Benetton.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Benetton.png",
+    "source": "Wikimedia Commons"
+  },
+  "bmw": {
+    "author": "BMW",
+    "changes": "Resized or converted to PNG",
+    "file": "File:BMW.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW.svg",
+    "source": "Wikimedia Commons"
+  },
+  "bmw-sauber": {
+    "article": "BMW in Formula One",
+    "author": "BMW / Sauber Motorsport",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:BMW Sauber F1 Team logo.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_Sauber_F1_Team_logo.png",
+    "source": "Wikimedia Commons"
+  },
+  "boro": {
+    "article": "Boro (Formula One)",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Boro logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Boro_logo.png"
+  },
+  "brabham": {
+    "article": "Brabham",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Repco brabham logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Repco_brabham_logo.png"
+  },
+  "brawn": {
+    "article": "Brawn GP",
+    "author": "Brawn GP",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Brawn GP logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Brawn_GP_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "brm": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:logo-png.svg",
+    "page": "https://www.britishracingmotors.co.uk/about-brm/",
+    "source": "British Racing Motors"
+  },
+  "brp": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:BRP.gif",
+    "page": "https://www.f1technical.net/f1db/teams/20",
+    "source": "F1Technical"
+  },
+  "bugatti": {
+    "article": "Bugatti",
+    "author": "Bugatti",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Bugatti logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "cadillac": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026cadillaclogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "caterham": {
+    "article": "Caterham F1",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Caterham F1 Team logo.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Caterham_F1_Team_logo.svg"
+  },
+  "coloni": {
+    "author": "",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Coloni.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Coloni.png",
+    "source": "Wikimedia Commons"
+  },
+  "connaught": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Connaught.gif",
+    "page": "https://www.f1technical.net/f1db/teams/25",
+    "source": "F1Technical"
+  },
+  "connew": {
+    "changes": "Resized or converted to PNG",
+    "file": "yf3trr1743856057.png",
+    "page": "https://www.thesportsdb.com/team/151739-connew",
+    "source": "TheSportsDB"
+  },
+  "cooper": {
+    "author": "Unknown authorUnknown author",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Cooper_car_company.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooper_car_company.png",
+    "source": "Wikimedia Commons"
+  },
+  "dallara": {
+    "article": "Dallara",
+    "author": "™/®Dallara Automobili S.p.A.",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Dallara logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dallara_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "de-tomaso": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:de%20Tomaso.gif",
+    "page": "https://www.f1technical.net/f1db/teams/6",
+    "source": "F1Technical"
+  },
+  "eagle": {
+    "changes": "Resized or converted to PNG",
+    "file": "vullj01744538731.png",
+    "page": "https://www.thesportsdb.com/team/151885-all-american-racers",
+    "source": "TheSportsDB"
+  },
+  "eifelland": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Eifelland.gif",
+    "page": "https://www.f1technical.net/f1db/teams/32",
+    "source": "F1Technical"
+  },
+  "emw": {
+    "changes": "Resized or converted to PNG",
+    "file": "art9fp1744564939.png",
+    "page": "https://www.thesportsdb.com/team/151893-emw",
+    "source": "TheSportsDB"
+  },
+  "enb": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:ENB.gif",
+    "page": "https://www.f1technical.net/f1db/teams/36",
+    "source": "F1Technical"
+  },
+  "ensign": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Ensign.gif",
+    "page": "https://www.f1technical.net/f1db/teams/37",
+    "source": "F1Technical"
+  },
+  "era": {
+    "changes": "Resized or converted to PNG",
+    "file": "wd21tl1744274177.png",
+    "page": "https://www.thesportsdb.com/team/151845-era",
+    "source": "TheSportsDB"
+  },
+  "eurobrun": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Eurobrun.gif",
+    "page": "https://www.f1technical.net/f1db/teams/39",
+    "source": "F1Technical"
+  },
+  "ferguson": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Ferguson.gif",
+    "page": "https://www.f1technical.net/f1db/teams/40",
+    "source": "F1Technical"
+  },
+  "ferrari": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026ferrarilogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "fittipaldi": {
+    "changes": "Resized or converted to PNG",
+    "file": "ahiem21743705035.png",
+    "page": "https://www.thesportsdb.com/team/151711-fittipaldi-automotive",
+    "source": "TheSportsDB"
+  },
+  "fondmetal": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Fondmetal.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Fondmetal.png",
+    "source": "Wikimedia Commons"
+  },
+  "footwork": {
+    "article": "Footwork Arrows",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Footwork logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Footwork_logo.png"
+  },
+  "force-india": {
+    "author": "Robertay2536",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Force_India.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Force_India.svg",
+    "source": "Wikimedia Commons"
+  },
+  "forti": {
+    "article": "Forti",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Forti logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Forti_logo.png"
+  },
+  "frazer-nash": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Frazer-Nash.gif",
+    "page": "https://www.f1technical.net/f1db/teams/45",
+    "source": "F1Technical"
+  },
+  "gilby": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Gilby.gif",
+    "page": "https://www.f1technical.net/f1db/teams/48",
+    "source": "F1Technical"
+  },
+  "gordini": {
+    "article": "Gordini",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Logo of Gordini.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg"
+  },
+  "haas": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026haasf1teamlogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "hesketh": {
+    "author": "Unknown authorUnknown author",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Hesketh.gif",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hesketh.gif",
+    "source": "Wikimedia Commons"
+  },
+  "hill": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Hill.gif",
+    "page": "https://www.f1technical.net/f1db/teams/51",
+    "source": "F1Technical"
+  },
+  "honda": {
+    "article": "Honda in Formula One",
+    "author": "Unknown authorUnknown author",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Logo Honda F1 Racing.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_Honda_F1_Racing.svg",
+    "source": "Wikimedia Commons"
+  },
+  "hrt": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_HRT.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_HRT.png",
+    "source": "Wikimedia Commons"
+  },
+  "hwm": {
+    "changes": "Resized or converted to PNG",
+    "file": "hgbo361744381677.png",
+    "page": "https://www.thesportsdb.com/team/151860-hwm",
+    "source": "TheSportsDB"
+  },
+  "jaguar": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:jaguar.gif",
+    "page": "https://www.f1technical.net/f1db/teams/110",
+    "source": "F1Technical"
+  },
+  "jbw": {
+    "changes": "Resized or converted to PNG",
+    "file": "234s8b1744402445.png",
+    "page": "https://www.thesportsdb.com/team/151873-jbw",
+    "source": "TheSportsDB"
+  },
+  "jordan": {
+    "article": "Jordan Grand Prix",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Jordan Grand Prix logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Jordan_Grand_Prix_logo.png"
+  },
+  "kauhsen": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Kauhsen.gif",
+    "page": "https://www.f1technical.net/f1db/teams/57",
+    "source": "F1Technical"
+  },
+  "kick-sauber": {
+    "author": "KarlMarx1889",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Logo_of_Stake_F1_Team_Kick_Sauber.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Stake_F1_Team_Kick_Sauber.png",
+    "source": "Wikimedia Commons"
+  },
+  "kojima": {
+    "author": "Lispir",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Kojima_Engineering.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Kojima_Engineering.svg",
+    "source": "Wikimedia Commons"
+  },
+  "kurtis-kraft": {
+    "changes": "Resized or converted to PNG",
+    "file": "cqo7i91744215901.png",
+    "page": "https://www.thesportsdb.com/team/151802-kurtis-kraft",
+    "source": "TheSportsDB"
+  },
+  "larrousse": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini Free Logo Larrousse.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Larrousse.png",
+    "source": "Wikimedia Commons"
+  },
+  "lds": {
+    "article": "LDS (automobile)",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:LDS (car logo).png",
+    "license": "PD",
+    "page": "https://en.wikipedia.org/wiki/File:LDS_(car_logo).png"
+  },
+  "lec": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Lec.gif",
+    "page": "https://www.f1technical.net/f1db/teams/67",
+    "source": "F1Technical"
+  },
+  "leyton-house": {
+    "changes": "Resized or converted to PNG",
+    "file": "zm1n0r1751400140.png",
+    "page": "https://www.thesportsdb.com/team/151741-leyton-house-racing",
+    "source": "TheSportsDB"
+  },
+  "ligier": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Ligier.gif",
+    "page": "https://www.f1technical.net/f1db/teams/69",
+    "source": "F1Technical"
+  },
+  "lola": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Lola.gif",
+    "page": "https://www.f1technical.net/f1db/teams/70",
+    "source": "F1Technical"
+  },
+  "lotus": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Team-Lotus.png",
+    "page": "https://www.pikpng.com/pngvi/xoRxhi_lotus-f1-team-logo-png-transparent-team-lotus-f1-logo-png-clipart/",
+    "source": "PikPng"
+  },
+  "lotus-f1": {
+    "article": "Lotus F1",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Lotus F1 Team logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Lotus_F1_Team_logo.png"
+  },
+  "lotus-racing": {
+    "author": "Morio: File:Lotus T128 nose logo 2011 Malaysia.jpg",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Logo_Team_Lotus_T128.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_Team_Lotus_T128.jpg",
+    "source": "Wikimedia Commons"
+  },
+  "lyncar": {
+    "changes": "Resized or converted to PNG",
+    "file": "u6p8sr1743777797.png",
+    "page": "https://www.thesportsdb.com/team/151704-lyncar",
+    "source": "TheSportsDB"
+  },
+  "maki": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Maki.gif",
+    "page": "https://www.f1technical.net/f1db/teams/73",
+    "source": "F1Technical"
+  },
+  "manor": {
+    "article": "Manor Motorsport",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Manor Motorsport logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Manor_Motorsport_logo.png"
+  },
+  "march": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:March.gif",
+    "page": "https://www.f1technical.net/f1db/teams/74",
+    "source": "F1Technical"
+  },
+  "marussia": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Marussia.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Marussia.png",
+    "source": "Wikimedia Commons"
+  },
+  "maserati": {
+    "article": "Maserati",
+    "author": "Maserati",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Maserati logo 2.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Maserati_logo_2.svg",
+    "source": "Wikimedia Commons"
+  },
+  "matra": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Matra.gif",
+    "page": "https://www.f1technical.net/f1db/teams/78",
+    "source": "F1Technical"
+  },
+  "mclaren": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026mclarenlogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "mercedes": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026mercedeslogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "midland": {
+    "article": "Midland F1 Racing",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Midland F1 Racing logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Midland_F1_Racing_logo.png"
+  },
+  "minardi": {
+    "article": "Minardi",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Minardi logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Minardi_logo.png"
+  },
+  "modena": {
+    "changes": "Resized or converted to PNG",
+    "file": "13wrxu1743676706.png",
+    "page": "https://www.thesportsdb.com/team/151688-modena-team-spa",
+    "source": "TheSportsDB"
+  },
+  "onyx": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Onyx.gif",
+    "page": "https://www.f1technical.net/f1db/teams/83",
+    "source": "F1Technical"
+  },
+  "osca": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:OSCA.gif",
+    "page": "https://www.f1technical.net/f1db/teams/84",
+    "source": "F1Technical"
+  },
+  "osella": {
+    "author": "Unknown authorUnknown author",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Osella.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Osella.svg",
+    "source": "Wikimedia Commons"
+  },
+  "pacific": {
+    "article": "Pacific Racing",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Pacific Racing logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Pacific_Racing_logo.png"
+  },
+  "parnelli": {
+    "changes": "Resized or converted to PNG",
+    "file": "14fm0e1743758975.png",
+    "page": "https://www.thesportsdb.com/team/151724-parnelli",
+    "source": "TheSportsDB"
+  },
+  "penske": {
+    "article": "Team Penske",
+    "author": "™/®Penske Racing, Inc",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Team Penske logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Team_Penske_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "porsche": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Porsche.gif",
+    "page": "https://www.f1technical.net/f1db/teams/90",
+    "source": "F1Technical"
+  },
+  "prost": {
+    "article": "Prost Grand Prix",
+    "author": "https://www.freepng.es/",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Prost Grand Prix Formula One Logo.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prost_Grand_Prix_Formula_One_Logo.png",
+    "source": "Wikimedia Commons"
+  },
+  "racing-bulls": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026racingbullslogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "racing-point": {
+    "article": "Racing Point F1 Team",
+    "author": "Racing Point UK Limited",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:BWT Racing Point Logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:BWT_Racing_Point_Logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "ram": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:RAM.gif",
+    "page": "https://www.f1technical.net/f1db/teams/92",
+    "source": "F1Technical"
+  },
+  "rb": {
+    "article": "Racing Bulls",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:VCARB F1 logo.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:VCARB_F1_logo.svg"
+  },
+  "rebaque": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Rebaque.gif",
+    "page": "https://www.f1technical.net/f1db/teams/93",
+    "source": "F1Technical"
+  },
+  "red-bull": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026redbullracinglogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "renault": {
+    "author": "Renault F1 Team",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Renault_F1_Team_logo_2019.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Renault_F1_Team_logo_2019.png",
+    "source": "Wikimedia Commons"
+  },
+  "rial": {
+    "changes": "Resized or converted to PNG",
+    "file": "2kzhkg1743677662.png",
+    "page": "https://www.thesportsdb.com/team/151693-rial-racing",
+    "source": "TheSportsDB"
+  },
+  "sauber": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Sauber.gif",
+    "page": "https://www.f1technical.net/f1db/teams/96",
+    "source": "F1Technical"
+  },
+  "scarab": {
+    "changes": "Resized or converted to PNG",
+    "file": "o8ttgw1744539387.png",
+    "page": "https://www.thesportsdb.com/team/151871-scarab",
+    "source": "TheSportsDB"
+  },
+  "shadow": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:uop-shadow.jpg",
+    "page": "https://www.f1technical.net/f1db/teams/100",
+    "source": "F1Technical"
+  },
+  "shannon": {
+    "changes": "Resized or converted to PNG",
+    "file": "5rkaqf1744484086.png",
+    "page": "https://www.thesportsdb.com/team/151877-shannon",
+    "source": "TheSportsDB"
+  },
+  "simca-gordini": {
+    "article": "Gordini",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Logo of Gordini.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg"
+  },
+  "simtek": {
+    "article": "Simtek",
+    "author": "This W3C-unspecified vector image was created with Inkscape by Lispir, dg and Masur as substantive assistance) .",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Simtek logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Simtek_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "spirit": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Spirit.gif",
+    "page": "https://www.f1technical.net/f1db/teams/103",
+    "source": "F1Technical"
+  },
+  "spyker": {
+    "article": "Spyker F1",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Spyker F1 Team logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Spyker_F1_Team_logo.png"
+  },
+  "stebro": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Stebro.gif",
+    "page": "https://www.f1technical.net/f1db/teams/104",
+    "source": "F1Technical"
+  },
+  "stewart": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Stewart.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Stewart.png",
+    "source": "Wikimedia Commons"
+  },
+  "super-aguri": {
+    "article": "Super Aguri F1",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:SuperAguri logo.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:SuperAguri_logo.svg"
+  },
+  "surtees": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Surtees.gif",
+    "page": "https://www.f1technical.net/f1db/teams/106",
+    "source": "F1Technical"
+  },
+  "talbot-lago": {
+    "article": "Talbot-Lago",
+    "author": "Unknown authorUnknown author",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Talbot brand logo 1954.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png",
+    "source": "Wikimedia Commons"
+  },
+  "tecno": {
+    "changes": "Resized or converted to PNG",
+    "file": "3eyl1a1743852025.png",
+    "page": "https://www.thesportsdb.com/team/151736-tecno",
+    "source": "TheSportsDB"
+  },
+  "theodore": {
+    "article": "Theodore Racing",
+    "author": "Cassio96",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Theodore logo.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Theodore_logo.png",
+    "source": "Wikimedia Commons"
+  },
+  "token": {
+    "article": "Token Racing",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Token F1 Logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Token_F1_Logo.png"
+  },
+  "toleman": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Toleman.gif",
+    "page": "https://www.f1technical.net/f1db/teams/5",
+    "source": "F1Technical"
+  },
+  "toro-rosso": {
+    "article": "Scuderia Toro Rosso",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Scuderia Toro Rosso logo.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg"
+  },
+  "toyota": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:toyota.gif",
+    "page": "https://www.f1technical.net/f1db/teams/111",
+    "source": "F1Technical"
+  },
+  "trojan": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Trojan.gif",
+    "page": "https://www.f1technical.net/f1db/teams/7",
+    "source": "F1Technical"
+  },
+  "tyrrell": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Tyrrell.gif",
+    "page": "https://www.f1technical.net/f1db/teams/109",
+    "source": "F1Technical"
+  },
+  "vanwall": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Vanwall.gif",
+    "page": "https://www.f1technical.net/f1db/teams/8",
+    "source": "F1Technical"
+  },
+  "venturi": {
+    "changes": "Resized or converted to PNG",
+    "file": "oedu0w1744539082.png",
+    "page": "https://www.thesportsdb.com/team/151887-venturi",
+    "source": "TheSportsDB"
+  },
+  "veritas": {
+    "article": "Veritas (automobile)",
+    "author": "PerOX",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Veritas logo.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Veritas_logo.png",
+    "source": "Wikimedia Commons"
+  },
+  "virgin": {
+    "article": "Virgin Racing",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Virgin Racing logo.png",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Virgin_Racing_logo.png"
+  },
+  "williams": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026williamslogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true
+  },
+  "wolf": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Wolf.gif",
+    "page": "https://www.f1technical.net/f1db/teams/11",
+    "source": "F1Technical"
+  },
+  "wolf-williams": {
+    "article": "Frank Williams (Formula One)",
+    "author": "Atlassian Williams F1 Team",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Atlassian Williams F1 Team logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlassian_Williams_F1_Team_logo.svg",
+    "source": "Wikimedia Commons"
+  },
+  "zakspeed": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Zakspeed.png",
+    "page": "https://seeklogo.com/vector-logo/155660/zakspeed",
+    "source": "Seeklogo"
+  }
+}

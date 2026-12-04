@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "y": 1982,
+      "t": "1982 San Marino Grand Prix",
+      "s": "Several teams boycotted Imola during the FISA–FOCA dispute. After both Renaults retired, the Ferraris of Didier Pironi and Gilles Villeneuve fought for the lead. Pironi passed Villeneuve on the last lap, angering his teammate, who believed Ferrari had asked them to hold position.",
+      "major": true,
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/prost-vs-senna-mansell-vs-piquet-and-more-f1s-fiercest-intra-team-driver.4tOtmPUbldfIvIvY4MmyCQ"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/1982_San_Marino_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1994,
+      "t": "1994 Australian Grand Prix",
+      "s": "Michael Schumacher arrived at the Adelaide finale one point ahead of Damon Hill. They collided as Hill attempted to pass, and both retired. Nigel Mansell won the race and Schumacher took his first drivers’ title by one point.",
+      "major": true,
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/1994_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2005,
+      "t": "2005 United States Grand Prix",
+      "s": "Michelin could not guarantee its tyres would be safe on Indianapolis’s banking after Ralf Schumacher crashed in practice. All 14 Michelin runners pulled into the pits after the formation lap. Only the six Bridgestone cars started, and Michael Schumacher won.",
+      "major": true,
+      "sources": [
+        [
+          "Formula 1 results",
+          "https://www.formula1.com/en/results/2005/races/779/united-states/race-result"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/2005_United_States_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2014,
+      "t": "2014 Australian Grand Prix",
+      "s": "Daniel Ricciardo finished second on his Red Bull debut, but the stewards disqualified him after finding that his car had repeatedly exceeded the 100 kg/h fuel-flow limit. Kevin Magnussen moved up to second and Jenson Button to third.",
+      "major": false,
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/from-infamous-title-deciders-to-home-race-heartbreaks-7-of-the-most-dramatic.3gUysRekRcxhLJ1MgzvFDZ"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/2014_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "t": "2021 Belgian Grand Prix",
+      "s": "Heavy rain at Spa prevented any green-flag racing. Max Verstappen was classified first and George Russell earned his first F1 podium in second. Half points were awarded under the rules then in force. The FIA reviewed the rules for shortened races afterward.",
+      "major": true,
+      "sources": [
+        [
+          "Formula 1 race report",
+          "https://www.formula1.com/en/latest/article/verstappen-takes-victory-in-severely-shortened-rain-affected-belgian-gp-as.4AqGhiKQfFaqr7KZjyDjPZ"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/2021_Belgian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "t": "2021 Abu Dhabi Grand Prix",
+      "s": "Race control let the five lapped cars between Lewis Hamilton and Max Verstappen pass the safety car before the final-lap restart. Verstappen overtook Hamilton to win the race and his first title. The FIA later found that human error caused the incomplete unlapping and that the safety car was withdrawn before the required additional lap. The results stood.",
+      "major": true,
+      "sources": [
+        [
+          "FIA review",
+          "https://www.fia.com/news/fia-announces-world-motor-sport-council-decisions-25"
+        ],
+        [
+          "Formula 1 Wiki",
+          "https://f1.fandom.com/wiki/2021_Abu_Dhabi_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2023,
+      "t": "2023 Las Vegas Grand Prix",
+      "s": "A loose drain cover damaged Carlos Sainz’s Ferrari early in first practice, which was abandoned. Ferrari had to replace the car’s energy store, triggering a ten-place grid penalty because he had already used his permitted allocation.",
+      "major": false,
+      "sources": [
+        [
+          "Formula 1 practice report",
+          "https://www.formula1.com/en/latest/article/what-the-teams-said-thursday-practice-in-las-vegas.2by0P03zUTFfMYDJpiPwYR.2by0P03zUTFfMYDJpiPwYR"
+        ]
+      ]
+    }
+  ],
+  "regulations": {
+    "2022": {
+      "Points system for shortened races": {
+        "s": "After the rain-shortened 2021 Belgian Grand Prix, the FIA adopted a graduated points scale for races suspended and unable to restart. The leader had to complete at least two laps without Safety Car or Virtual Safety Car intervention for points to be awarded. The points scale then depended on the percentage of the scheduled distance completed.",
+        "sources": [
+          [
+            "FIA sporting regulations",
+            "https://www.fia.com/sites/default/files/formula_1_-_sporting_regulations_-_2022_-_iss_4_-_2022-02-18.pdf#page=5"
+          ],
+          [
+            "Formula 1 Wiki",
+            "https://f1.fandom.com/wiki/2022_Formula_One_Season"
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 History Map</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script src="theme.js"></script>
+<header class="top">
+  <h1>F1 History Map</h1>
+  <span class="sub" id="sub">Loading data…</span>
+  <button id="theme" class="themeb" aria-label="Switch light / dark theme" data-tip="Light / dark theme"><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
+</header>
+<div class="tb">
+  <div class="tabs" role="group" aria-label="View">
+    <button id="v-teams" aria-pressed="true">Teams</button>
+    <button id="v-drivers" aria-pressed="false">Drivers</button>
+    <button id="v-seasons" aria-pressed="false">Seasons</button>
+    <button id="v-events" aria-pressed="false">Events</button>
+  </div>
+  <button id="help" class="helpb" data-tip="What every mark on the map means">Legend</button>
+  <span class="qwrap"><input type="search" id="q" placeholder="Find a driver…" aria-label="Find a driver" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="qres"><div id="qres" class="qres hide" role="listbox"></div></span>
+  <span class="qwrap"><input type="search" id="tq" placeholder="Find a team…" aria-label="Find a team" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="tqres"><div id="tqres" class="qres hide" role="listbox"></div></span>
+  <select id="cmode" aria-label="Colours" data-cap="Colour"><option value="livery">Livery of each name</option><option value="lineage">One per team lineage</option></select>
+  <span class="tv-only grp">
+    <select id="lab" aria-label="What the driver roundels show" data-cap="Show"><option value="photo">Photos</option><option value="code">Driver codes</option><option value="num">Car numbers</option></select>
+    <label class="ck" data-tip="Off: lines only for selected drivers and the selected team"><input type="checkbox" role="switch" id="lines" checked> All moves</label>
+    <label class="ck"><input type="checkbox" role="switch" id="small"> Minor teams</label>
+    <select id="tsort" aria-label="Team order, left to right" data-cap="Order"><option value="span">Longest history</option><option value="races">Most races</option><option value="wcc">Most constructors’ titles</option><option value="wdc">Most drivers’ titles</option><option value="wins">Most wins</option><option value="old">Oldest first</option><option value="new">Newest first</option><option value="az">A–Z</option></select>
+  </span>
+  <span class="dv-only grp hide">
+    <select id="from" aria-label="Which drivers" data-cap="Drivers"></select>
+    <select id="country" aria-label="Driver nationality" data-cap="Country"><option value="">All countries</option></select>
+    <select id="sort" aria-label="Driver order" data-cap="Order"><option value="recent">Most recent</option><option value="debut">Debut</option><option value="starts">Most starts</option><option value="titles">Most titles</option></select>
+    <label class="ck"><input type="checkbox" role="switch" id="champs"> Champions only</label>
+  </span>
+  <div class="tabs dec-nav" id="decs" role="group" aria-label="Jump to decade"></div>
+  <div class="pick" id="pick"></div>
+</div>
+<div class="legend hide" id="legend">
+  <span><i><svg width="24" height="22"><circle cx="13" cy="12" r="8" fill="none" stroke="#f2b705" stroke-width="3"/><circle cx="13" cy="12" r="5.5" fill="#888"/><circle cx="5" cy="5" r="4.5" fill="#f2b705"/><text x="5" y="7.6" text-anchor="middle" font-size="7" font-weight="900">★</text></svg></i>World Champion</span>
+  <span><i><svg width="44" height="16"><rect x="1.5" y="1.5" width="41" height="13" rx="3" fill="none" stroke="#f2b705" stroke-width="2.5"/><path d="M14 1.5H42.5V11H14l3-4.7z" fill="#f2b705"/><text x="29" y="9.4" text-anchor="middle" font-size="6.5" font-weight="900">◆ WCC</text></svg></i>Constructors' Champion</span>
+  <span><i><svg width="16" height="24"><circle cx="8" cy="6" r="5" fill="#888"/><path d="M8 11v5" stroke="#ff8a00" stroke-width="2.2"/><circle cx="8" cy="19" r="4" fill="#888"/></svg></i>mid-season seat swap</span>
+  <span><i><svg width="40" height="14"><rect x="1" y="1" width="38" height="12" rx="6" fill="#ff8a00"/><text x="20" y="10.5" text-anchor="middle" font-size="9" font-weight="700">→ name</text></svg></i>team renamed (orange bar at the top of the season it happened)</span>
+  <span><i><svg width="22" height="10"><path d="M1 5H21" stroke="#888" stroke-width="2" stroke-dasharray="4 3"/></svg></i>gap seasons</span>
+  <span><i><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="#16a3d9"/><text x="8" y="11.5" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">M</text></svg></i>tyre supplier (tyre-war seasons)</span>
+  <span>✝ fatal accident · ! controversy (red ring = major) · <b>pts</b> new points system · left strip = era</span>
+  <span>Click a driver to follow them · “⇆ Compare” in a driver’s card to compare side by side (up to 4)</span>
+</div>
+<main>
+  <div class="sc" id="tv"></div>
+  <div class="sc hide" id="dv"></div>
+  <div class="sc rail hide" id="ev"></div>
+  <div class="sc rail hide" id="sv"></div>
+  <nav id="yrail" class="hide" aria-label="Years: click or drag to move"></nav>
+  <div class="sc hide" id="qv"></div>
+  <aside id="panel" aria-live="polite"><button class="x" id="px" aria-label="Close">✕</button><div id="pc"></div></aside>
+</main>
+<div id="tip"></div>
+<div id="zoom" class="hide" role="dialog" aria-label="Enlarged image"></div>
+<script src="f1_history_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

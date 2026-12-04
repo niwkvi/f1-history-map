@@ -1,0 +1,937 @@
+{
+"adams": {
+"article": "Adams (constructor)",
+"url": "https://en.wikipedia.org/wiki/Adams_(constructor)",
+"base": null
+},
+"afm": {
+"article": "Alex von Falkenhausen Motorenbau",
+"url": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau",
+"base": "Munich, Germany"
+},
+"ags": {
+"article": "Automobiles Gonfaronnaises Sportives",
+"url": "https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives",
+"base": "Gonfaron, France"
+},
+"alfa-romeo": {
+"article": "Alfa Romeo in Formula One",
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+"base": "Milan, Italy; (1950–1951, 1979–1985); Hinwil, Zürich, Switzerland; (2019–2023)"
+},
+"alfa-special": {
+"article": "Alfa Romeo in Formula One",
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+"base": "Milan, Italy; (1950–1951, 1979–1985); Hinwil, Zürich, Switzerland; (2019–2023)"
+},
+"alphatauri": {
+"article": "Scuderia AlphaTauri",
+"url": "https://en.wikipedia.org/wiki/Scuderia_AlphaTauri",
+"base": "Faenza, Italy; Bicester, Oxfordshire, United Kingdom (Aerodynamics)"
+},
+"alpine": {
+"article": "Alpine F1 Team",
+"url": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+"base": "Enstone, Oxfordshire, England (Chassis design and assembly); Viry-Châtillon, France (Power unit; 2021–2025)"
+},
+"alta": {
+"article": "Alta Car and Engineering Company",
+"url": "https://en.wikipedia.org/wiki/Alta_Car_and_Engineering_Company",
+"base": null
+},
+"amon": {
+"article": "Chris Amon Racing",
+"url": "https://en.wikipedia.org/wiki/Chris_Amon_Racing",
+"base": "New Zealand"
+},
+"andrea-moda": {
+"article": "Andrea Moda Formula",
+"url": "https://en.wikipedia.org/wiki/Andrea_Moda_Formula",
+"base": "Civitanova Marche, Italy"
+},
+"apollon": {
+"article": "Apollon (Formula One)",
+"url": "https://en.wikipedia.org/wiki/Apollon_(Formula_One)",
+"base": null
+},
+"arrows": {
+"article": "Arrows Grand Prix International",
+"url": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International",
+"base": "Milton Keynes, United Kingdom; (1977–1996); Leafield, United Kingdom; (1997–2002)"
+},
+"arzani-volpini": {
+"article": "Arzani-Volpini",
+"url": "https://en.wikipedia.org/wiki/Arzani-Volpini",
+"base": "Italy"
+},
+"aston-butterworth": {
+"article": "Aston Butterworth",
+"url": "https://en.wikipedia.org/wiki/Aston_Butterworth",
+"base": "United Kingdom"
+},
+"aston-martin": {
+"article": "Aston Martin in Formula One",
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+"base": "Newport Pagnell, Buckinghamshire, England; (1959–1960); Silverstone, Northamptonshire, England; (2021–present)"
+},
+"ats-wheels": {
+"article": "ATS Wheels",
+"url": "https://en.wikipedia.org/wiki/ATS_Wheels",
+"base": "Germany"
+},
+"ats": {
+"article": "ATS Wheels",
+"url": "https://en.wikipedia.org/wiki/ATS_Wheels",
+"base": "Germany"
+},
+"audi": {
+"article": "Audi in Formula One",
+"url": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+"base": "Hinwil, Zurich, Switzerland; Bicester, Oxfordshire, United Kingdom, Neuburg an der Donau, Bavaria, Germany"
+},
+"balsa": {
+"article": "List of Formula One drivers",
+"url": "https://en.wikipedia.org/wiki/List_of_Formula_One_drivers",
+"base": null
+},
+"bar": {
+"article": "British American Racing",
+"url": "https://en.wikipedia.org/wiki/British_American_Racing",
+"base": "Brackley, Northamptonshire, United Kingdom"
+},
+"behra-porsche": {
+"article": "Behra-Porsche",
+"url": "https://en.wikipedia.org/wiki/Behra-Porsche",
+"base": "France"
+},
+"bellasi": {
+"article": "Bellasi",
+"url": "https://en.wikipedia.org/wiki/Bellasi",
+"base": null
+},
+"benetton": {
+"article": "Benetton Formula",
+"url": "https://en.wikipedia.org/wiki/Benetton_Formula",
+"base": "Witney, England, UK; (1986–1991); Enstone, England, UK; (1992–2001)"
+},
+"bmw-sauber": {
+"article": "BMW in Formula One",
+"url": "https://en.wikipedia.org/wiki/BMW_in_Formula_One",
+"base": "Hinwil, Switzerland; Munich, Germany"
+},
+"bmw": {
+"article": "BMW",
+"url": "https://en.wikipedia.org/wiki/BMW",
+"base": null
+},
+"boro": {
+"article": "Boro (Formula One)",
+"url": "https://en.wikipedia.org/wiki/Boro_(Formula_One)",
+"base": "Bovenkerk, Netherlands"
+},
+"brabham": {
+"article": "Brabham",
+"url": "https://en.wikipedia.org/wiki/Brabham",
+"base": "Weybridge, United Kingdom (1962–1977) ; Chessington, United Kingdom (1977–1989) ; Milton Keynes, United Kingdom (1990–1992)"
+},
+"brawn": {
+"article": "Brawn GP",
+"url": "https://en.wikipedia.org/wiki/Brawn_GP",
+"base": "Brackley, Northamptonshire, England"
+},
+"brm": {
+"article": "British Racing Motors",
+"url": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+"base": null
+},
+"bromme": {
+"article": "Bromme",
+"url": "https://en.wikipedia.org/wiki/Bromme",
+"base": null
+},
+"brp": {
+"article": "British Racing Partnership",
+"url": "https://en.wikipedia.org/wiki/British_Racing_Partnership",
+"base": "Tring, Hertfordshire, UK"
+},
+"bugatti": {
+"article": "Bugatti",
+"url": "https://en.wikipedia.org/wiki/Bugatti",
+"base": null
+},
+"cadillac": {
+"article": "Cadillac in Formula One",
+"url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+"base": "Fishers, Indiana, U.S.; Concord, North Carolina, U.S.; Warren, Michigan, U.S. ; Silverstone, England"
+},
+"caterham": {
+"article": "Caterham F1",
+"url": "https://en.wikipedia.org/wiki/Caterham_F1",
+"base": "Leafield Technical Centre; Leafield, Oxfordshire, United Kingdom"
+},
+"christensen": {
+"article": "Christensen (constructor)",
+"url": "https://en.wikipedia.org/wiki/Christensen_(constructor)",
+"base": null
+},
+"cisitalia": {
+"article": "Cisitalia",
+"url": "https://en.wikipedia.org/wiki/Cisitalia",
+"base": null
+},
+"coloni": {
+"article": "Scuderia Coloni",
+"url": "https://en.wikipedia.org/wiki/Scuderia_Coloni",
+"base": null
+},
+"connaught": {
+"article": "Connaught Engineering",
+"url": "https://en.wikipedia.org/wiki/Connaught_Engineering",
+"base": "Send, Surrey, United Kingdom"
+},
+"connew": {
+"article": "Connew",
+"url": "https://en.wikipedia.org/wiki/Connew",
+"base": "Chadwell Heath, UK"
+},
+"cooper": {
+"article": "Cooper Car Company",
+"url": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+"base": "Surbiton, Surrey, United Kingdom"
+},
+"dallara": {
+"article": "Dallara",
+"url": "https://en.wikipedia.org/wiki/Dallara",
+"base": null
+},
+"de-tomaso": {
+"article": "De Tomaso",
+"url": "https://en.wikipedia.org/wiki/De_Tomaso",
+"base": null
+},
+"deidt": {
+"article": "Emil Diedt",
+"url": "https://en.wikipedia.org/wiki/Emil_Diedt",
+"base": null
+},
+"del-roy": {
+"article": "Frank DelRoy",
+"url": "https://en.wikipedia.org/wiki/Frank_DelRoy",
+"base": null
+},
+"derrington-francis": {
+"article": "Derrington-Francis",
+"url": "https://en.wikipedia.org/wiki/Derrington-Francis",
+"base": "United Kingdom"
+},
+"dunn": {
+"article": "Dunn Engineering",
+"url": "https://en.wikipedia.org/wiki/Dunn_Engineering",
+"base": null
+},
+"eagle": {
+"article": "All American Racers",
+"url": "https://en.wikipedia.org/wiki/All_American_Racers",
+"base": "Rye, East Sussex, UK and Santa Ana, California, USA"
+},
+"eifelland": {
+"article": "Red Bull Racing",
+"url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+"base": "Milton Keynes, Buckinghamshire, England"
+},
+"elder": {
+"article": "Edgar Elder",
+"url": "https://en.wikipedia.org/wiki/Edgar_Elder",
+"base": null
+},
+"emeryson": {
+"article": "Emeryson",
+"url": "https://en.wikipedia.org/wiki/Emeryson",
+"base": null
+},
+"emw": {
+"article": "Eisenacher Motorenwerk",
+"url": "https://en.wikipedia.org/wiki/Eisenacher_Motorenwerk",
+"base": null
+},
+"enb": {
+"article": "Écurie Nationale Belge",
+"url": "https://en.wikipedia.org/wiki/%C3%89curie_Nationale_Belge",
+"base": null
+},
+"ensign": {
+"article": "Ensign Racing",
+"url": "https://en.wikipedia.org/wiki/Ensign_Racing",
+"base": "Lichfield, United Kingdom"
+},
+"epperly": {
+"article": "Epperly",
+"url": "https://en.wikipedia.org/wiki/Epperly",
+"base": null
+},
+"era": {
+"article": "English Racing Automobiles",
+"url": "https://en.wikipedia.org/wiki/English_Racing_Automobiles",
+"base": null
+},
+"eurobrun": {
+"article": "EuroBrun",
+"url": "https://en.wikipedia.org/wiki/EuroBrun",
+"base": "Senago, Milan, Italy"
+},
+"ewing": {
+"article": "Wayne Ewing",
+"url": "https://en.wikipedia.org/wiki/Wayne_Ewing",
+"base": null
+},
+"ferguson": {
+"article": "Ferguson Research",
+"url": "https://en.wikipedia.org/wiki/Ferguson_Research",
+"base": null
+},
+"ferrari": {
+"article": "Scuderia Ferrari",
+"url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+"base": "Maranello, Modena, Italy"
+},
+"first": {
+"article": "Cadillac in Formula One",
+"url": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+"base": "Fishers, Indiana, U.S.; Concord, North Carolina, U.S.; Warren, Michigan, U.S. ; Silverstone, England"
+},
+"fittipaldi": {
+"article": "Fittipaldi Automotive",
+"url": "https://en.wikipedia.org/wiki/Fittipaldi_Automotive",
+"base": "São Paulo, Brazil (1975–1977) and Reading, Berkshire, UK (1977–1982)"
+},
+"fondmetal": {
+"article": "Fondmetal",
+"url": "https://en.wikipedia.org/wiki/Fondmetal",
+"base": "Bergamo, Italy"
+},
+"footwork": {
+"article": "Footwork Arrows",
+"url": "https://en.wikipedia.org/wiki/Footwork_Arrows",
+"base": "Milton Keynes, United Kingdom"
+},
+"force-india": {
+"article": "Racing Point Force India",
+"url": "https://en.wikipedia.org/wiki/Racing_Point_Force_India",
+"base": "Silverstone, United Kingdom"
+},
+"forti": {
+"article": "Forti",
+"url": "https://en.wikipedia.org/wiki/Forti",
+"base": "Alessandria, Italy"
+},
+"frank-williams-racing-cars": {
+"article": "Frank Williams (Formula One)",
+"url": "https://en.wikipedia.org/wiki/Frank_Williams_(Formula_One)",
+"base": null
+},
+"frazer-nash": {
+"article": "Frazer Nash",
+"url": "https://en.wikipedia.org/wiki/Frazer_Nash",
+"base": null
+},
+"fry": {
+"article": "Fry (racing team)",
+"url": "https://en.wikipedia.org/wiki/Fry_(racing_team)",
+"base": null
+},
+"gilby": {
+"article": "Gilby",
+"url": "https://en.wikipedia.org/wiki/Gilby",
+"base": null
+},
+"gordini": {
+"article": "Gordini",
+"url": "https://en.wikipedia.org/wiki/Gordini",
+"base": null
+},
+"greifzu": {
+"article": "List of Formula One constructors",
+"url": "https://en.wikipedia.org/wiki/List_of_Formula_One_constructors",
+"base": null
+},
+"haas": {
+"article": "Haas F1 Team",
+"url": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+"base": "Kannapolis, North Carolina, U.S. (Main); Banbury, Oxfordshire, England (European); Maranello, Modena, Italy (Design Office)"
+},
+"hall": {
+"article": "Hall (constructor)",
+"url": "https://en.wikipedia.org/wiki/Hall_(constructor)",
+"base": null
+},
+"heck": {
+"article": "BMW in Formula One",
+"url": "https://en.wikipedia.org/wiki/BMW_in_Formula_One",
+"base": "Hinwil, Switzerland; Munich, Germany"
+},
+"hesketh": {
+"article": "Hesketh Racing",
+"url": "https://en.wikipedia.org/wiki/Hesketh_Racing",
+"base": "United Kingdom"
+},
+"hill": {
+"article": "Embassy Hill",
+"url": "https://en.wikipedia.org/wiki/Embassy_Hill",
+"base": "United Kingdom"
+},
+"honda": {
+"article": "Honda in Formula One",
+"url": "https://en.wikipedia.org/wiki/Honda_in_Formula_One",
+"base": null
+},
+"hrt": {
+"article": "HRT Formula 1 Team",
+"url": "https://en.wikipedia.org/wiki/HRT_Formula_1_Team",
+"base": "Madrid, Spain"
+},
+"hwm": {
+"article": "Hersham and Walton Motors",
+"url": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+"base": "Walton on Thames, UK"
+},
+"iso-marlboro": {
+"article": "Frank Williams Racing Cars",
+"url": "https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars",
+"base": null
+},
+"jaguar": {
+"article": "Jaguar Racing",
+"url": "https://en.wikipedia.org/wiki/Jaguar_Racing",
+"base": null
+},
+"jbw": {
+"article": "JBW",
+"url": "https://en.wikipedia.org/wiki/JBW",
+"base": null
+},
+"jordan": {
+"article": "Jordan Grand Prix",
+"url": "https://en.wikipedia.org/wiki/Jordan_Grand_Prix",
+"base": "Silverstone, Northamptonshire, England"
+},
+"kauhsen": {
+"article": "Kauhsen",
+"url": "https://en.wikipedia.org/wiki/Kauhsen",
+"base": "Eschweiler, Germany"
+},
+"kick-sauber": {
+"article": "Kick Sauber C44",
+"url": "https://en.wikipedia.org/wiki/Kick_Sauber_C44",
+"base": null
+},
+"klenk": {
+"article": "Klenk",
+"url": "https://en.wikipedia.org/wiki/Klenk",
+"base": "West Germany"
+},
+"kojima": {
+"article": "Kojima Engineering",
+"url": "https://en.wikipedia.org/wiki/Kojima_Engineering",
+"base": null
+},
+"krakau": {
+"article": "BMW in Formula One",
+"url": "https://en.wikipedia.org/wiki/BMW_in_Formula_One",
+"base": "Hinwil, Switzerland; Munich, Germany"
+},
+"kurtis-kraft": {
+"article": "Kurtis Kraft",
+"url": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+"base": null
+},
+"kuzma": {
+"article": "Eddie Kuzma",
+"url": "https://en.wikipedia.org/wiki/Eddie_Kuzma",
+"base": null
+},
+"lancia": {
+"article": "Lancia Corse HF",
+"url": "https://en.wikipedia.org/wiki/Lancia_Corse_HF",
+"base": "Turin, Italy"
+},
+"langley": {
+"article": "Langley (constructor)",
+"url": "https://en.wikipedia.org/wiki/Langley_(constructor)",
+"base": null
+},
+"larrousse": {
+"article": "Larrousse",
+"url": "https://en.wikipedia.org/wiki/Larrousse",
+"base": "Antony, Paris, France"
+},
+"lds": {
+"article": "LDS (automobile)",
+"url": "https://en.wikipedia.org/wiki/LDS_(automobile)",
+"base": "South Africa"
+},
+"lec": {
+"article": "LEC Refrigeration Racing",
+"url": "https://en.wikipedia.org/wiki/LEC_Refrigeration_Racing",
+"base": null
+},
+"lesovsky": {
+"article": "Lesovsky",
+"url": "https://en.wikipedia.org/wiki/Lesovsky",
+"base": null
+},
+"leyton-house": {
+"article": "Leyton House Racing",
+"url": "https://en.wikipedia.org/wiki/Leyton_House_Racing",
+"base": "Bicester, Oxfordshire, United Kingdom"
+},
+"life": {
+"article": "Life Racing Engines",
+"url": "https://en.wikipedia.org/wiki/Life_Racing_Engines",
+"base": "Formigine, Italy"
+},
+"ligier": {
+"article": "Ligier",
+"url": "https://en.wikipedia.org/wiki/Ligier",
+"base": null
+},
+"lola": {
+"article": "MasterCard Lola",
+"url": "https://en.wikipedia.org/wiki/MasterCard_Lola",
+"base": "Huntingdon, United Kingdom"
+},
+"lotus-f1": {
+"article": "Lotus F1",
+"url": "https://en.wikipedia.org/wiki/Lotus_F1",
+"base": "Enstone, Oxfordshire,; United Kingdom"
+},
+"lotus-racing": {
+"article": "Lotus Racing",
+"url": "https://en.wikipedia.org/wiki/Lotus_Racing",
+"base": null
+},
+"lotus": {
+"article": "Lotus Racing",
+"url": "https://en.wikipedia.org/wiki/Lotus_Racing",
+"base": null
+},
+"lyncar": {
+"article": "Lyncar",
+"url": "https://en.wikipedia.org/wiki/Lyncar",
+"base": null
+},
+"maki": {
+"article": "Maki Engineering",
+"url": "https://en.wikipedia.org/wiki/Maki_Engineering",
+"base": null
+},
+"manor": {
+"article": "Manor Motorsport",
+"url": "https://en.wikipedia.org/wiki/Manor_Motorsport",
+"base": null
+},
+"march": {
+"article": "March Engineering",
+"url": "https://en.wikipedia.org/wiki/March_Engineering",
+"base": "United Kingdom"
+},
+"marchese": {
+"article": "Carl Marchese",
+"url": "https://en.wikipedia.org/wiki/Carl_Marchese",
+"base": null
+},
+"martini": {
+"article": "Automobiles Martini",
+"url": "https://en.wikipedia.org/wiki/Automobiles_Martini",
+"base": "Magny-Cours, France"
+},
+"marussia": {
+"article": "Marussia F1",
+"url": "https://en.wikipedia.org/wiki/Marussia_F1",
+"base": "Banbury, Oxfordshire, United Kingdom; (2012–2014); Dinnington, South Yorkshire, United Kingdom; (2015)"
+},
+"maserati": {
+"article": "Maserati",
+"url": "https://en.wikipedia.org/wiki/Maserati",
+"base": null
+},
+"matra": {
+"article": "Matra",
+"url": "https://en.wikipedia.org/wiki/Matra",
+"base": null
+},
+"mcguire": {
+"article": "McGuire (Formula One)",
+"url": "https://en.wikipedia.org/wiki/McGuire_(Formula_One)",
+"base": null
+},
+"mclaren": {
+"article": "McLaren",
+"url": "https://en.wikipedia.org/wiki/McLaren",
+"base": "McLaren Technology Centre; Woking, Surrey, England"
+},
+"mercedes": {
+"article": "Mercedes-Benz in Formula One",
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+"base": "Stuttgart, Baden-Württemberg, Germany (1954–1955); Brackley, England (2010–present)"
+},
+"merzario": {
+"article": "Merzario",
+"url": "https://en.wikipedia.org/wiki/Merzario",
+"base": null
+},
+"meskowski": {
+"article": "Meskowski",
+"url": "https://en.wikipedia.org/wiki/Meskowski",
+"base": null
+},
+"midland": {
+"article": "Midland F1 Racing",
+"url": "https://en.wikipedia.org/wiki/Midland_F1_Racing",
+"base": "Silverstone, Northamptonshire, United Kingdom"
+},
+"minardi": {
+"article": "Minardi",
+"url": "https://en.wikipedia.org/wiki/Minardi",
+"base": "Faenza, Italy"
+},
+"modena": {
+"article": "Modena (racing team)",
+"url": "https://en.wikipedia.org/wiki/Modena_(racing_team)",
+"base": "Modena, Italy"
+},
+"moore": {
+"article": "Lou Moore",
+"url": "https://en.wikipedia.org/wiki/Lou_Moore",
+"base": null
+},
+"nacke": {
+"article": "BMW in Formula One",
+"url": "https://en.wikipedia.org/wiki/BMW_in_Formula_One",
+"base": "Hinwil, Switzerland; Munich, Germany"
+},
+"nichels": {
+"article": "Nichels",
+"url": "https://en.wikipedia.org/wiki/Nichels",
+"base": null
+},
+"olson": {
+"article": "Olson (constructor)",
+"url": "https://en.wikipedia.org/wiki/Olson_(constructor)",
+"base": null
+},
+"onyx": {
+"article": "Onyx Grand Prix",
+"url": "https://en.wikipedia.org/wiki/Onyx_Grand_Prix",
+"base": "Westergate House, West Sussex, United Kingdom"
+},
+"osca": {
+"article": "O.S.C.A.",
+"url": "https://en.wikipedia.org/wiki/O.S.C.A.",
+"base": null
+},
+"osella": {
+"article": "Osella",
+"url": "https://en.wikipedia.org/wiki/Osella",
+"base": "Verolengo, Italy"
+},
+"pacific": {
+"article": "Pacific Racing",
+"url": "https://en.wikipedia.org/wiki/Pacific_Racing",
+"base": "Thetford, United Kingdom"
+},
+"pankratz": {
+"article": "Pankratz",
+"url": "https://en.wikipedia.org/wiki/Pankratz",
+"base": null
+},
+"parnelli": {
+"article": "Vel's Parnelli Jones Racing",
+"url": "https://en.wikipedia.org/wiki/Vel%27s_Parnelli_Jones_Racing",
+"base": null
+},
+"pawl": {
+"article": "Pawl (constructor)",
+"url": "https://en.wikipedia.org/wiki/Pawl_(constructor)",
+"base": null
+},
+"penske": {
+"article": "Team Penske",
+"url": "https://en.wikipedia.org/wiki/Team_Penske",
+"base": "Mooresville, North Carolina"
+},
+"phillips": {
+"article": "Phillips (constructor)",
+"url": "https://en.wikipedia.org/wiki/Phillips_(constructor)",
+"base": null
+},
+"politoys": {
+"article": "Frank Williams Racing Cars",
+"url": "https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars",
+"base": null
+},
+"porsche": {
+"article": "Porsche in motorsport",
+"url": "https://en.wikipedia.org/wiki/Porsche_in_motorsport",
+"base": null
+},
+"prost": {
+"article": "Prost Grand Prix",
+"url": "https://en.wikipedia.org/wiki/Prost_Grand_Prix",
+"base": "Guyancourt, Yvelines, France"
+},
+"protos": {
+"article": "Protos (constructor)",
+"url": "https://en.wikipedia.org/wiki/Protos_(constructor)",
+"base": "United Kingdom"
+},
+"racing-bulls": {
+"article": "Racing Bulls",
+"url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+"base": "Faenza, Italy; Milton Keynes, Buckinghamshire, England"
+},
+"racing-point": {
+"article": "Racing Point F1 Team",
+"url": "https://en.wikipedia.org/wiki/Racing_Point_F1_Team",
+"base": "Silverstone, Northamptonshire, England, UK"
+},
+"rae": {
+"article": "Johnny Rae (motorsport)",
+"url": "https://en.wikipedia.org/wiki/Johnny_Rae_(motorsport)",
+"base": null
+},
+"ram": {
+"article": "RAM Racing",
+"url": "https://en.wikipedia.org/wiki/RAM_Racing",
+"base": "United Kingdom"
+},
+"rb": {
+"article": "Racing Bulls",
+"url": "https://en.wikipedia.org/wiki/Racing_Bulls",
+"base": "Faenza, Italy; Milton Keynes, Buckinghamshire, England"
+},
+"rebaque": {
+"article": "Rebaque",
+"url": "https://en.wikipedia.org/wiki/Rebaque",
+"base": "Leamington Spa, UK"
+},
+"red-bull": {
+"article": "Red Bull Racing",
+"url": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+"base": "Milton Keynes, Buckinghamshire, England"
+},
+"reif": {
+"article": "BMW in Formula One",
+"url": "https://en.wikipedia.org/wiki/BMW_in_Formula_One",
+"base": "Hinwil, Switzerland; Munich, Germany"
+},
+"renault": {
+"article": "Renault in Formula One",
+"url": "https://en.wikipedia.org/wiki/Renault_in_Formula_One",
+"base": "Viry-Châtillon, Essonne, France (1977–1985); Enstone, Oxfordshire, England, UK (2002–2011, 2016–2020)"
+},
+"rial": {
+"article": "Rial Racing",
+"url": "https://en.wikipedia.org/wiki/Rial_Racing",
+"base": "Fußgönheim, Rhineland-Palatinate, Germany"
+},
+"sauber": {
+"article": "Sauber Motorsport",
+"url": "https://en.wikipedia.org/wiki/Sauber_Motorsport",
+"base": null
+},
+"scarab": {
+"article": "Scarab (constructor)",
+"url": "https://en.wikipedia.org/wiki/Scarab_(constructor)",
+"base": null
+},
+"schroeder": {
+"article": "Gordon Schroeder",
+"url": "https://en.wikipedia.org/wiki/Gordon_Schroeder",
+"base": null
+},
+"scirocco": {
+"article": "Scirocco-Powell",
+"url": "https://en.wikipedia.org/wiki/Scirocco-Powell",
+"base": null
+},
+"shadow": {
+"article": "Shadow Racing Cars",
+"url": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars",
+"base": "Northampton, United Kingdom"
+},
+"shannon": {
+"article": "Shannon Racing Cars",
+"url": "https://en.wikipedia.org/wiki/Shannon_Racing_Cars",
+"base": "UK"
+},
+"sherman": {
+"article": "Roy Sherman",
+"url": "https://en.wikipedia.org/wiki/Roy_Sherman",
+"base": null
+},
+"simca-gordini": {
+"article": "Gordini",
+"url": "https://en.wikipedia.org/wiki/Gordini",
+"base": null
+},
+"simtek": {
+"article": "Simtek",
+"url": "https://en.wikipedia.org/wiki/Simtek",
+"base": "Banbury, Oxfordshire, United Kingdom"
+},
+"snowberger": {
+"article": "Russ Snowberger",
+"url": "https://en.wikipedia.org/wiki/Russ_Snowberger",
+"base": null
+},
+"spirit": {
+"article": "Spirit Racing",
+"url": "https://en.wikipedia.org/wiki/Spirit_Racing",
+"base": "Slough, Berkshire, United Kingdom"
+},
+"spyker": {
+"article": "Spyker F1",
+"url": "https://en.wikipedia.org/wiki/Spyker_F1",
+"base": "Silverstone, Northamptonshire, United Kingdom|"
+},
+"stebro": {
+"article": "Stebro",
+"url": "https://en.wikipedia.org/wiki/Stebro",
+"base": null
+},
+"stevens": {
+"article": "Myron Stevens",
+"url": "https://en.wikipedia.org/wiki/Myron_Stevens",
+"base": null
+},
+"stewart": {
+"article": "Stewart Grand Prix",
+"url": "https://en.wikipedia.org/wiki/Stewart_Grand_Prix",
+"base": "Milton Keynes, United Kingdom"
+},
+"super-aguri": {
+"article": "Super Aguri F1",
+"url": "https://en.wikipedia.org/wiki/Super_Aguri_F1",
+"base": "Leafield Technical Centre, Oxfordshire, United Kingdom"
+},
+"surtees": {
+"article": "Surtees",
+"url": "https://en.wikipedia.org/wiki/Surtees",
+"base": null
+},
+"sutton": {
+"article": "Sutton (constructor)",
+"url": "https://en.wikipedia.org/wiki/Sutton_(constructor)",
+"base": null
+},
+"talbot-lago": {
+"article": "Talbot-Lago",
+"url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+"base": null
+},
+"tec-mec": {
+"article": "Tec-Mec",
+"url": "https://en.wikipedia.org/wiki/Tec-Mec",
+"base": null
+},
+"tecno": {
+"article": "Tecno",
+"url": "https://en.wikipedia.org/wiki/Tecno",
+"base": null
+},
+"theodore": {
+"article": "Theodore Racing",
+"url": "https://en.wikipedia.org/wiki/Theodore_Racing",
+"base": "Hong Kong"
+},
+"token": {
+"article": "Token Racing",
+"url": "https://en.wikipedia.org/wiki/Token_Racing",
+"base": "United Kingdom"
+},
+"toleman": {
+"article": "Toleman",
+"url": "https://en.wikipedia.org/wiki/Toleman",
+"base": "Witney, Oxfordshire, England"
+},
+"toro-rosso": {
+"article": "Scuderia Toro Rosso",
+"url": "https://en.wikipedia.org/wiki/Scuderia_Toro_Rosso",
+"base": "Faenza, Italy; Bicester, Oxfordshire, United Kingdom (Aerodynamics)"
+},
+"toyota": {
+"article": "Toyota Racing",
+"url": "https://en.wikipedia.org/wiki/Toyota_Racing",
+"base": null
+},
+"trevis": {
+"article": "Trevis",
+"url": "https://en.wikipedia.org/wiki/Trevis",
+"base": null
+},
+"trojan": {
+"article": "Trojan–Tauranac Racing",
+"url": "https://en.wikipedia.org/wiki/Trojan%E2%80%93Tauranac_Racing",
+"base": null
+},
+"turner": {
+"article": "Turner (constructor)",
+"url": "https://en.wikipedia.org/wiki/Turner_(constructor)",
+"base": null
+},
+"tyrrell": {
+"article": "Tyrrell Racing",
+"url": "https://en.wikipedia.org/wiki/Tyrrell_Racing",
+"base": "Ockham, Surrey, United Kingdom"
+},
+"vanwall": {
+"article": "Vanwall",
+"url": "https://en.wikipedia.org/wiki/Vanwall",
+"base": "Acton, London, United Kingdom"
+},
+"venturi": {
+"article": "List of Formula One constructors",
+"url": "https://en.wikipedia.org/wiki/List_of_Formula_One_constructors",
+"base": null
+},
+"veritas": {
+"article": "Veritas (automobile)",
+"url": "https://en.wikipedia.org/wiki/Veritas_(automobile)",
+"base": null
+},
+"virgin": {
+"article": "Virgin Racing",
+"url": "https://en.wikipedia.org/wiki/Virgin_Racing",
+"base": "Dinnington, South Yorkshire, United Kingdom"
+},
+"watson": {
+"article": "A. J. Watson",
+"url": "https://en.wikipedia.org/wiki/A._J._Watson",
+"base": null
+},
+"wetteroth": {
+"article": "Wetteroth",
+"url": "https://en.wikipedia.org/wiki/Wetteroth",
+"base": null
+},
+"williams": {
+"article": "Williams Racing",
+"url": "https://en.wikipedia.org/wiki/Williams_Racing",
+"base": "Grove, Oxfordshire, England"
+},
+"wolf-williams": {
+"article": "Frank Williams (Formula One)",
+"url": "https://en.wikipedia.org/wiki/Frank_Williams_(Formula_One)",
+"base": null
+},
+"wolf": {
+"article": "Walter Wolf Racing",
+"url": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing",
+"base": "Reading, United Kingdom"
+},
+"zakspeed": {
+"article": "Zakspeed",
+"url": "https://en.wikipedia.org/wiki/Zakspeed",
+"base": "Niederzissen"
+}
+}
