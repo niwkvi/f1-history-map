@@ -16,9 +16,9 @@ Open [localhost:8000](http://localhost:8000).
 
 ## Project structure
 
-- [docs/](docs/) contains the site, styles, browser logic, generated data, photos and team marks. GitHub Pages serves this directory.
+- [docs/](docs/) is the GitHub Pages site. Its [assets](docs/assets/) are grouped into `data`, `fonts`, `images`, `scripts`, and `styles`. [Driver portraits](docs/assets/images/drivers/) and [team logos](docs/assets/images/team-logos/) have their own directories.
 - [scripts/](scripts/) contains the data builder and the Wikipedia fetcher.
-- [sources/](sources/) contains reviewed historical notes, nickname origins and team base records.
+- [sources/](sources/) contains reviewed historical notes, nickname origins, team base records, and [image credit manifests](sources/image-credits/).
 
 ## Rebuild the data
 
@@ -43,7 +43,7 @@ Wikipedia pages can change between builds. To reuse downloaded inputs, run the b
 - **History and rules.** [Wikipedia](https://en.wikipedia.org/wiki/History_of_Formula_One) supplies season and regulation excerpts and event listings under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Excerpts may be shortened or reformatted, and the site links to the original articles. The [reviewed notes](sources/history_notes.json) also cite FIA decisions, Formula 1 reports and [Formula 1 Wiki](https://f1.fandom.com/wiki/Formula_1_Wiki). [Nickname origins](sources/nickname_origins.json) and [team bases](sources/team_bases.json) carry their own references.
 - **Driver photos.** [Wikimedia Commons](https://commons.wikimedia.org/) via Wikipedia and [Wikidata](https://www.wikidata.org/), [Formula 1](https://www.formula1.com/en/drivers) and its historical archive, [Indianapolis Motor Speedway Museum](https://imsmuseum.org/), and the [Hispano Suiza press archive](https://www.hispanosuizacars.com/).
 - **Team marks.** Wikimedia Commons, [Formula 1](https://www.formula1.com/en/teams), [F1Technical](https://www.f1technical.net/), [TheSportsDB](https://www.thesportsdb.com/), [Seeklogo](https://seeklogo.com/), [Worldvectorlogo](https://worldvectorlogo.com/), [British Racing Motors](https://www.britishracingmotors.co.uk/) and [PikPng](https://www.pikpng.com/). Team names and marks belong to their respective rights holders.
-- **Typeface.** [Titillium Web](https://github.com/google/fonts/tree/main/ofl/titilliumweb), Accademia di Belle Arti di Urbino, under the [SIL Open Font License 1.1](docs/fonts/OFL.txt).
+- **Typeface.** [Titillium Web](https://github.com/google/fonts/tree/main/ofl/titilliumweb), Accademia di Belle Arti di Urbino, under the [SIL Open Font License 1.1](docs/assets/fonts/OFL.txt).
 
 [Image credits for every photo and logo](IMAGE_CREDITS.md) list the original file or publisher, author and licence where recorded. Images retain their original rights. A credit or source link does not grant a licence for reuse.
 

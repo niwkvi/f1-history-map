@@ -1,6 +1,6 @@
 {
 const F = window.F1;
-if (!F) { document.getElementById('sub').textContent = 'Could not load f1_history_data.js: keep it next to this file.'; throw 0; }
+if (!F) { document.getElementById('sub').textContent = 'Could not load the history map data.'; throw new Error('Missing history map data'); }
 const {D, C, E, Y, L, P} = F;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -16,7 +16,7 @@ const txtOn = c => lumOf(c) > .42 ? '#111' : '#fff';
 const cn = cid => C[cid] ? C[cid][0] : cid, en = eid => E[eid] ? E[eid][0] : eid, cfl = cid => C[cid] ? C[cid][1] : null;
 const last = n => n.replace(/,?\s+(Jr\.?|Sr\.?|II|III)$/, '').split(' ').at(-1);
 // the driver's most recent photo everywhere: the official portrait if there is one, else the Commons photo
-const photo = d => { const id = encodeURIComponent(D[d][8]); return D[d][11] ? `img/d/${id}.png` : D[d][9] ? `img/d/${id}.jpg` : null; };
+const photo = d => { const id = encodeURIComponent(D[d][8]); return D[d][11] ? `assets/images/drivers/${id}.png` : D[d][9] ? `assets/images/drivers/${id}.jpg` : null; };
 const ord = n => { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
 const SELC0 = ['#ff2d95', '#00d4ff', '#ffd400', '#7dff4d'];
 // selected drivers wear their latest team's colour; a clash (team-mates, look-alike liveries) gets a lighter or darker shade
@@ -80,10 +80,10 @@ const dyears = d => [...new Set((app[d] || []).map(a => a.y))];
 const NK = F.nick || {d: {}, c: {}};
 const nickHTML = list => list && list.length ? `<div class="nick">${list.map(([n, src, why]) => `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(n + '. ' + why + ' Open source')}" data-nk="${esc(JSON.stringify([n, src, why]))}">“${esc(n)}”</a>`).join('')}</div>` : '';
 const nickTip = ([n, src, why]) => tipHeading(`“${esc(n)}”`) + esc(why) + tipFooter(esc(new URL(src).hostname.replace(/^www\./, '')) + ' ↗');
-const logo = cid => C[cid] && C[cid][4] ? `img/t/${cid}.png` : null;
+const logo = cid => C[cid] && C[cid][4] ? `assets/images/team-logos/${cid}.png` : null;
 // colour emblem in the light theme, white one in the dark theme (when the source has both)
-const logoImgs = cid => C[cid][4] === 2 ? `<img class="lt" src="img/t/${cid}.png" alt=""><img class="dk" src="img/t/${cid}-w.png" alt="">` : `<img src="img/t/${cid}.png" alt="">`;
-const logoSVG = (cid, x, y, w, h) => (C[cid][4] === 2 ? [['lt', ''], ['dk', '-w']] : [['', '']]).map(([k, sfx]) => `<image class="${k}" href="img/t/${cid}${sfx}.png" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid meet"/>`).join('');
+const logoImgs = cid => C[cid][4] === 2 ? `<img class="lt" src="assets/images/team-logos/${cid}.png" alt=""><img class="dk" src="assets/images/team-logos/${cid}-w.png" alt="">` : `<img src="assets/images/team-logos/${cid}.png" alt="">`;
+const logoSVG = (cid, x, y, w, h) => (C[cid][4] === 2 ? [['lt', ''], ['dk', '-w']] : [['', '']]).map(([k, sfx]) => `<image class="${k}" href="assets/images/team-logos/${cid}${sfx}.png" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid meet"/>`).join('');
 // a past name without its own logo gets its own monogram in its own colour, never the current team's emblem
 const icoHTML = (l, cid = l.last, big = false) => { if (logo(cid)) return `<span class="ico lg${C[cid][4] === 2 ? ' em' : ''}${big ? ' big' : ''}">${logoImgs(cid)}</span>`;
   const own = cid !== l.last, bg = own ? tcol(l, cid) : l.main; return `<span class="ico${big ? ' big' : ''}" style="background:${bg};color:${txtOn(bg)}">${esc(own ? mono(cn(cid)) : l.ico)}</span>`; };

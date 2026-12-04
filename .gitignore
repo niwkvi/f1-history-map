@@ -1,7 +1,32 @@
-/data/
-/.venv/
-.env
-.env.*
+### macOS ###
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.icloud
+
+### Python ###
 __pycache__/
 *.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.log
+
+### Editors ###
+.idea/
+*.iml
+.vscode/
+.history/
+*.swp
+
+### Local data and configuration ###
+/data/
+.env
+.env.*
+/.aws/
+/.agents/
+/.codex/

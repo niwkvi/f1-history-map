@@ -1,4 +1,4 @@
-"""Build docs/f1_history_data.js for the interactive F1 history map.
+"""Build docs/assets/data/history-map-data.js for the interactive F1 history map.
 
 Every fact comes from downloaded files, nothing is typed in by hand:
 
@@ -27,7 +27,11 @@ F1DB = ROOT / "data" / "f1db"
 WIKI = ROOT / "data" / "wiki"
 SITE = ROOT / "docs"
 SOURCES = ROOT / "sources"
-OUT = SITE / "f1_history_data.js"
+IMAGES = SITE / "assets" / "images"
+DRIVER_IMAGES = IMAGES / "drivers"
+TEAM_LOGOS = IMAGES / "team-logos"
+IMAGE_CREDITS = SOURCES / "image-credits"
+OUT = SITE / "assets" / "data" / "history-map-data.js"
 
 
 def t(name):
@@ -359,12 +363,11 @@ def main():
     res["lin"] = [lineage(c, y) for c, y in zip(res.constructorId, res.year)]
 
     # ---- drivers ------------------------------------------------------------
-    pj = SITE / "img" / "photos.json"
-    photos = json.loads(pj.read_text()) if pj.exists() else {}
-    photos = {k: v for k, v in photos.items() if (pj.parent / "d" / f"{k}.jpg").exists()}  # file -> attribution
+    photos = json.loads((IMAGE_CREDITS / "driver-portraits.json").read_text())
+    photos = {k: v for k, v in photos.items() if (DRIVER_IMAGES / f"{k}.jpg").exists()}
     used = sorted(res.driverId.unique())
     didx = {d: i for i, d in enumerate(used)}
-    heads = json.loads((pj.parent / "headshots.json").read_text()) if (pj.parent / "headshots.json").exists() else {}
+    heads = json.loads((IMAGE_CREDITS / "official-driver-portraits.json").read_text())
     D = []
     for d in used:
         m = drivers.loc[d]
@@ -375,10 +378,10 @@ def main():
             m.dateOfDeath if isinstance(m.dateOfDeath, str) else "",
             int(m.permanentNumber) if pd.notna(m.permanentNumber) else None,
             m.placeOfBirth if isinstance(m.placeOfBirth, str) else "", d,
-            photo.get("file") or (1 if (pj.parent / "d" / f"{d}.jpg").exists() else None),
+            photo.get("file") or (1 if (DRIVER_IMAGES / f"{d}.jpg").exists() else None),
             a2(m.countryOfBirthCountryId),
             # official formula1.com portrait (in that season's team kit): the season it was taken
-            (heads.get(d) or {}).get("year") if (pj.parent / "d" / f"{d}.png").exists() else None,
+            (heads.get(d) or {}).get("year") if (DRIVER_IMAGES / f"{d}.png").exists() else None,
         ])
         if photo.get("source") and photo.get("page"):
             D[-1].append([photo["source"], photo["page"]])
@@ -544,8 +547,8 @@ def main():
     for cid in used_c:
         m = cons.loc[cid]
         C[cid] = [m["name"], a2(m.countryId), m.fullName if isinstance(m.fullName, str) else m["name"], COLORS.get(cid),
-                  (2 if (SITE / "img" / "t" / f"{cid}-w.png").exists() else 1)
-                  if (SITE / "img" / "t" / f"{cid}.png").exists() else 0,
+                  (2 if (TEAM_LOGOS / f"{cid}-w.png").exists() else 1)
+                  if (TEAM_LOGOS / f"{cid}.png").exists() else 0,
                   (bases.get(cid) or {}).get("base")]
     E = {}
     for eid in set(res.engineManufacturerId.dropna()):
