@@ -506,7 +506,7 @@ $('ev').addEventListener('click', e => {
 });
 
 /* ---------- SEASONS (study cards) ---------- */
-let seasonsBuilt = false, seasonObserver, nextSeason = 0, seasonIdlePending = false;
+let seasonsBuilt = false, seasonObserver, nextSeason = 0, seasonIdlePending = false, seasonAnchor = null;
 const debutDrivers = {}, finalSeasonDrivers = {};
 function mountSeason(y) {
   const slot = $('season-' + y);
@@ -514,13 +514,19 @@ function mountSeason(y) {
   seasonObserver?.unobserve(slot);
   slot.outerHTML = seasonCard(y);
 }
+function alignSeasonAnchor() {
+  if (seasonAnchor == null || st.view !== 'seasons') return;
+  const box = $('sv'), card = $('season-' + seasonAnchor);
+  if (!card) return;
+  const delta = card.getBoundingClientRect().top - box.getBoundingClientRect().top - 6;
+  if (Math.abs(delta) > 1) box.scrollTop += delta;
+}
 function goSeason(y) {
+  seasonAnchor = y;
   mountSeason(y);
-  const el = $('season-' + y);
-  if (el) {
-    $('sv').scrollTo({top: el.offsetTop - 6, behavior: 'auto'});
-    syncRail();
-  }
+  alignSeasonAnchor();
+  afterPaint(alignSeasonAnchor);
+  syncRail();
 }
 function fillSeasonsInIdleTime() {
   if (!window.requestIdleCallback || seasonIdlePending || nextSeason >= years.length) return;
@@ -592,6 +598,10 @@ function drawSeasons() {
       for (const entry of entries) if (entry.isIntersecting) mountSeason(+entry.target.dataset.y);
     }, {root: box, rootMargin: '800px 0px'});
     for (const slot of box.querySelectorAll('.season-placeholder')) seasonObserver.observe(slot);
+    new ResizeObserver(alignSeasonAnchor).observe(box.firstElementChild);
+    for (const event of ['wheel', 'pointerdown', 'touchstart', 'keydown']) {
+      box.addEventListener(event, () => { seasonAnchor = null; }, {passive:true});
+    }
     mountSeason(Y1);
     seasonsBuilt = true;
   }
@@ -1320,6 +1330,7 @@ let viewRequest = 0;
 function setView(v, defer = false) {
   const request = ++viewRequest;
   if (v !== 'teams') expandedCell = null;
+  if (v !== 'seasons') seasonAnchor = null;
   if (v !== st.view && ['seasons', 'events'].includes(v) && st.sel.length) {
     st.sel = [];
     cmpMode = false;

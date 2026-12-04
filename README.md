@@ -1,8 +1,17 @@
 # F1 History Map
 
-[Open the interactive map](https://niwkvi.github.io/f1-history-map/) · [Image credits](#image-credits)
+## [Open the live map ↗](https://niwkvi.github.io/f1-history-map/)
+
+[![Teams view showing Formula 1 team lineages and driver moves](screenshots/teams.webp)](https://niwkvi.github.io/f1-history-map/#teams)
 
 Explore Formula 1 from 1950 to 2026. Follow teams through their name changes and drivers through their transfers, compare careers, and browse seasons and historical events. F1 History Map is an independent fan project. The results snapshot ends at the 2026 Qatar Grand Prix.
+
+<details>
+<summary>Preview the Seasons view in dark mode</summary>
+
+[![1994 season card with champions, standings, race winners and regulation changes](screenshots/seasons.webp)](https://niwkvi.github.io/f1-history-map/#seasons)
+
+</details>
 
 ## Run locally
 
