@@ -45,8 +45,14 @@
         [
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/2005_United_States_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/the-rare-occasions-every-car-was-a-finisher.1CUbNYGheF4I34tjEtJKLG"
         ]
-      ]
+      ],
+      "raceId": 740,
+      "date": "2005-06-19"
     },
     {
       "y": 2014,
@@ -107,6 +113,34 @@
           "https://www.formula1.com/en/latest/article/what-the-teams-said-thursday-practice-in-las-vegas.2by0P03zUTFfMYDJpiPwYR.2by0P03zUTFfMYDJpiPwYR"
         ]
       ]
+    },
+    {
+      "y": 1982,
+      "t": "1982 South African Grand Prix",
+      "s": "Drivers led by Niki Lauda refused to take part in practice over the terms of the new super licences. They stayed together at a hotel while the dispute was negotiated, and the Grand Prix went ahead.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/podcast-drivers-on-strike-the-inside-story-of-the-grand-prix-when-the.2E7xMO6hCfx6PhEGxpl5JR"
+        ]
+      ],
+      "raceId": 358,
+      "date": "1982-01-23",
+      "major": true
+    },
+    {
+      "y": 1997,
+      "t": "1997 European Grand Prix",
+      "s": "Michael Schumacher and Jacques Villeneuve collided as Villeneuve attempted to pass at Jerez. Schumacher retired and was later excluded from the Drivers’ Championship. Villeneuve finished third and won the title.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/from-infamous-title-deciders-to-home-race-heartbreaks-7-of-the-most-dramatic.3gUysRekRcxhLJ1MgzvFDZ"
+        ]
+      ],
+      "raceId": 614,
+      "date": "1997-10-26",
+      "major": true
     }
   ],
   "regulations": {
@@ -125,5 +159,92 @@
         ]
       }
     }
-  }
+  },
+  "race_stories": [
+    {
+      "y": 1951,
+      "t": "1951 French Grand Prix",
+      "s": "Luigi Fagioli and Juan Manuel Fangio shared the winning Alfa Romeo at Reims. The official result lists both drivers in first place.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1951/races/104/france/race-result"
+        ]
+      ],
+      "raceId": 11,
+      "date": "1951-07-01"
+    },
+    {
+      "y": 1968,
+      "t": "Jim Clark at Hockenheim",
+      "s": "The two-time Formula 1 champion died during a Formula 2 race at Hockenheim on 7 April 1968.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-jim-clark.2xXQsIYM7LBHJrP4Gw6rRD"
+        ]
+      ],
+      "date": "1968-04-07"
+    },
+    {
+      "y": 1976,
+      "t": "1976 German Grand Prix",
+      "s": "Niki Lauda suffered severe burns in a crash at the Nürburgring. He returned six weeks later at Monza and finished fourth.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-niki-lauda.2Ye7VYWdXwhb97ZqLyxvX"
+        ]
+      ],
+      "raceId": 274,
+      "date": "1976-08-01"
+    },
+    {
+      "y": 1982,
+      "t": "1982 Monaco Grand Prix",
+      "s": "Rain and retirements reshuffled the lead in the final laps. Riccardo Patrese spun, got his Brabham moving again and took his first Formula 1 win.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/were-streaming-the-1982-monaco-grand-prix-heres-why-you-should-watch.2WIrjG5qpc0BoK0ERjab6v"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1982/races/442/monaco/race-result"
+        ]
+      ],
+      "raceId": 363,
+      "date": "1982-05-23"
+    },
+    {
+      "y": 1994,
+      "t": "1994 San Marino Grand Prix",
+      "s": "Roland Ratzenberger died after a crash in qualifying and Ayrton Senna died after a crash in the race. In response, the FIA began a programme of circuit and barrier safety changes.",
+      "sources": [
+        [
+          "FIA",
+          "https://www.fia.com/news/legacy-safety-how-fia-responded-tragedy-imola-1994-and-launched-drive-safer-racing"
+        ]
+      ],
+      "raceId": 551,
+      "date": "1994-05-01"
+    },
+    {
+      "y": 2014,
+      "t": "2014 Japanese Grand Prix",
+      "s": "Jules Bianchi was injured when his Marussia struck a recovery vehicle at Suzuka. He died in July 2015. The FIA accident panel published its findings and recommendations in December 2014.",
+      "sources": [
+        [
+          "FIA",
+          "https://www.fia.com/news/accident-panel-0"
+        ],
+        [
+          "FIA",
+          "https://www.fia.com/news/fia-and-motor-sport-community-grieving-bianchi"
+        ]
+      ],
+      "raceId": 912,
+      "date": "2014-10-05"
+    }
+  ]
 }

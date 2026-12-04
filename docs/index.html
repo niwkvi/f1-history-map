@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F1 History Map</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="stylesheet" href="assets/styles/history-map.css">
+<link rel="stylesheet" href="assets/styles/history-map.css?v=20261205-2">
 </head>
 <body>
 <script src="assets/scripts/theme.js"></script>
 <header class="top">
   <h1>F1 History Map</h1>
-  <span class="sub" id="sub">Loading data…</span>
+  <span class="sub" id="sub" role="status">Loading data…</span>
   <button id="theme" class="themeb" aria-label="Switch light / dark theme" data-tip="Light / dark theme"><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
 </header>
-<div class="tb">
+<div class="tb" inert>
   <div class="tabs" role="group" aria-label="View">
     <button id="v-teams" aria-pressed="true">Teams</button>
     <button id="v-drivers" aria-pressed="false">Drivers</button>
@@ -50,18 +50,30 @@
   <span>✝ fatal accident · ! controversy (red ring = major) · <b>pts</b> new points system · left strip = era</span>
   <span>Click a driver to follow them · “⇆ Compare” in a driver’s card to compare side by side (up to 4)</span>
 </div>
-<main>
+<main aria-busy="true">
   <div class="sc" id="tv"></div>
   <div class="sc hide" id="dv"></div>
   <div class="sc rail hide" id="ev"></div>
   <div class="sc rail hide" id="sv"></div>
   <nav id="yrail" class="hide" aria-label="Years: click or drag to move"></nav>
   <div class="sc hide" id="qv"></div>
+  <div id="startup-loading" class="startup-loading" aria-hidden="true">
+    <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
+    <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
+  </div>
   <aside id="panel" aria-live="polite"><button class="x" id="px" aria-label="Close">✕</button><div id="pc"></div></aside>
 </main>
 <div id="tip"></div>
 <div id="zoom" class="hide" role="dialog" aria-label="Enlarged image"></div>
-<script src="assets/data/history-map-data.js"></script>
-<script src="assets/scripts/history-map.js"></script>
+<template id="loading-content">
+  <div class="content-loading" role="status" aria-label="Loading">
+    <div class="skeleton-block" aria-hidden="true"></div>
+    <div class="skeleton-block" aria-hidden="true"></div>
+    <div class="skeleton-block" aria-hidden="true"></div>
+    <div class="skeleton-block" aria-hidden="true"></div>
+  </div>
+</template>
+<script defer src="assets/data/history-map-data.js?v=20261205-2"></script>
+<script defer src="assets/scripts/history-map.js?v=20261205-2"></script>
 </body>
 </html>

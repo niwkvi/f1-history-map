@@ -128,20 +128,20 @@ def wiki_fatalities():
 
     out = []
     for tb in tables:
-        rows = re.findall(r"<tr.*?</tr>", tb, re.S)
-        head = [txt(c) for c in re.findall(r"<t[hd].*?</t[hd]>", rows[0], re.S)]
+        rows = cell_grid(tb, transform=lambda cell: cell)
+        head = [txt(c) for c in rows[0]]
         if head[:2] != ["Driver", "Date of accident"]:
             continue
         for r in rows[1:]:
-            cells = dict(zip(head, [txt(c) for c in re.findall(r"<t[hd].*?</t[hd]>", r, re.S)]))
+            rawc = dict(zip(head, r))
+            cells = {key: txt(value) for key, value in rawc.items()}
             date = pd.to_datetime(cells["Date of accident"], errors="coerce")
             if pd.isna(date):
                 continue
             ev = cells.get("Event", "")
-            raw = dict(zip(head, re.findall(r"<t[hd].*?</t[hd]>", r, re.S))).get("Event", "")
+            raw = rawc.get("Event", "")
             kind = "test" if "‡" in raw else ("non-championship" if "†" in raw else "championship")
             name = re.sub(r"\s*\(.*?\)\s*", "", cells["Driver"]).strip()
-            rawc = dict(zip(head, re.findall(r"<t[hd].*?</t[hd]>", r, re.S)))
 
             def link(col):  # the cell's first article link, as a full Wikipedia URL
                 m = re.search(r'href="(/wiki/[^"#]+)"', rawc.get(col, ""))
@@ -155,8 +155,10 @@ def wiki_fatalities():
     return out
 
 
-def cell_grid(table):
-    """Expand a wikitable (rowspan/colspan) into a list of text rows."""
+def cell_grid(table, transform=None):
+    """Expand HTML table spans before transforming each cell."""
+    if transform is None:
+        transform = clean
     rows, carry = [], {}
     for tr in re.findall(r"<tr.*?</tr>", table, re.S):
         out, col = [], 0
@@ -174,7 +176,7 @@ def cell_grid(table):
             if c is None:
                 break
             _, attrs, body = c
-            txt = clean(body)
+            txt = transform(body)
             rs = int((re.search(r'rowspan="?(\d+)', attrs) or [0, 1])[1])
             cs = int((re.search(r'colspan="?(\d+)', attrs) or [0, 1])[1])
             for _ in range(cs):
@@ -572,7 +574,10 @@ def main():
                     and years_of.loc[x, "min"] - 1 <= f["y"] <= years_of.loc[x, "max"] + 1]
             d = cand[0] if len(cand) == 1 else None
         f["d"] = didx.get(d) if d else None
-    con = wiki_controversies(history_notes["events"])
+    stories = history_notes["race_stories"]
+    story_titles = {story["t"] for story in stories}
+    con = [event for event in wiki_controversies(history_notes["events"]) if event["t"] not in story_titles]
+    team_archive = json.loads((IMAGE_CREDITS / "team-archive-photos.json").read_text())
 
     last = races[races.id.isin(res.raceId)].sort_values("date").iloc[-1]
     latest_number_rows = res.dropna(subset=["driverNumber"]).sort_values(
@@ -585,7 +590,7 @@ def main():
     out = {
         "D": D, "C": C, "E": E, "T": T, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
-        "fatal": fat, "contro": con, "eras": (eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), "points": wiki_points(),
+        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "eras": (eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), "points": wiki_points(),
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,
