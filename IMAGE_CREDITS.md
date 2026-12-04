@@ -714,15 +714,15 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [benetton.png](docs/assets/images/team-logos/benetton.png) | [Wikimedia Commons · Mini_Free_Logo_Benetton.png](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Benetton.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [bmw-sauber.png](docs/assets/images/team-logos/bmw-sauber.png) | [Wikimedia Commons · BMW Sauber F1 Team logo.png](https://commons.wikimedia.org/wiki/File:BMW_Sauber_F1_Team_logo.png) | BMW / Sauber Motorsport | Public domain |
 | [bmw.png](docs/assets/images/team-logos/bmw.png) | [Wikimedia Commons · BMW.svg](https://commons.wikimedia.org/wiki/File:BMW.svg) | BMW | Public domain |
-| [boro.png](docs/assets/images/team-logos/boro.png) | [Source unverified · Boro logo.png](https://en.wikipedia.org/wiki/File:Boro_logo.png) | See source | Fair use |
-| [brabham.png](docs/assets/images/team-logos/brabham.png) | [Source unverified · Repco brabham logo.png](https://en.wikipedia.org/wiki/File:Repco_brabham_logo.png) | See source | Fair use |
+| [boro.png](docs/assets/images/team-logos/boro.png) | [English Wikipedia · Boro logo.png](https://en.wikipedia.org/wiki/File:Boro_logo.png) | See source | Fair use on Wikipedia |
+| [brabham.png](docs/assets/images/team-logos/brabham.png) | [English Wikipedia · Repco brabham logo.png](https://en.wikipedia.org/wiki/File:Repco_brabham_logo.png) | See source | Fair use on Wikipedia |
 | [brawn.png](docs/assets/images/team-logos/brawn.png) | [Wikimedia Commons · Brawn GP logo.svg](https://commons.wikimedia.org/wiki/File:Brawn_GP_logo.svg) | Brawn GP | Public domain |
 | [brm.png](docs/assets/images/team-logos/brm.png) | [British Racing Motors · logo-png.svg](https://www.britishracingmotors.co.uk/about-brm/) | See source | Unverified |
 | [brp.png](docs/assets/images/team-logos/brp.png) | [F1Technical · BRP.gif](https://www.f1technical.net/f1db/teams/20) | See source | Unverified |
 | [bugatti.png](docs/assets/images/team-logos/bugatti.png) | [Wikimedia Commons · Bugatti logo.svg](https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg) | Bugatti | Public domain |
 | [cadillac-w.png](docs/assets/images/team-logos/cadillac-w.png) | [formula1.com · 2026cadillaclogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [cadillac.png](docs/assets/images/team-logos/cadillac.png) | [formula1.com · 2026cadillaclogo](https://www.formula1.com/en/teams) | See source | Unverified |
-| [caterham.png](docs/assets/images/team-logos/caterham.png) | [Source unverified · Caterham F1 Team logo.svg](https://en.wikipedia.org/wiki/File:Caterham_F1_Team_logo.svg) | See source | Fair use |
+| [caterham.png](docs/assets/images/team-logos/caterham.png) | [English Wikipedia · Caterham F1 Team logo.svg](https://en.wikipedia.org/wiki/File:Caterham_F1_Team_logo.svg) | See source | Fair use on Wikipedia |
 | [coloni.png](docs/assets/images/team-logos/coloni.png) | [Wikimedia Commons · Coloni.png](https://commons.wikimedia.org/wiki/File:Coloni.png) | See source | Public domain |
 | [connaught.png](docs/assets/images/team-logos/connaught.png) | [F1Technical · Connaught.gif](https://www.f1technical.net/f1db/teams/25) | See source | Unverified |
 | [connew.png](docs/assets/images/team-logos/connew.png) | [TheSportsDB · yf3trr1743856057.png](https://www.thesportsdb.com/team/151739-connew) | See source | Unverified |
@@ -741,12 +741,12 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [ferrari.png](docs/assets/images/team-logos/ferrari.png) | [formula1.com · 2026ferrarilogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [fittipaldi.png](docs/assets/images/team-logos/fittipaldi.png) | [TheSportsDB · ahiem21743705035.png](https://www.thesportsdb.com/team/151711-fittipaldi-automotive) | See source | Unverified |
 | [fondmetal.png](docs/assets/images/team-logos/fondmetal.png) | [Wikimedia Commons · Mini_Free_Logo_Fondmetal.png](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Fondmetal.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
-| [footwork.png](docs/assets/images/team-logos/footwork.png) | [Source unverified · Footwork logo.png](https://en.wikipedia.org/wiki/File:Footwork_logo.png) | See source | Fair use |
+| [footwork.png](docs/assets/images/team-logos/footwork.png) | [English Wikipedia · Footwork logo.png](https://en.wikipedia.org/wiki/File:Footwork_logo.png) | See source | Fair use on Wikipedia |
 | [force-india.png](docs/assets/images/team-logos/force-india.png) | [Wikimedia Commons · Force_India.svg](https://commons.wikimedia.org/wiki/File:Force_India.svg) | Robertay2536 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [forti.png](docs/assets/images/team-logos/forti.png) | [Source unverified · Forti logo.png](https://en.wikipedia.org/wiki/File:Forti_logo.png) | See source | Fair use |
+| [forti.png](docs/assets/images/team-logos/forti.png) | [English Wikipedia · Forti logo.png](https://en.wikipedia.org/wiki/File:Forti_logo.png) | See source | Fair use on Wikipedia |
 | [frazer-nash.png](docs/assets/images/team-logos/frazer-nash.png) | [F1Technical · Frazer-Nash.gif](https://www.f1technical.net/f1db/teams/45) | See source | Unverified |
 | [gilby.png](docs/assets/images/team-logos/gilby.png) | [F1Technical · Gilby.gif](https://www.f1technical.net/f1db/teams/48) | See source | Unverified |
-| [gordini.png](docs/assets/images/team-logos/gordini.png) | [Source unverified · Logo of Gordini.svg](https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg) | See source | Fair use |
+| [gordini.png](docs/assets/images/team-logos/gordini.png) | [English Wikipedia · Logo of Gordini.svg](https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg) | See source | Fair use on Wikipedia |
 | [haas-w.png](docs/assets/images/team-logos/haas-w.png) | [formula1.com · 2026haasf1teamlogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [haas.png](docs/assets/images/team-logos/haas.png) | [formula1.com · 2026haasf1teamlogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [hesketh.png](docs/assets/images/team-logos/hesketh.png) | [Wikimedia Commons · Hesketh.gif](https://commons.wikimedia.org/wiki/File:Hesketh.gif) | Unknown authorUnknown author | Public domain |
@@ -756,23 +756,23 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [hwm.png](docs/assets/images/team-logos/hwm.png) | [TheSportsDB · hgbo361744381677.png](https://www.thesportsdb.com/team/151860-hwm) | See source | Unverified |
 | [jaguar.png](docs/assets/images/team-logos/jaguar.png) | [F1Technical · jaguar.gif](https://www.f1technical.net/f1db/teams/110) | See source | Unverified |
 | [jbw.png](docs/assets/images/team-logos/jbw.png) | [TheSportsDB · 234s8b1744402445.png](https://www.thesportsdb.com/team/151873-jbw) | See source | Unverified |
-| [jordan.png](docs/assets/images/team-logos/jordan.png) | [Source unverified · Jordan Grand Prix logo.png](https://en.wikipedia.org/wiki/File:Jordan_Grand_Prix_logo.png) | See source | Fair use |
+| [jordan.png](docs/assets/images/team-logos/jordan.png) | [English Wikipedia · Jordan Grand Prix logo.png](https://en.wikipedia.org/wiki/File:Jordan_Grand_Prix_logo.png) | See source | Fair use on Wikipedia |
 | [kauhsen.png](docs/assets/images/team-logos/kauhsen.png) | [F1Technical · Kauhsen.gif](https://www.f1technical.net/f1db/teams/57) | See source | Unverified |
 | [kick-sauber.png](docs/assets/images/team-logos/kick-sauber.png) | [Wikimedia Commons · Logo_of_Stake_F1_Team_Kick_Sauber.png](https://commons.wikimedia.org/wiki/File:Logo_of_Stake_F1_Team_Kick_Sauber.png) | KarlMarx1889 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [kojima.png](docs/assets/images/team-logos/kojima.png) | [Wikimedia Commons · Kojima_Engineering.svg](https://commons.wikimedia.org/wiki/File:Kojima_Engineering.svg) | Lispir | Public domain |
 | [kurtis-kraft.png](docs/assets/images/team-logos/kurtis-kraft.png) | [TheSportsDB · cqo7i91744215901.png](https://www.thesportsdb.com/team/151802-kurtis-kraft) | See source | Unverified |
 | [larrousse.png](docs/assets/images/team-logos/larrousse.png) | [Wikimedia Commons · Mini Free Logo Larrousse.png](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Larrousse.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
-| [lds.png](docs/assets/images/team-logos/lds.png) | [Source unverified · LDS (car logo).png](https://en.wikipedia.org/wiki/File:LDS_%28car_logo%29.png) | See source | PD |
+| [lds.png](docs/assets/images/team-logos/lds.png) | [English Wikipedia · LDS (car logo).png](https://en.wikipedia.org/wiki/File:LDS_%28car_logo%29.png) | See source | PD |
 | [lec.png](docs/assets/images/team-logos/lec.png) | [F1Technical · Lec.gif](https://www.f1technical.net/f1db/teams/67) | See source | Unverified |
 | [leyton-house.png](docs/assets/images/team-logos/leyton-house.png) | [TheSportsDB · zm1n0r1751400140.png](https://www.thesportsdb.com/team/151741-leyton-house-racing) | See source | Unverified |
 | [ligier.png](docs/assets/images/team-logos/ligier.png) | [F1Technical · Ligier.gif](https://www.f1technical.net/f1db/teams/69) | See source | Unverified |
 | [lola.png](docs/assets/images/team-logos/lola.png) | [F1Technical · Lola.gif](https://www.f1technical.net/f1db/teams/70) | See source | Unverified |
-| [lotus-f1.png](docs/assets/images/team-logos/lotus-f1.png) | [Source unverified · Lotus F1 Team logo.png](https://en.wikipedia.org/wiki/File:Lotus_F1_Team_logo.png) | See source | Fair use |
+| [lotus-f1.png](docs/assets/images/team-logos/lotus-f1.png) | [English Wikipedia · Lotus F1 Team logo.png](https://en.wikipedia.org/wiki/File:Lotus_F1_Team_logo.png) | See source | Fair use on Wikipedia |
 | [lotus-racing.png](docs/assets/images/team-logos/lotus-racing.png) | [Wikimedia Commons · Logo_Team_Lotus_T128.jpg](https://commons.wikimedia.org/wiki/File:Logo_Team_Lotus_T128.jpg) | Morio: File:Lotus T128 nose logo 2011 Malaysia.jpg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [lotus.png](docs/assets/images/team-logos/lotus.png) | [PikPng · Team-Lotus.png](https://www.pikpng.com/pngvi/xoRxhi_lotus-f1-team-logo-png-transparent-team-lotus-f1-logo-png-clipart/) | See source | Unverified |
 | [lyncar.png](docs/assets/images/team-logos/lyncar.png) | [TheSportsDB · u6p8sr1743777797.png](https://www.thesportsdb.com/team/151704-lyncar) | See source | Unverified |
 | [maki.png](docs/assets/images/team-logos/maki.png) | [F1Technical · Maki.gif](https://www.f1technical.net/f1db/teams/73) | See source | Unverified |
-| [manor.png](docs/assets/images/team-logos/manor.png) | [Source unverified · Manor Motorsport logo.png](https://en.wikipedia.org/wiki/File:Manor_Motorsport_logo.png) | See source | Fair use |
+| [manor.png](docs/assets/images/team-logos/manor.png) | [English Wikipedia · Manor Motorsport logo.png](https://en.wikipedia.org/wiki/File:Manor_Motorsport_logo.png) | See source | Fair use on Wikipedia |
 | [march.png](docs/assets/images/team-logos/march.png) | [F1Technical · March.gif](https://www.f1technical.net/f1db/teams/74) | See source | Unverified |
 | [marussia.png](docs/assets/images/team-logos/marussia.png) | [Wikimedia Commons · Mini_Free_Logo_Marussia.png](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Marussia.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [maserati.png](docs/assets/images/team-logos/maserati.png) | [Wikimedia Commons · Maserati logo 2.svg](https://commons.wikimedia.org/wiki/File:Maserati_logo_2.svg) | Maserati | Public domain |
@@ -781,13 +781,13 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [mclaren.png](docs/assets/images/team-logos/mclaren.png) | [formula1.com · 2026mclarenlogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [mercedes-w.png](docs/assets/images/team-logos/mercedes-w.png) | [formula1.com · 2026mercedeslogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [mercedes.png](docs/assets/images/team-logos/mercedes.png) | [formula1.com · 2026mercedeslogo](https://www.formula1.com/en/teams) | See source | Unverified |
-| [midland.png](docs/assets/images/team-logos/midland.png) | [Source unverified · Midland F1 Racing logo.png](https://en.wikipedia.org/wiki/File:Midland_F1_Racing_logo.png) | See source | Fair use |
-| [minardi.png](docs/assets/images/team-logos/minardi.png) | [Source unverified · Minardi logo.png](https://en.wikipedia.org/wiki/File:Minardi_logo.png) | See source | Fair use |
+| [midland.png](docs/assets/images/team-logos/midland.png) | [English Wikipedia · Midland F1 Racing logo.png](https://en.wikipedia.org/wiki/File:Midland_F1_Racing_logo.png) | See source | Fair use on Wikipedia |
+| [minardi.png](docs/assets/images/team-logos/minardi.png) | [English Wikipedia · Minardi logo.png](https://en.wikipedia.org/wiki/File:Minardi_logo.png) | See source | Fair use on Wikipedia |
 | [modena.png](docs/assets/images/team-logos/modena.png) | [TheSportsDB · 13wrxu1743676706.png](https://www.thesportsdb.com/team/151688-modena-team-spa) | See source | Unverified |
 | [onyx.png](docs/assets/images/team-logos/onyx.png) | [F1Technical · Onyx.gif](https://www.f1technical.net/f1db/teams/83) | See source | Unverified |
 | [osca.png](docs/assets/images/team-logos/osca.png) | [F1Technical · OSCA.gif](https://www.f1technical.net/f1db/teams/84) | See source | Unverified |
 | [osella.png](docs/assets/images/team-logos/osella.png) | [Wikimedia Commons · Osella.svg](https://commons.wikimedia.org/wiki/File:Osella.svg) | Unknown authorUnknown author | Public domain |
-| [pacific.png](docs/assets/images/team-logos/pacific.png) | [Source unverified · Pacific Racing logo.png](https://en.wikipedia.org/wiki/File:Pacific_Racing_logo.png) | See source | Fair use |
+| [pacific.png](docs/assets/images/team-logos/pacific.png) | [English Wikipedia · Pacific Racing logo.png](https://en.wikipedia.org/wiki/File:Pacific_Racing_logo.png) | See source | Fair use on Wikipedia |
 | [parnelli.png](docs/assets/images/team-logos/parnelli.png) | [TheSportsDB · 14fm0e1743758975.png](https://www.thesportsdb.com/team/151724-parnelli) | See source | Unverified |
 | [penske.png](docs/assets/images/team-logos/penske.png) | [Wikimedia Commons · Team Penske logo.svg](https://commons.wikimedia.org/wiki/File:Team_Penske_logo.svg) | ™/®Penske Racing, Inc | Public domain |
 | [porsche.png](docs/assets/images/team-logos/porsche.png) | [F1Technical · Porsche.gif](https://www.f1technical.net/f1db/teams/90) | See source | Unverified |
@@ -796,7 +796,7 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [racing-bulls.png](docs/assets/images/team-logos/racing-bulls.png) | [formula1.com · 2026racingbullslogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [racing-point.png](docs/assets/images/team-logos/racing-point.png) | [Wikimedia Commons · BWT Racing Point Logo.svg](https://commons.wikimedia.org/wiki/File:BWT_Racing_Point_Logo.svg) | Racing Point UK Limited | Public domain |
 | [ram.png](docs/assets/images/team-logos/ram.png) | [F1Technical · RAM.gif](https://www.f1technical.net/f1db/teams/92) | See source | Unverified |
-| [rb.png](docs/assets/images/team-logos/rb.png) | [Source unverified · VCARB F1 logo.svg](https://en.wikipedia.org/wiki/File:VCARB_F1_logo.svg) | See source | Fair use |
+| [rb.png](docs/assets/images/team-logos/rb.png) | [English Wikipedia · VCARB F1 logo.svg](https://en.wikipedia.org/wiki/File:VCARB_F1_logo.svg) | See source | Fair use on Wikipedia |
 | [rebaque.png](docs/assets/images/team-logos/rebaque.png) | [F1Technical · Rebaque.gif](https://www.f1technical.net/f1db/teams/93) | See source | Unverified |
 | [red-bull-w.png](docs/assets/images/team-logos/red-bull-w.png) | [formula1.com · 2026redbullracinglogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [red-bull.png](docs/assets/images/team-logos/red-bull.png) | [formula1.com · 2026redbullracinglogo](https://www.formula1.com/en/teams) | See source | Unverified |
@@ -806,27 +806,27 @@ Driver portraits were cropped or resized. Team marks were resized, converted to 
 | [scarab.png](docs/assets/images/team-logos/scarab.png) | [TheSportsDB · o8ttgw1744539387.png](https://www.thesportsdb.com/team/151871-scarab) | See source | Unverified |
 | [shadow.png](docs/assets/images/team-logos/shadow.png) | [F1Technical · uop-shadow.jpg](https://www.f1technical.net/f1db/teams/100) | See source | Unverified |
 | [shannon.png](docs/assets/images/team-logos/shannon.png) | [TheSportsDB · 5rkaqf1744484086.png](https://www.thesportsdb.com/team/151877-shannon) | See source | Unverified |
-| [simca-gordini.png](docs/assets/images/team-logos/simca-gordini.png) | [Source unverified · Logo of Gordini.svg](https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg) | See source | Fair use |
+| [simca-gordini.png](docs/assets/images/team-logos/simca-gordini.png) | [English Wikipedia · Logo of Gordini.svg](https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg) | See source | Fair use on Wikipedia |
 | [simtek.png](docs/assets/images/team-logos/simtek.png) | [Wikimedia Commons · Simtek logo.svg](https://commons.wikimedia.org/wiki/File:Simtek_logo.svg) | This W3C-unspecified vector image was created with Inkscape by Lispir, dg and Masur as substantive assistance) . | Public domain |
 | [spirit.png](docs/assets/images/team-logos/spirit.png) | [F1Technical · Spirit.gif](https://www.f1technical.net/f1db/teams/103) | See source | Unverified |
-| [spyker.png](docs/assets/images/team-logos/spyker.png) | [Source unverified · Spyker F1 Team logo.png](https://en.wikipedia.org/wiki/File:Spyker_F1_Team_logo.png) | See source | Fair use |
+| [spyker.png](docs/assets/images/team-logos/spyker.png) | [English Wikipedia · Spyker F1 Team logo.png](https://en.wikipedia.org/wiki/File:Spyker_F1_Team_logo.png) | See source | Fair use on Wikipedia |
 | [stebro.png](docs/assets/images/team-logos/stebro.png) | [F1Technical · Stebro.gif](https://www.f1technical.net/f1db/teams/104) | See source | Unverified |
 | [stewart.png](docs/assets/images/team-logos/stewart.png) | [Wikimedia Commons · Mini_Free_Logo_Stewart.png](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Stewart.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
-| [super-aguri.png](docs/assets/images/team-logos/super-aguri.png) | [Source unverified · SuperAguri logo.svg](https://en.wikipedia.org/wiki/File:SuperAguri_logo.svg) | See source | Fair use |
+| [super-aguri.png](docs/assets/images/team-logos/super-aguri.png) | [English Wikipedia · SuperAguri logo.svg](https://en.wikipedia.org/wiki/File:SuperAguri_logo.svg) | See source | Fair use on Wikipedia |
 | [surtees.png](docs/assets/images/team-logos/surtees.png) | [F1Technical · Surtees.gif](https://www.f1technical.net/f1db/teams/106) | See source | Unverified |
 | [talbot-lago.png](docs/assets/images/team-logos/talbot-lago.png) | [Wikimedia Commons · Talbot brand logo 1954.png](https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png) | Unknown authorUnknown author | Public domain |
 | [tecno.png](docs/assets/images/team-logos/tecno.png) | [TheSportsDB · 3eyl1a1743852025.png](https://www.thesportsdb.com/team/151736-tecno) | See source | Unverified |
 | [theodore.png](docs/assets/images/team-logos/theodore.png) | [Wikimedia Commons · Theodore logo.png](https://commons.wikimedia.org/wiki/File:Theodore_logo.png) | Cassio96 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [token.png](docs/assets/images/team-logos/token.png) | [Source unverified · Token F1 Logo.png](https://en.wikipedia.org/wiki/File:Token_F1_Logo.png) | See source | Fair use |
+| [token.png](docs/assets/images/team-logos/token.png) | [English Wikipedia · Token F1 Logo.png](https://en.wikipedia.org/wiki/File:Token_F1_Logo.png) | See source | Fair use on Wikipedia |
 | [toleman.png](docs/assets/images/team-logos/toleman.png) | [F1Technical · Toleman.gif](https://www.f1technical.net/f1db/teams/5) | See source | Unverified |
-| [toro-rosso.png](docs/assets/images/team-logos/toro-rosso.png) | [Source unverified · Scuderia Toro Rosso logo.svg](https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg) | See source | Fair use |
+| [toro-rosso.png](docs/assets/images/team-logos/toro-rosso.png) | [English Wikipedia · Scuderia Toro Rosso logo.svg](https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg) | See source | Fair use on Wikipedia |
 | [toyota.png](docs/assets/images/team-logos/toyota.png) | [F1Technical · toyota.gif](https://www.f1technical.net/f1db/teams/111) | See source | Unverified |
 | [trojan.png](docs/assets/images/team-logos/trojan.png) | [F1Technical · Trojan.gif](https://www.f1technical.net/f1db/teams/7) | See source | Unverified |
 | [tyrrell.png](docs/assets/images/team-logos/tyrrell.png) | [F1Technical · Tyrrell.gif](https://www.f1technical.net/f1db/teams/109) | See source | Unverified |
 | [vanwall.png](docs/assets/images/team-logos/vanwall.png) | [F1Technical · Vanwall.gif](https://www.f1technical.net/f1db/teams/8) | See source | Unverified |
 | [venturi.png](docs/assets/images/team-logos/venturi.png) | [TheSportsDB · oedu0w1744539082.png](https://www.thesportsdb.com/team/151887-venturi) | See source | Unverified |
 | [veritas.png](docs/assets/images/team-logos/veritas.png) | [Wikimedia Commons · Veritas logo.png](https://commons.wikimedia.org/wiki/File:Veritas_logo.png) | PerOX | Public domain |
-| [virgin.png](docs/assets/images/team-logos/virgin.png) | [Source unverified · Virgin Racing logo.png](https://en.wikipedia.org/wiki/File:Virgin_Racing_logo.png) | See source | Fair use |
+| [virgin.png](docs/assets/images/team-logos/virgin.png) | [English Wikipedia · Virgin Racing logo.png](https://en.wikipedia.org/wiki/File:Virgin_Racing_logo.png) | See source | Fair use on Wikipedia |
 | [williams-w.png](docs/assets/images/team-logos/williams-w.png) | [formula1.com · 2026williamslogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [williams.png](docs/assets/images/team-logos/williams.png) | [formula1.com · 2026williamslogo](https://www.formula1.com/en/teams) | See source | Unverified |
 | [wolf-williams.png](docs/assets/images/team-logos/wolf-williams.png) | [Wikimedia Commons · Atlassian Williams F1 Team logo.svg](https://commons.wikimedia.org/wiki/File:Atlassian_Williams_F1_Team_logo.svg) | Atlassian Williams F1 Team | Public domain |
