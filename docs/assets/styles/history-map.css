@@ -431,11 +431,9 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 aside table.nlb td:last-child{white-space:normal;min-width:140px}
 #tip .big-logo+b{display:block;text-align:center;font-size:14px}
 .trk-n .dot,.tag .dot{flex:none}
-.kv{gap:8px 16px;margin-top:14px;padding:10px 2px;border-block:1px solid var(--line)}
-.kv div{background:none;border-radius:0;padding:0}
-.kv b{font-size:19px;font-variant-numeric:tabular-nums}
-.kv span{display:block;margin-top:1px}
-.kv.kv6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.kv b{font-variant-numeric:tabular-nums}
+.kv.kv6{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.kv.kv6 div{padding:6px 8px}
 .kv-sub{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:8px}
 @media(max-width:520px){.kv.kv6{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* ranked people list */
@@ -511,7 +509,4 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 @media(max-width:520px){.prs{grid-template-columns:22px 30px minmax(0,1fr) auto;column-gap:8px}.prs .av{width:30px;height:30px}.prs.yr{grid-template-columns:36px 30px minmax(0,1fr) auto}}
 .sn h4 .h3n{margin-left:6px;color:var(--mut);letter-spacing:0}
 .tl.tl2 .tl-n .note{font-weight:400}
-.facts{gap:0 18px;padding:8px 0;border-block:1px solid var(--line)}
-.facts div{background:none;border:0;border-radius:0;padding:5px 0}
-.facts b{font-size:17px}
 @media(max-width:520px){.pr-s{white-space:normal}}
