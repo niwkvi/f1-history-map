@@ -1157,8 +1157,9 @@ function route(h = decodeURIComponent(location.hash.slice(1))) {
   if (VIEWS.includes(h)) { if (h !== st.view) setView(h); return; }
   if (byRef[h] != null) { if (!['teams', 'drivers'].includes(st.view)) setView('teams'); if (!(st.sel.length === 1 && st.sel[0] === byRef[h])) { st.sel = []; select(byRef[h], false, 'auto'); } }
 }
-function renderPick() { updSel(); $('pick').innerHTML = st.sel.map((d, i) => `<span style="background:${SELC[i]};color:${txtOn(SELC[i])}">${esc(D[d][1])} <button data-x="${d}" aria-label="Remove">✕</button></span>`).join('') + (st.sel.length >= 2 ? `<button id="cmpbtn">Compare ${st.sel.length}</button>` : ''); }
-$('pick').onclick = e => { if (e.target.id === 'cmpbtn') { open(comparePanel, true); selPanel = true; return; } const b = e.target.closest('[data-x]'); if (b) { st.sel = st.sel.filter(x => x !== +b.dataset.x); renderPick(); redraw(); setHash(); } };
+function renderPick() { updSel(); $('pick').innerHTML = st.sel.map((d, i) => `<span style="background:${SELC[i]};color:${txtOn(SELC[i])}" data-o="${d}" title="Open ${esc(D[d][0])}">${esc(D[d][1])} <button data-x="${d}" aria-label="Remove">✕</button></span>`).join('') + (st.sel.length >= 2 ? `<button id="cmpbtn">Compare ${st.sel.length}</button>` : ''); }
+$('pick').onclick = e => { if (e.target.id === 'cmpbtn') { open(comparePanel, true); selPanel = true; return; } const b = e.target.closest('[data-x]'); if (b) { st.sel = st.sel.filter(x => x !== +b.dataset.x); renderPick(); redraw(); setHash(); return; }
+  const o = e.target.closest('[data-o]'); if (o) { open(() => driverPanel(+o.dataset.o)); selPanel = true; } };
 function reveal(d, behavior) {
   if (st.view === 'teams') {
     const point = mapScene?.pos[d]?.at(-1);
@@ -1487,8 +1488,8 @@ function pickTeam(k, y) {
     if (st.view === 'teams' && st.team === k) drawTeams();
   }));
 }
+// closing a driver's card keeps the driver highlighted; the × on their chip in the toolbar clears it
 $('px').addEventListener('click', () => {
-  if (selPanel && st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
   selPanel = false;
   if (st.team) { st.team = null; if (st.view === 'teams') drawTeams(); }
 });
@@ -1497,7 +1498,9 @@ $('dv').addEventListener('mouseleave', hideTip);
 $('dv').addEventListener('click', e => { const r = e.target.closest('.drow,.bar'); if (r) select(+r.dataset.d, e.shiftKey || e.metaKey); });
 addEventListener('keydown', e => { if (e.key === 'Escape') {
   if (expandedCell && st.view === 'teams') { toggleLineup(); return; }
-  $('panel').classList.remove('open'); if (st.team) { st.team = null; redraw(); } if (st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
+  // first Escape closes the card, the next one clears the highlighted drivers
+  if ($('panel').classList.contains('open')) { $('panel').classList.remove('open'); selPanel = false; if (st.team) { st.team = null; redraw(); } return; }
+  if (st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
 } });
 
 /* ---------- controls ---------- */

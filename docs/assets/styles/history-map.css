@@ -643,3 +643,4 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
   .tb .tabs{width:auto;flex:0 1 auto}
   .tb{flex-wrap:wrap}
 }
+.pick span[data-o]{cursor:pointer}
