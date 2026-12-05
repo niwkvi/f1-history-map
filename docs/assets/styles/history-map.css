@@ -432,8 +432,8 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 #tip .big-logo+b{display:block;text-align:center;font-size:14px}
 .trk-n .dot,.tag .dot{flex:none}
 .kv b{font-variant-numeric:tabular-nums}
-.kv.kv6,.kv.kv7{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.kv.kv7{grid-template-columns:repeat(4,minmax(0,1fr))}.kv.kv7 div:last-child{grid-column:span 2}
-.kv.kv6 div,.kv.kv7 div{padding:6px 8px}
+.kv.kv6,.kv.kv8{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.kv.kv8{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kv.kv6 div,.kv.kv8 div{padding:6px 8px}
 .kv-sub{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:8px}
 @media(max-width:520px){.kv.kv6{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* ranked people list */
