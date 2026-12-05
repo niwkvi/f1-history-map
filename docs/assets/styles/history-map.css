@@ -552,3 +552,10 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 .facts .fx-d .lk{font-weight:600}
 .mini{display:inline-flex;align-items:center;gap:4px;vertical-align:middle}
 .mini .av{width:16px;height:16px;box-shadow:none}
+/* title marks: ★ before WDC, trophy before WCC, gold wherever they appear */
+.mk{display:inline-flex;align-items:center;color:light-dark(#b07d00,#f2b705);font-style:normal}
+.mk .trophy{vertical-align:0}
+:is(.badge.gold,#tip .tt-badge.gold,.wdc-l) .mk{color:inherit}
+.mk{display:inline}
+.mk .trophy{vertical-align:-.12em}
+.kv .mk,.facts .mk,.note .mk{color:light-dark(#b07d00,#f2b705)}
