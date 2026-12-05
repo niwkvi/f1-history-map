@@ -56,7 +56,7 @@
    COLOUR and TYPE: carbon black / paper white, F1 red for chrome, gold only for titles, one colour per team lineage; Titillium Web.
    LAYOUT: slim title bar, one toolbar row, a two-way sticky scroller (seasons left, teams on top), a slide-in detail panel. */
 :root{color-scheme:light dark;--bg:light-dark(#f4f4f1,#121317);--pan:light-dark(#ffffff,#1a1c21);--ink:light-dark(#16161b,#eceef2);
---mut:light-dark(#5f616a,#a3a7b1);--line:light-dark(#dddcd5,#2b2e36);--red:#e10600;--gold:#f2b705;--swap:#ff8a00;--contro:#d97706;--red-text:light-dark(#c40500,#ff5a4f);--gold-text:light-dark(#8a6200,#f2b705);--chipline:light-dark(#fff,#0f1013);--tint:.15;--num:"Saira Condensed","Titillium Web",system-ui,sans-serif}
+--mut:light-dark(#5f616a,#a3a7b1);--line:light-dark(#dddcd5,#2b2e36);--red:#e10600;--gold:#f2b705;--swap:#ff8a00;--contro:#d97706;--red-text:light-dark(#c40500,#ff5a4f);--gold-text:light-dark(#8a6200,#f2b705);--chipline:light-dark(#fff,#0f1013);--tint:.15;--num:"Saira Condensed","Titillium Web",system-ui,sans-serif;--study-inset:16px}
 :root[data-theme=light]{color-scheme:light;--tint:.14}:root[data-theme=dark]{color-scheme:dark;--tint:.11;--logo-background:#eceef2}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--tint:.11}}
 *{box-sizing:border-box;min-width:0;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--mut) 45%,transparent) transparent}
@@ -292,7 +292,7 @@ aside .scroll{overflow-x:auto}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin-right:5px;border:1px solid #0003}
 .arrow{color:var(--swap);font-weight:700;padding:0 3px}
 a{color:inherit}
-.ev{padding:12px 16px;max-width:1120px;margin-inline:auto}
+.ev{padding:12px var(--study-inset);max-width:1120px;margin-inline:auto}
 .evc{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
 .evc .yr{font-size:24px;font-weight:700;line-height:1}
 .evc h4{margin:0;font-size:17px}
@@ -304,7 +304,7 @@ a{color:inherit}
 .bd.k{background:var(--ink);color:var(--bg)}.bd.c{background:var(--contro);color:#000}
 .dec{font-size:30px;font-weight:700;margin:22px 0 0;border-bottom:3px solid var(--red)}
 .note{font-size:12.5px;color:var(--mut)}
-.sv{padding:8px 16px 60px;max-width:1120px;margin-inline:auto}
+.sv{padding:8px var(--study-inset) 60px;max-width:1120px;margin-inline:auto}
 .sn{border-top:4px solid var(--ink);padding:16px 0 22px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 28px;content-visibility:auto;contain-intrinsic-block-size:auto 850px}
 .sn h2{grid-column:1/-1;margin:0;font-size:40px;line-height:1;font-weight:700;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
 .sn h2 small{font-size:15px;font-weight:600;color:var(--mut)}
@@ -570,7 +570,7 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 .mk .trophy{vertical-align:-.12em}
 .kv .mk,.facts .mk,.note .mk{color:var(--gold-text)}
 /* Grands Prix: a card per Grand Prix with its latest layout, then a panel with circuits, layouts and races */
-.gp-wrap{padding:16px;max-width:1120px;margin-inline:auto}
+.gp-wrap{padding:16px var(--study-inset);max-width:1120px;margin-inline:auto}
 .gp-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:12px}
 .gp-top .note{margin:0}
 .gp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
@@ -597,7 +597,7 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 .gp-lay .trk-svg{width:84px;height:84px}
 .gp-lay figcaption{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:12px;line-height:1.3}
 .gp-lay figcaption span{color:var(--mut)}
-@media(max-width:520px){.gp-wrap{padding:10px}.gp-grid{grid-template-columns:1fr}}
+@media(max-width:520px){:root{--study-inset:12px}.gp-wrap{padding-block:10px}.gp-grid{grid-template-columns:1fr}}
 .gp-note{margin:0 0 8px;font-size:14px;line-height:1.45}
 .gp-corners{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 10px}
 .gp-corners .who-cap{margin-right:4px}
@@ -678,7 +678,7 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 @media(max-width:480px){
   .evc{grid-template-columns:minmax(0,1fr);gap:4px}
   .evc .yr{font-size:18px}
-  .ev{padding:10px 12px}
+  .ev{padding-block:10px}
   .sc.rail{right:54px}
   #yrail{width:54px}
   #yrail i span{right:22px}
@@ -762,5 +762,5 @@ a[target="_blank"]:not(:has(img))::after{content:"";display:inline-block;width:.
 .rmb .ic{width:12px;height:12px;vertical-align:-1px}
 
 /* large figures in the condensed numeral face */
-:is(.sn h2,.dec,.evc .yr,.kv b,#tip .tt-k b,.svh>b){font-family:var(--num);font-weight:700;letter-spacing:.01em}
+.display-num,:is(.sn h2,.dec,.evc .yr,.kv b,#tip .tt-k b,.svh>b){font-family:var(--num);font-weight:700;letter-spacing:.01em}
 .sn h2 small{font-family:"Titillium Web",system-ui,sans-serif;letter-spacing:0}
