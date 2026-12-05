@@ -1,6 +1,22 @@
 {
   "events": [
     {
+      "y": 1981,
+      "t": "Lotus 88",
+      "s": "Lotus designed the 88 with a separate structure to carry aerodynamic loads and work with the new ground-clearance rules. The design was ruled ineligible and never started a Grand Prix.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Lotus_88"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU"
+        ]
+      ]
+    },
+    {
       "y": 1982,
       "t": "1982 San Marino Grand Prix",
       "s": "Several teams boycotted Imola during the FISA–FOCA dispute. After both Renaults retired, the Ferraris of Didier Pironi and Gilles Villeneuve fought for the lead. Pironi passed Villeneuve on the last lap, angering his teammate, who believed Ferrari had asked them to hold position.",
@@ -17,6 +33,74 @@
       ]
     },
     {
+      "y": 1982,
+      "t": "1982 South African Grand Prix",
+      "s": "Drivers led by Niki Lauda refused to take part in practice over the terms of the new super licences. They stayed together at a hotel while the dispute was negotiated, and the Grand Prix went ahead.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/podcast-drivers-on-strike-the-inside-story-of-the-grand-prix-when-the.2E7xMO6hCfx6PhEGxpl5JR"
+        ]
+      ],
+      "raceId": 358,
+      "date": "1982-01-23",
+      "major": true
+    },
+    {
+      "y": 1982,
+      "date": "1982-03-21",
+      "raceId": 359,
+      "t": "1982 Brazilian Grand Prix",
+      "s": "Brabham’s Nelson Piquet and Williams’s Keke Rosberg lost first and second after protests over the use of water carried for brake cooling to meet the minimum weight. Alain Prost inherited the win. The ruling was followed by a boycott at Imola.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1982_Brazilian_Grand_Prix"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ]
+      ]
+    },
+    {
+      "y": 1984,
+      "t": "1984 Tyrrell Racing controversy",
+      "s": "Scrutineers found lead shot in the water ballast system used by Tyrrell. The authorities excluded the team from the 1984 championship and removed its results for the entire season.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1984_Tyrrell_Racing_controversy"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ],
+        [
+          "Motor Sport archive",
+          "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/"
+        ]
+      ]
+    },
+    {
+      "y": 1992,
+      "t": "Andrea Moda Formula",
+      "s": "Roberto Moreno made Andrea Moda’s only Grand Prix start, at Monaco. The team was excluded from the championship later that year for bringing the sport into disrepute.",
+      "major": false,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Andrea_Moda_Formula"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/beyond-the-grid-perry-mccarthy-on-driving-for-1990s-f1-non-starters-andrea.7hwGk6cDPe9n085g1VAAUD"
+        ]
+      ]
+    },
+    {
       "y": 1994,
       "t": "1994 Australian Grand Prix",
       "s": "Michael Schumacher arrived at the Adelaide finale one point ahead of Damon Hill. They collided as Hill attempted to pass, and both retired. Nigel Mansell won the race and Schumacher took his first drivers’ title by one point.",
@@ -29,6 +113,76 @@
         [
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/1994_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1994,
+      "t": "Allegations of cheating during the 1994 Formula One World Championship",
+      "s": "The FIA found a launch-control function in Benetton’s software, but did not establish that it had been used in a race. Jos Verstappen’s refuelling fire at Hockenheim prompted a separate investigation into the team’s fuel equipment.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Allegations_of_cheating_during_the_1994_Formula_One_World_Championship"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ]
+      ]
+    },
+    {
+      "y": 1994,
+      "date": "1994-07-10",
+      "raceId": 556,
+      "t": "1994 British Grand Prix",
+      "s": "Michael Schumacher overtook Damon Hill during the formation lap and was given a stop-and-go penalty. After the penalty was served late, Schumacher was disqualified and separately given a two-race ban.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1994_British_Grand_Prix"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ]
+      ]
+    },
+    {
+      "y": 1997,
+      "t": "1997 European Grand Prix",
+      "s": "Michael Schumacher and Jacques Villeneuve collided as Villeneuve attempted to pass at Jerez. Schumacher retired and was later excluded from the Drivers’ Championship. Villeneuve finished third and won the title.",
+      "sources": [
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/from-infamous-title-deciders-to-home-race-heartbreaks-7-of-the-most-dramatic.3gUysRekRcxhLJ1MgzvFDZ"
+        ]
+      ],
+      "raceId": 614,
+      "date": "1997-10-26",
+      "major": true
+    },
+    {
+      "y": 2005,
+      "date": "2005-04-24",
+      "raceId": 735,
+      "t": "2005 San Marino Grand Prix",
+      "s": "The FIA appealed after BAR’s cars initially passed post-race scrutiny. The appeal court disqualified Jenson Button and Takuma Sato following a minimum-weight infringement and suspended BAR from the next two Grands Prix.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2005_San_Marino_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/2005/races/774/san-marino/race-result"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
       ]
     },
@@ -55,6 +209,65 @@
       "date": "2005-06-19"
     },
     {
+      "y": 2007,
+      "t": "2007 Formula One espionage controversy",
+      "s": "The FIA initially imposed no penalty after McLaren was found to possess confidential Ferrari documents. A second hearing after new evidence emerged excluded McLaren from the Constructors’ Championship and imposed a $100 million fine. Its drivers kept their points.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2007_Formula_One_espionage_controversy"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/top-10-ferrari-bombshells-in-f1.2lEYoNLqh22UwCygWqeMc6"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ]
+      ]
+    },
+    {
+      "y": 2008,
+      "date": "2008-09-28",
+      "raceId": 800,
+      "t": "Renault Formula One crash controversy",
+      "s": "Nelson Piquet Jr deliberately crashed during the 2008 Singapore Grand Prix as part of a Renault plan to trigger the safety car after Fernando Alonso had stopped. Alonso won and was not found to have taken part in the plan. The FIA case followed in 2009.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Renault_Formula_One_crash_controversy"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ],
+        [
+          "Autosport reporting",
+          "https://www.autosport.com/f1/news/a-journalists-notes-on-the-crashgate-scandal-5080573/5080573/"
+        ]
+      ]
+    },
+    {
+      "y": 2013,
+      "date": "2013-06-21",
+      "t": "2013 Formula One tyre controversy",
+      "s": "Mercedes ran a current car in a private tyre test for Pirelli. The FIA International Tribunal reprimanded both parties and excluded Mercedes from that year’s young-driver test.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2013_Formula_One_tyre_controversy"
+        ],
+        [
+          "FIA International Tribunal",
+          "https://www.fia.com/news/international-tribunal-0"
+        ]
+      ]
+    },
+    {
       "y": 2014,
       "t": "2014 Australian Grand Prix",
       "s": "Daniel Ricciardo finished second on his Red Bull debut, but the stewards disqualified him after finding that his car had repeatedly exceeded the 100 kg/h fuel-flow limit. Kevin Magnussen moved up to second and Jenson Button to third.",
@@ -67,6 +280,40 @@
         [
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/2014_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "date": "2020-03-05",
+      "t": "Ferrari power unit settlement",
+      "s": "The FIA reached a confidential settlement with Ferrari after investigating its 2019 power unit. Seven rival teams challenged the handling of the case. The FIA said it had been unable to establish a breach conclusively.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Ferrari_SF90"
+        ],
+        [
+          "FIA statement",
+          "https://api.fia.com/news/fia-statement-following-communication-seven-formula-1-teams"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "date": "2020-03-13",
+      "t": "2020 Australian Grand Prix",
+      "s": "The opening round in Melbourne was cancelled before the first practice session after a McLaren team member tested positive for COVID-19 and the team withdrew.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2020_Australian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/formula-1-fia-and-agpc-announce-cancellation-of-the-2020-season-grand.KKpXZDcd77WbO6T0MGoO7"
         ]
       ]
     },
@@ -103,6 +350,81 @@
       ]
     },
     {
+      "y": 2021,
+      "date": "2021-11-14",
+      "raceId": 1054,
+      "t": "2021 São Paulo Grand Prix",
+      "s": "Hamilton was excluded from Friday qualifying after his Mercedes failed a rear-wing test, sending him to the back for the sprint. The stewards also fined Verstappen €50,000 for touching Hamilton’s wing in parc fermé.",
+      "major": false,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_S%C3%A3o_Paulo_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/breaking-hamilton-disqualified-from-brazil-qualifying-after-drs-infringement.2YCYCpsnUQMcsUbN33fBB3"
+        ],
+        [
+          "Autosport",
+          "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
+        ]
+      ]
+    },
+    {
+      "y": 2022,
+      "date": "2022-03-27",
+      "raceId": 1059,
+      "t": "2022 Saudi Arabian Grand Prix",
+      "s": "An attack on a nearby oil facility raised security concerns during Friday practice. Formula 1 and the FIA announced that the race would go ahead after discussions with teams and drivers.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2022_Saudi_Arabian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/formula-1-and-fia-statement-on-the-saudi-arabian%20grand-prix.2iapJERWPKRQeByhgeO3cj"
+        ]
+      ]
+    },
+    {
+      "y": 2022,
+      "date": "2022-10-09",
+      "raceId": 1075,
+      "t": "2022 Japanese Grand Prix",
+      "s": "A recovery vehicle was sent out in poor visibility while cars were still on track. The FIA reviewed its procedures after the race. Max Verstappen also clinched the championship after full points were awarded for the shortened race.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2022_Japanese_Grand_Prix"
+        ],
+        [
+          "FIA recovery review",
+          "https://www.fia.com/sites/default/files/2022_f1_japanese_gp_car_recovery_review_final_v3_rdl.pdf"
+        ]
+      ]
+    },
+    {
+      "y": 2022,
+      "date": "2022-10-28",
+      "t": "Red Bull’s 2021 cost cap breach",
+      "s": "The FIA found that Red Bull had exceeded the 2021 cost cap. An agreement announced in 2022 imposed a $7 million fine and reduced the team’s aerodynamic testing allowance by 10% for 12 months.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_Formula_One_World_Championship"
+        ],
+        [
+          "FIA breach agreement",
+          "https://www.fia.com/news/accepted-breach-agreement-between-red-bull-racing-team-and-fia-breach-2021-fia-formula-one"
+        ]
+      ]
+    },
+    {
       "y": 2023,
       "t": "2023 Las Vegas Grand Prix",
       "s": "A loose drain cover damaged Carlos Sainz’s Ferrari early in first practice, which was abandoned. Ferrari had to replace the car’s energy store, triggering a ten-place grid penalty because he had already used his permitted allocation.",
@@ -115,32 +437,62 @@
       ]
     },
     {
-      "y": 1982,
-      "t": "1982 South African Grand Prix",
-      "s": "Drivers led by Niki Lauda refused to take part in practice over the terms of the new super licences. They stayed together at a hotel while the dispute was negotiated, and the Grand Prix went ahead.",
+      "y": 2023,
+      "date": "2023-03-19",
+      "raceId": 1081,
+      "t": "2023 Saudi Arabian Grand Prix",
+      "s": "Fernando Alonso initially lost third place when stewards added a penalty for work on his car while he served an earlier penalty. The decision was overturned on review and his 100th podium was reinstated.",
+      "major": false,
       "sources": [
         [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2023_Saudi_Arabian_Grand_Prix"
+        ],
+        [
           "Formula 1",
-          "https://www.formula1.com/en/latest/article/podcast-drivers-on-strike-the-inside-story-of-the-grand-prix-when-the.2E7xMO6hCfx6PhEGxpl5JR"
+          "https://www.formula1.com/en/latest/article/breaking-fernando-alonsos-saudi-arabian-grand-prix-podium-reinstated-after.1QaHGAtZu9W5k6nYsnR1id"
         ]
-      ],
-      "raceId": 358,
-      "date": "1982-01-23",
-      "major": true
+      ]
     },
     {
-      "y": 1997,
-      "t": "1997 European Grand Prix",
-      "s": "Michael Schumacher and Jacques Villeneuve collided as Villeneuve attempted to pass at Jerez. Schumacher retired and was later excluded from the Drivers’ Championship. Villeneuve finished third and won the title.",
+      "y": 2023,
+      "date": "2023-04-02",
+      "raceId": 1082,
+      "t": "2023 Australian Grand Prix",
+      "s": "A late standing restart triggered several collisions and a third red flag. Race control reverted to the previous running order for the final lap, and the stewards rejected Haas’s protest against the result.",
+      "major": true,
       "sources": [
         [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2023_Australian_Grand_Prix"
+        ],
+        [
           "Formula 1",
-          "https://www.formula1.com/en/latest/article/from-infamous-title-deciders-to-home-race-heartbreaks-7-of-the-most-dramatic.3gUysRekRcxhLJ1MgzvFDZ"
+          "https://www.formula1.com/en/latest/article/breaking-haas-protest-results-of-2023-australian-grand-prix.2VIj7H2Oe3V3AAPGESJOdd"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ],
-      "raceId": 614,
-      "date": "1997-10-26",
-      "major": true
+      ]
+    },
+    {
+      "y": 2024,
+      "date": "2024-07-21",
+      "raceId": 1114,
+      "t": "2024 Hungarian Grand Prix",
+      "s": "McLaren’s pit strategy put Lando Norris ahead of teammate Oscar Piastri. After repeated radio requests Norris returned the lead, and Piastri took his first Grand Prix win.",
+      "major": false,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2024_Hungarian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/piastri-wins-hungarian-grand-prix-as-norris-belatedly-hands-back-lead-in.70F4mNzYrbmvNYaj8KXm18"
+        ]
+      ]
     }
   ],
   "regulations": {
@@ -162,6 +514,40 @@
   },
   "race_stories": [
     {
+      "y": 1950,
+      "date": "1950-05-13",
+      "raceId": 1,
+      "t": "1950 British Grand Prix",
+      "s": "Silverstone hosted the first World Championship round. Giuseppe Farina started from pole, set the fastest lap and led an Alfa Romeo sweep of the podium.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1950_British_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/who-was-giuseppe-farina-f1s-first-winner-and-world-champion.2F9v3g8tSavnqiL9wUjYAx"
+        ]
+      ]
+    },
+    {
+      "y": 1950,
+      "date": "1950-09-03",
+      "raceId": 7,
+      "t": "1950 Italian Grand Prix",
+      "s": "At the first championship finale, Juan Manuel Fangio retired from both his own car and the Alfa Romeo he took over from Piero Taruffi. Giuseppe Farina won at Monza and became the first Formula 1 world champion.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1950_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-nino-farina.42vZMEuSei8avz76yMDHpf"
+        ]
+      ]
+    },
+    {
       "y": 1951,
       "t": "1951 French Grand Prix",
       "s": "Luigi Fagioli and Juan Manuel Fangio shared the winning Alfa Romeo at Reims. The official result lists both drivers in first place.",
@@ -173,6 +559,231 @@
       ],
       "raceId": 11,
       "date": "1951-07-01"
+    },
+    {
+      "y": 1951,
+      "date": "1951-10-28",
+      "raceId": 15,
+      "t": "1951 Spanish Grand Prix",
+      "s": "Alberto Ascari took pole at Pedralbes but ran into tyre trouble. Juan Manuel Fangio won the race for Alfa Romeo and secured his first world title.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1951_Spanish_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-the-spanish-grand-prix.3xbR37rPAzRLLis33fy9Mj"
+        ]
+      ]
+    },
+    {
+      "y": 1953,
+      "t": "1953 Argentine Grand Prix",
+      "s": "The first championship race in Argentina drew crowds close to the circuit. Giuseppe Farina crashed into spectators, killing and injuring people. Alberto Ascari won the race.",
+      "raceId": 24,
+      "date": "1953-01-18",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1953_Argentine_Grand_Prix"
+        ],
+        [
+          "Race report",
+          "https://www.grandprix.com/races/argentine-gp-1953.html"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1953/races/117/argentina/race-result"
+        ]
+      ]
+    },
+    {
+      "y": 1955,
+      "date": "1955-01-16",
+      "raceId": 42,
+      "t": "1955 Argentine Grand Prix",
+      "s": "In extreme heat at Buenos Aires, drivers took turns in the same cars to get through the race. Juan Manuel Fangio completed all 96 laps himself and won for Mercedes.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1955_Argentine_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1955/races"
+        ]
+      ]
+    },
+    {
+      "y": 1955,
+      "date": "1955-05-22",
+      "raceId": 43,
+      "t": "1955 Monaco Grand Prix",
+      "s": "Alberto Ascari crashed into the harbour and escaped. After the leading Mercedes cars retired, Maurice Trintignant won for Ferrari, becoming the first Frenchman to win a championship Grand Prix.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1955_Monaco_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/90-years-on-why-monaco-still-retains-the-magic.OUHMG1RZHuF7lWv3m3Gpy"
+        ]
+      ]
+    },
+    {
+      "y": 1956,
+      "date": "1956-09-02",
+      "raceId": 56,
+      "t": "1956 Italian Grand Prix",
+      "s": "When Juan Manuel Fangio’s Ferrari failed at Monza, Peter Collins gave up his own car despite still having a chance at the title. They shared second place and Fangio won his fourth championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1956_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/10-times-the-title-fight-was-separated-by-a-point-or-less-at-the-halfway.3vbrKRFtNi6mCCetGVk8W5"
+        ]
+      ]
+    },
+    {
+      "y": 1957,
+      "date": "1957-07-20",
+      "raceId": 61,
+      "t": "1957 British Grand Prix",
+      "s": "Stirling Moss took over Tony Brooks’s Vanwall after his own car developed trouble. They shared victory at Aintree, giving a British constructor its first World Championship race win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1957_British_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1957/races/154/great-britain/race-result"
+        ]
+      ]
+    },
+    {
+      "y": 1957,
+      "date": "1957-08-04",
+      "raceId": 62,
+      "t": "1957 German Grand Prix",
+      "s": "A slow pit stop left Juan Manuel Fangio well behind the Ferraris of Mike Hawthorn and Peter Collins. He caught and passed both at the Nürburgring to earn his final Grand Prix victory and fifth title.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1957_German_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd"
+        ]
+      ]
+    },
+    {
+      "y": 1958,
+      "date": "1958-10-19",
+      "raceId": 75,
+      "t": "1958 Moroccan Grand Prix",
+      "s": "Stirling Moss won at Casablanca, but second place gave Mike Hawthorn the drivers’ title by one point. Hawthorn became the first British drivers’ champion, and Vanwall won the inaugural constructors’ championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1958_Moroccan_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1958/drivers"
+        ]
+      ]
+    },
+    {
+      "y": 1959,
+      "date": "1959-12-12",
+      "raceId": 84,
+      "t": "1959 United States Grand Prix",
+      "s": "Jack Brabham ran out of fuel while leading at Sebring and pushed his Cooper across the finish line in fourth. That secured his first championship as teammate Bruce McLaren took his first win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1959_United_States_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-united-states-special.2KYqYutdoSJMnSXtrEIuwr"
+        ]
+      ]
+    },
+    {
+      "y": 1960,
+      "date": "1960-06-19",
+      "raceId": 89,
+      "t": "1960 Belgian Grand Prix",
+      "s": "Chris Bristow and Alan Stacey died in separate accidents during the race at Spa. Stirling Moss and Mike Taylor had already been injured in practice crashes that weekend.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1960_Belgian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-jim-clark.2xXQsIYM7LBHJrP4Gw6rRD"
+        ]
+      ]
+    },
+    {
+      "y": 1961,
+      "date": "1961-09-10",
+      "raceId": 101,
+      "t": "1961 Italian Grand Prix",
+      "s": "Wolfgang von Trips and spectators were killed after his Ferrari collided with Jim Clark’s Lotus at Monza. Teammate Phil Hill won the race and became the first American Formula 1 world champion.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1961_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1961/races/194/italy/race-result"
+        ]
+      ]
+    },
+    {
+      "y": 1964,
+      "date": "1964-10-25",
+      "raceId": 131,
+      "t": "1964 Mexican Grand Prix",
+      "s": "Graham Hill fell out of the points after contact with Lorenzo Bandini. Jim Clark then lost the lead to a late engine failure, and Bandini let John Surtees into second, giving Surtees the title by one point.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1964_Mexican_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF"
+        ]
+      ]
+    },
+    {
+      "y": 1966,
+      "date": "1966-06-12",
+      "raceId": 143,
+      "t": "1966 Belgian Grand Prix",
+      "s": "Jackie Stewart crashed in a sudden downpour at Spa and was trapped in his BRM. Graham Hill and Bob Bondurant helped free him. The accident became a turning point in Stewart’s campaign for better safety.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1966_Belgian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-jackie-stewart.18715uErEG7LS83UDkeqP4"
+        ]
+      ]
     },
     {
       "y": 1968,
@@ -187,6 +798,86 @@
       "date": "1968-04-07"
     },
     {
+      "y": 1969,
+      "date": "1969-05-04",
+      "raceId": 175,
+      "t": "1969 Spanish Grand Prix",
+      "s": "The Lotus cars of Graham Hill and Jochen Rindt crashed separately after their high rear wings failed at Montjuïc. The failures helped bring about a ban on the tall, suspension-mounted wings.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1969_Spanish_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/floods-flying-cars-and-collapsing-drivers-5-crazy-street-circuit-debuts-from.2N6plQjV1gmTRxsmedA1Ca"
+        ]
+      ]
+    },
+    {
+      "y": 1970,
+      "date": "1970-10-04",
+      "raceId": 196,
+      "t": "1970 United States Grand Prix",
+      "s": "Emerson Fittipaldi took his first Grand Prix win at Watkins Glen. Jacky Ickx finished fourth and lost his chance to catch Jochen Rindt, who became Formula 1’s only posthumous world champion.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1970_United_States_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/information/drivers-hall-of-fame-jochen-rindt.297CPloKgJFry8fsI3oVyx"
+        ]
+      ]
+    },
+    {
+      "y": 1973,
+      "date": "1973-09-23",
+      "raceId": 234,
+      "t": "1973 Canadian Grand Prix",
+      "s": "Formula 1 used a safety car for the first time at Mosport. It picked up the wrong car in a race already complicated by tyre stops, and officials took hours to confirm Peter Revson as the winner.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1973_Canadian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-the-canadian-grand-prix.b2X08bYGm8aYS430zVgly"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 1975,
+      "date": "1975-08-17",
+      "raceId": 262,
+      "t": "1975 Austrian Grand Prix",
+      "s": "Rain stopped the race early and only half points counted. Vittorio Brambilla took his only Formula 1 victory, then spun after crossing the line. Earlier that weekend, Mark Donohue suffered fatal injuries in a practice crash that also killed marshal Manfred Schaller.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1975_Austrian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/belgium-grand-prix-facts-and-stats-spa-marathon-produces-shortest-race-in-f1.7JD88YVWwhEFiHYClastlw"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ],
+        [
+          "Wikipedia driver fatality register",
+          "https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities"
+        ]
+      ]
+    },
+    {
       "y": 1976,
       "t": "1976 German Grand Prix",
       "s": "Niki Lauda suffered severe burns in a crash at the Nürburgring. He returned six weeks later at Monza and finished fourth.",
@@ -198,6 +889,69 @@
       ],
       "raceId": 274,
       "date": "1976-08-01"
+    },
+    {
+      "y": 1976,
+      "date": "1976-10-24",
+      "raceId": 280,
+      "t": "1976 Japanese Grand Prix",
+      "s": "Niki Lauda withdrew in heavy rain at Fuji. James Hunt recovered after a late tyre stop to finish third, enough to win the championship by a single point.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1976_Japanese_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/on-this-day-50-years-ago-the-iconic-1976-formula-1-season-that-inspired-rush.Otn39lw7ILaJlV0jR0KOo"
+        ]
+      ]
+    },
+    {
+      "y": 1978,
+      "date": "1978-09-10",
+      "raceId": 311,
+      "t": "1978 Italian Grand Prix",
+      "s": "A first-lap pile-up stopped the race at Monza. Ronnie Peterson died the next day from complications of his injuries. Mario Andretti, his Lotus teammate and sole remaining title rival, secured the championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1978_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1978/races/404/italy/race-result"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ],
+        [
+          "Wikipedia driver fatality register",
+          "https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities"
+        ]
+      ]
+    },
+    {
+      "y": 1981,
+      "t": "1981 Belgian Grand Prix",
+      "s": "Osella mechanic Giovanni Amadeo suffered fatal injuries in the crowded pit lane during practice. In a separate incident at the start, Arrows mechanic Dave Luckett was injured while attending to a stalled car.",
+      "raceId": 347,
+      "date": "1981-05-17",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1981_Belgian_Grand_Prix"
+        ],
+        [
+          "Contemporary race report",
+          "https://www.motorsportmagazine.com/archive/article/june-1981/46/grote-prijs-van-belgie-6/"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
     },
     {
       "y": 1982,
@@ -217,6 +971,137 @@
       "date": "1982-05-23"
     },
     {
+      "y": 1982,
+      "t": "1982 Canadian Grand Prix",
+      "s": "Didier Pironi stalled from pole at the start. Riccardo Paletti struck the stationary Ferrari and was fatally injured. The race was stopped and restarted.",
+      "raceId": 365,
+      "date": "1982-06-13",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1982_Canadian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/results/1982/races/444/canada/race-result"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 1984,
+      "date": "1984-06-03",
+      "raceId": 394,
+      "t": "1984 Monaco Grand Prix",
+      "s": "The race was stopped in heavy rain while Ayrton Senna’s Toleman was closing on Alain Prost. Prost kept the win, Senna took his first podium and half points were awarded.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1984_Monaco_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/what-makes-the-formula-1-monaco-grand-prix-special-and-why-you-should-see-it.2oXLTe7OTB8EUf0VWSi5qQ"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 1984,
+      "date": "1984-07-08",
+      "raceId": 397,
+      "t": "1984 Dallas Grand Prix",
+      "s": "Extreme heat broke up the temporary track surface. Keke Rosberg won, while pole-sitter Nigel Mansell collapsed in the heat while trying to push his stopped Lotus across the line.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1984_Dallas_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/floods-flying-cars-and-collapsing-drivers-5-crazy-street-circuit-debuts-from.2N6plQjV1gmTRxsmedA1Ca"
+        ]
+      ]
+    },
+    {
+      "y": 1985,
+      "date": "1985-04-21",
+      "raceId": 406,
+      "t": "1985 Portuguese Grand Prix",
+      "s": "Ayrton Senna started from pole at a rain-soaked Estoril and controlled the race for Lotus. It was the first Grand Prix win of his career.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1985_Portuguese_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/he-obliterated-the-opposition-remembering-sennas-first-f1-win.1nwtFllIepudRwA7iesUaj"
+        ]
+      ]
+    },
+    {
+      "y": 1986,
+      "date": "1986-10-26",
+      "raceId": 436,
+      "t": "1986 Australian Grand Prix",
+      "s": "Nigel Mansell’s tyre failed at high speed in Adelaide. Williams brought Nelson Piquet in for a precautionary stop, leaving Alain Prost to win both the race and the championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1986_Australian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/formula-one-racings-greatest-title-showdowns.73LmegYX1AuPDL9cnWR1no"
+        ]
+      ]
+    },
+    {
+      "y": 1988,
+      "t": "1988 Japanese Grand Prix",
+      "s": "Ayrton Senna stalled on the grid at Suzuka. He got going again, recovered through the field and passed teammate Alain Prost for the win, securing his first world title.",
+      "raceId": 467,
+      "date": "1988-10-30",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1988_Japanese_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/10-moments-of-ayrton-senna-brilliance-f1.5IhUxFnCQEJEXjLTqwUUg0"
+        ]
+      ]
+    },
+    {
+      "y": 1991,
+      "date": "1991-11-03",
+      "raceId": 516,
+      "t": "1991 Australian Grand Prix",
+      "s": "Torrential rain forced the race to be stopped and the results were taken after 14 laps. Ayrton Senna won with half points. It stood as the shortest championship race until Spa in 2021.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1991_Australian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/belgium-grand-prix-facts-and-stats-spa-marathon-produces-shortest-race-in-f1.7JD88YVWwhEFiHYClastlw"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
       "y": 1994,
       "t": "1994 San Marino Grand Prix",
       "s": "Roland Ratzenberger died after a crash in qualifying and Ayrton Senna died after a crash in the race. In response, the FIA began a programme of circuit and barrier safety changes.",
@@ -228,6 +1113,256 @@
       ],
       "raceId": 551,
       "date": "1994-05-01"
+    },
+    {
+      "y": 1995,
+      "date": "1995-06-11",
+      "raceId": 570,
+      "t": "1995 Canadian Grand Prix",
+      "s": "Jean Alesi inherited the lead after Michael Schumacher had gearbox trouble and took his only Formula 1 win. When his Ferrari ran out of fuel after the finish, Schumacher gave him a lift back to the pits.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1995_Canadian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/do-you-remember-alesis-one-and-only-grand-prix-win-in-canada.3QowEmSCVJp6uGjIr6Vde2"
+        ]
+      ]
+    },
+    {
+      "y": 1996,
+      "date": "1996-05-19",
+      "raceId": 587,
+      "t": "1996 Monaco Grand Prix",
+      "s": "Olivier Panis won from 14th on the grid in a wet race that rewarded his switch to slicks. Only the three podium finishers were still running at the chequered flag, although other drivers were classified.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1996_Monaco_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/in-numbers-the-monaco-grand-prix.5xT8qxP0u6LKmBeaxAeMEE"
+        ]
+      ]
+    },
+    {
+      "y": 1996,
+      "date": "1996-06-02",
+      "raceId": 588,
+      "t": "1996 Spanish Grand Prix",
+      "s": "Michael Schumacher took his first win for Ferrari in heavy rain at Barcelona. Only Jean Alesi and Jacques Villeneuve finished on the same lap as him.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1996_Spanish_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/watch-live-join-our-stream-of-schumachers-first-ferrari-win-the-1996-spanish.5NNSlONZoOcnpv1sQA0fLD"
+        ]
+      ]
+    },
+    {
+      "y": 1998,
+      "date": "1998-08-30",
+      "raceId": 627,
+      "t": "1998 Belgian Grand Prix",
+      "s": "An opening-lap pile-up in heavy rain triggered a red flag. At the restart Michael Schumacher eventually led, then collided with David Coulthard while lapping him. Damon Hill led Ralf Schumacher home for Jordan’s first win and a one-two.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1998_Belgian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/were-streaming-the-1998-belgian-grand-prix-heres-why-you-should-watch.5PlRdiNnw4SUXbLqfnTDmB"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 1999,
+      "date": "1999-09-26",
+      "raceId": 644,
+      "t": "1999 European Grand Prix",
+      "s": "Changing weather and retirements overturned the order at the Nürburgring. Johnny Herbert took Stewart Grand Prix’s only win and teammate Rubens Barrichello finished third.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1999_European_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/greatest-races-19-herbert-delivers-a-sensational-shock-victory-for-stewart.38tFIgjEgLjVnctdGEMhPN"
+        ]
+      ]
+    },
+    {
+      "y": 2000,
+      "date": "2000-10-08",
+      "raceId": 662,
+      "t": "2000 Japanese Grand Prix",
+      "s": "Michael Schumacher jumped Mika Häkkinen through the second round of pit stops at Suzuka and won the race. The result ended Ferrari’s 21-year wait for a drivers’ championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2000_Japanese_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/10-of-ferraris-most-iconic-triumphs-on-their-path-to-250-f1-wins.6wf1BhBDKNHI8G6N52Mfp8"
+        ]
+      ]
+    },
+    {
+      "y": 2007,
+      "t": "2007 Brazilian Grand Prix",
+      "s": "Kimi Räikkönen led Felipe Massa home for a Ferrari one-two. Lewis Hamilton’s difficult race and Fernando Alonso’s third place left Räikkönen champion by one point over both McLaren drivers.",
+      "raceId": 785,
+      "date": "2007-10-21",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2007_Brazilian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn"
+        ]
+      ]
+    },
+    {
+      "y": 2008,
+      "date": "2008-11-02",
+      "raceId": 803,
+      "t": "2008 Brazilian Grand Prix",
+      "s": "Felipe Massa won at Interlagos and briefly had enough points for the title. On the last lap Lewis Hamilton passed Timo Glock for fifth, securing his first championship by one point.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2008_Brazilian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF"
+        ]
+      ]
+    },
+    {
+      "y": 2009,
+      "date": "2009-04-05",
+      "raceId": 805,
+      "t": "2009 Malaysian Grand Prix",
+      "s": "Heavy rain stopped the race at Sepang and the field did not restart. Jenson Button was declared the winner, with half points awarded because the race did not reach the required distance.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2009_Malaysian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/the-malaysian-grand-prix-did-you-know-.1SsyzCaENkaNRPGJzC0OJG"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 2009,
+      "t": "2009 Brazilian Grand Prix",
+      "s": "Jenson Button climbed from 14th on the grid to fifth at Interlagos to clinch the drivers’ title. Brawn also secured the constructors’ title in its only season under that name.",
+      "raceId": 819,
+      "date": "2009-10-18",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2009_Brazilian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn"
+        ]
+      ]
+    },
+    {
+      "y": 2010,
+      "date": "2010-11-14",
+      "raceId": 839,
+      "t": "2010 Abu Dhabi Grand Prix",
+      "s": "Four drivers arrived at the finale with a chance of winning the title. Fernando Alonso lost time behind Vitaly Petrov after stopping early, while Sebastian Vettel won the race and his first championship.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2010_Abu_Dhabi_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/the-story-of-the-2010-abu-dhabi-gp-when-four-drivers-went-into-the-season.3Bs0B2zKyXmB8ZccveoPTG"
+        ]
+      ]
+    },
+    {
+      "y": 2011,
+      "date": "2011-06-12",
+      "raceId": 846,
+      "t": "2011 Canadian Grand Prix",
+      "s": "A rain delay and repeated safety-car periods stretched the race beyond four hours. Jenson Button recovered from last place and took the lead when Sebastian Vettel slid wide on the final lap.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2011_Canadian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-the-canadian-grand-prix.b2X08bYGm8aYS430zVgly"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 2012,
+      "date": "2012-11-25",
+      "raceId": 878,
+      "t": "2012 Brazilian Grand Prix",
+      "s": "Sebastian Vettel spun and damaged his Red Bull in a first-lap collision with Bruno Senna. He recovered to sixth, enough to take his third championship with Fernando Alonso second.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2012_Brazilian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/moments-in-time-the-brazilian-grand-prix.5dr3Egu9lleFLsheSjlkQ0"
+        ]
+      ]
+    },
+    {
+      "y": 2014,
+      "t": "2014 Chinese Grand Prix",
+      "s": "The chequered flag was shown to leader Lewis Hamilton one lap early. Under the sporting regulations, the classification was taken at the end of lap 54 rather than the scheduled lap 56.",
+      "date": "2014-04-20",
+      "raceId": 901,
+      "sources": [
+        [
+          "Formula 1 results",
+          "https://www.formula1.com/en/results/2014/races/901/china/race-result"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2014_Chinese_Grand_Prix"
+        ]
+      ]
     },
     {
       "y": 2014,
@@ -245,6 +1380,145 @@
       ],
       "raceId": 912,
       "date": "2014-10-05"
+    },
+    {
+      "y": 2014,
+      "date": "2014-11-23",
+      "raceId": 916,
+      "t": "2014 Abu Dhabi Grand Prix",
+      "s": "Double points were available in the finale. Lewis Hamilton passed pole-sitter Nico Rosberg at the start and won the race and championship, while a loss of hybrid power left Rosberg out of the points.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2014_Abu_Dhabi_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/doing-the-double-hamiltons-route-to-the-2014-title.4DLsOZa9qZk00FoYf2aD6Z"
+        ]
+      ]
+    }
+  ],
+  "track_staff_accidents": [
+    {
+      "y": 1963,
+      "date": "1963-08-04",
+      "raceId": 117,
+      "name": "Günther Schneider",
+      "role": "Red Cross volunteer",
+      "circuit": "Nürburgring",
+      "summary": "He was fatally injured by a wheel from Willy Mairesse’s Ferrari.",
+      "sources": [
+        [
+          "Contemporary race report",
+          "https://www.motorsportmagazine.com/archive/article/september-1963/28/the-25th-german-grand-prix/"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/List_of_N%C3%BCrburgring_fatalities"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ],
+      "event": "German Grand Prix"
+    },
+    {
+      "y": 1977,
+      "date": "1977-03-05",
+      "raceId": 283,
+      "name": "Frederick Jansen van Vuuren",
+      "role": "Track marshal",
+      "circuit": "Kyalami",
+      "summary": "He and driver Tom Pryce died after a collision as marshals responded to a stopped car.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1977_South_African_Grand_Prix"
+        ],
+        [
+          "Wikipedia driver fatality register",
+          "https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ],
+      "event": "South African Grand Prix"
+    },
+    {
+      "y": 2000,
+      "date": "2000-09-10",
+      "raceId": 660,
+      "name": "Paolo Gislimberti",
+      "role": "Track marshal",
+      "circuit": "Monza",
+      "summary": "He was fatally injured by debris from a first-lap collision.",
+      "sources": [
+        [
+          "Contemporary race report",
+          "https://www.grandprix.com/news/monza-officials-confirm-fireman-marshal-dead.html"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2000_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ],
+      "event": "Italian Grand Prix"
+    },
+    {
+      "y": 2001,
+      "date": "2001-03-04",
+      "raceId": 664,
+      "name": "Graham Beveridge",
+      "role": "Track marshal",
+      "circuit": "Albert Park",
+      "summary": "He was fatally injured by a wheel after a collision between Jacques Villeneuve and Ralf Schumacher.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2001_Australian_Grand_Prix"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ],
+      "event": "Australian Grand Prix"
+    },
+    {
+      "y": 2013,
+      "date": "2013-06-09",
+      "raceId": 885,
+      "name": "Mark Robinson",
+      "role": "Track marshal",
+      "circuit": "Circuit Gilles Villeneuve",
+      "summary": "He was fatally injured during the recovery of a car after the race.",
+      "sources": [
+        [
+          "FIA statement",
+          "https://www.fia.com/news/message-condolences"
+        ],
+        [
+          "FIA accident statement",
+          "https://www.fia.com/news/canadian-grand-prix-announcement"
+        ],
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2013_Canadian_Grand_Prix"
+        ],
+        [
+          "Formula 1 Race Events (Kaggle)",
+          "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ],
+      "event": "Canadian Grand Prix"
     }
   ]
 }

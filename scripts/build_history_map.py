@@ -574,6 +574,10 @@ def main():
                     and years_of.loc[x, "min"] - 1 <= f["y"] <= years_of.loc[x, "max"] + 1]
             d = cand[0] if len(cand) == 1 else None
         f["d"] = didx.get(d) if d else None
+    track_staff = history_notes.get("track_staff_accidents", [])
+    fat.extend({**entry, "kind": "championship", "d": None} for entry in track_staff)
+    fat.sort(key=lambda entry: entry["date"])
+
     stories = history_notes["race_stories"]
     story_titles = {story["t"] for story in stories}
     con = [event for event in wiki_controversies(history_notes["events"]) if event["t"] not in story_titles]

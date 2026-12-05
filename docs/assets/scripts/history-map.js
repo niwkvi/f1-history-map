@@ -475,6 +475,9 @@ function historyLinks(entry) {
     `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>`
   ).join(' · ');
 }
+function fatalDetails(entry) {
+  return entry.summary ? `<br>${esc(entry.summary)} ${historyLinks(entry)}` : '';
+}
 function seasonStories(y) {
   const list = storiesByYear[y];
   return list?.length ? `<h3>Race stories</h3>${list.map(story =>
@@ -483,7 +486,8 @@ function seasonStories(y) {
 }
 function drawEvents() {
   const items = [...F.contro.map(e => ({...e, k: 'c'})), ...F.fatal.map(f => ({...f, k: 'k'})), ...stories.map(e => ({...e, k: 's'}))]
-    .filter(e => evFilter === 'all' || e.k === evFilter).sort((a, b) => b.y - a.y || (a.k > b.k ? 1 : -1));
+    .filter(e => evFilter === 'all' || e.k === evFilter)
+    .sort((a, b) => b.y - a.y || (b.date || '').localeCompare(a.date || '') || a.k.localeCompare(b.k));
   let dec = null, h = `<div class="ev"><div class="tabs" style="display:inline-flex;margin-bottom:6px">
    ${[['all', 'All'], ['k', 'Fatal accidents'], ['c', 'Controversies'], ['s', 'Race stories']].map(([k, t]) => `<button data-ef="${k}" aria-pressed="${evFilter === k}">${t}</button>`).join('')}</div>
    <p class="note">Follow the links on each event for race reports, FIA decisions and historical coverage.</p>`;
@@ -493,8 +497,8 @@ function drawEvents() {
     if (e.k !== 'k') h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd ${e.k}">${e.k === 's' ? 'race story' : 'controversy'}</span>${esc(e.t)}</h4><p>${esc(e.s)}</p><p class="note">${e.date ? esc(e.date) + ' · ' : ''}${historyLinks(e)}</p></div></div>`;
     else {
       const kind = {championship: 'championship event', 'non-championship': 'non-championship event', test: 'testing'}[e.kind];
-      h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd k">✝ fatal</span>${e.d != null ? `<span class="lk" data-d="${e.d}">${esc(e.name)}</span>` : esc(e.name)}${e.age ? ', aged ' + esc(e.age) : ''}</h4>
-       <p>${esc(e.date)} · ${esc(e.event)}${e.circuit ? ' · ' + esc(e.circuit) : ''}${e.car ? ' · ' + esc(e.car) : ''}${e.session ? ' · ' + esc(e.session) : ''} <span class="note">(${kind})</span></p>${e.du || e.eu ? `<p class="note">${[e.du && `<a href="${esc(e.du)}" target="_blank" rel="noopener">${esc(e.name)} on Wikipedia ↗</a>`, e.eu && `<a href="${esc(e.eu)}" target="_blank" rel="noopener">${esc(e.event)} ↗</a>`].filter(Boolean).join(' · ')}</p>` : ''}</div></div>`;
+      h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd k">✝ fatal</span>${e.d != null ? `<span class="lk" data-d="${e.d}">${esc(e.name)}</span>` : esc(e.name)}${e.role ? ` <span class="note">· ${esc(e.role)}</span>` : e.age ? ', aged ' + esc(e.age) : ''}</h4>
+       <p>${esc(e.date)} · ${esc(e.event)}${e.circuit ? ' · ' + esc(e.circuit) : ''}${e.car ? ' · ' + esc(e.car) : ''}${e.session ? ' · ' + esc(e.session) : ''} <span class="note">(${kind})</span>${fatalDetails(e)}</p>${e.du || e.eu ? `<p class="note">${[e.du && `<a href="${esc(e.du)}" target="_blank" rel="noopener">${esc(e.name)} on Wikipedia ↗</a>`, e.eu && `<a href="${esc(e.eu)}" target="_blank" rel="noopener">${esc(e.event)} ↗</a>`].filter(Boolean).join(' · ')}</p>` : ''}</div></div>`;
     }
   }
   $('ev').innerHTML = h + '</div>';
@@ -579,7 +583,7 @@ function seasonCard(y) {
     ${debut.length ? `<h4>Debuts (${debut.length})</h4><p style="font-size:14px">${dl(debut)}</p>` : ''}
     ${lastS.length ? `<h4>Final season for (${lastS.length})</h4><p style="font-size:14px">${dl(lastS)}</p>` : ''}
     ${seasonStories(y)}
-    ${ev.k.length || ev.c.length ? `<h4>Events</h4>${ev.k.map(f => `<p>✝ <b>${esc(f.name)}</b> — ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}</p>`).join('')}${ev.c.map(c => `<p>${c.major ? '‼' : '!'} <b>${esc(c.t)}</b>: ${esc(c.s)} ${historyLinks(c)}</p>`).join('')}` : ''}
+    ${ev.k.length || ev.c.length ? `<h4>Events</h4>${ev.k.map(f => `<p>✝ <b>${esc(f.name)}</b> — ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}${fatalDetails(f)}</p>`).join('')}${ev.c.map(c => `<p>${c.major ? '‼' : '!'} <b>${esc(c.t)}</b>: ${esc(c.s)} ${historyLinks(c)}</p>`).join('')}` : ''}
   </div></article>`;
 }
 function drawSeasons() {
@@ -690,7 +694,7 @@ function helpPanel() {
   <h3>Left column (years)</h3>
   ${row('▌', 'Era strip', 'Coloured strip = regulation era (Wikipedia “History of Formula One”). Hover or click it for a summary.')}
   ${row('<b style="font-size:14px">pts</b>', 'New points system', 'From this year a different points table applies. Open the year to see it.')}
-  ${row('✝', 'Fatal accident', 'A driver died at a World Championship event (Wikipedia fatalities list).')}
+  ${row('✝', 'Fatal accident', 'A driver or track worker died in a motorsport accident. Open the season for the event and its source.')}
   ${row('!', 'Controversy', 'A Wikipedia article about a scandal that year. A red ring marks the major ones (Spygate, Crashgate…).')}
   <h3>Doing things</h3>
   ${row('👆', 'Click a driver', 'Highlights their whole career and opens their card: teams, numbers, results each season.')}
@@ -872,7 +876,7 @@ function yearPanel(y) {
   ${v.tyres ? `<h3>Tyres${war(y) ? ' (tyre war)' : ''}</h3><p>${v.tyres.map(([k, n]) => `<span class="dot" style="background:${tyc(k)}"></span>${esc(tyn(k))} ${flag(T[k] && T[k][1])} <span class="note">${n} team${n > 1 ? 's' : ''}</span>`).join(' · ')}</p>` : ''}
   <h3>Engines on the grid (F1DB, entries)</h3><p>${(v.specs || []).map(([sp, n]) => `${esc(sp)} <span class="note">×${n}</span>`).join('<br>')}</p>
   ${seasonStories(y)}
-  ${ev.k.length ? `<h3 id="ys-fatal">Fatal accidents</h3>${ev.k.map(f => `<p>✝ <b>${f.d != null ? `<span class="lk" data-d="${f.d}">${esc(f.name)}</span>` : esc(f.name)}</b>: ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}</p>`).join('')}` : ''}
+  ${ev.k.length ? `<h3 id="ys-fatal">Fatal accidents</h3>${ev.k.map(f => `<p>✝ <b>${f.d != null ? `<span class="lk" data-d="${f.d}">${esc(f.name)}</span>` : esc(f.name)}</b>: ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}${fatalDetails(f)}</p>`).join('')}` : ''}
   ${ev.c.length ? `<h3 id="ys-contro">Controversies</h3>${ev.c.map(e => `<p><b>${esc(e.t)}</b><br>${esc(e.s)} ${historyLinks(e)}</p>`).join('')}` : ''}`;
 }
 $('pc').addEventListener('click', e => {
