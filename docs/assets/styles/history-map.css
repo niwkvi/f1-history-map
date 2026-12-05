@@ -512,3 +512,25 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 @media(max-width:520px){.pr-s{white-space:normal}}
 .kv-l{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
 .kv-y{font-size:14px;font-variant-numeric:tabular-nums;margin-right:10px}
+/* year rail: wide by default, narrow once the map is scrolled sideways */
+.gut .gut-compact{display:none}
+.grid.compact .gut,.grid.compact .corner{width:104px}
+.grid.compact .gut-wide{display:none}
+.grid.compact .gut-compact{display:block}
+.trophy{width:1.05em;height:1em;vertical-align:-.12em;flex:none}
+.kv-sub{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 12px}
+.kv-sub .kv-y{margin:0;justify-self:start}
+.who .kv-sub{margin-top:10px;gap:5px 10px}
+.who .kv-sub .ychip{font-size:12px}
+/* driver card header: portrait, then one label/value grid */
+.who.who-d{gap:24px;align-items:flex-start;padding-top:4px}
+.who.who-d>img{width:112px;height:112px}
+.who-b{min-width:0;flex:1}
+.who-b .nick{margin-bottom:10px}
+.facts-d{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 14px;align-items:center;font-size:14px}
+.facts-d .kv-l{font-size:11px;line-height:1.6}
+.facts-d .tn .ico.lg.sm{margin-right:6px}
+.facts-d .ychips{gap:4px}
+.facts-d .ychip{font-size:12px;padding:0 7px}
+.who-d+.kv{margin-top:18px}
+@media(max-width:520px){.who.who-d{gap:14px}.who.who-d>img{width:80px;height:80px}}
