@@ -807,16 +807,14 @@ function driverPanel(d) {
   const color = tcol(lp.l, lp.r[8]);
   const number = nums.at(-1)?.n ?? dd[6];
   return {title: `${esc(dd[0])}${number != null ? ` ${carNumber(number, color)}` : ''}`, body: `<div class="who who-d">${ph ? `<img src="${ph}" alt="${esc(dd[0])}" style="--c:${color}">` : ''}<div class="who-b">${nickHTML(NK.d[dd[8]])}
-  <div class="facts-d">
-    <span class="kv-l">Nationality</span><span${dd[10] && dd[10] !== dd[2] ? ` class="hv" data-tip="Born in ${esc(cname(dd[10]))}, races as ${esc(cname(dd[2]))}: the ${esc(cname(dd[2]))} anthem plays for their wins"` : ''}>${nat.map(x => flag(x) + ' ' + esc(cname(x))).join(' / ')}</span>
-    ${dd[4] ? `<span class="kv-l">Born</span><span>${esc(fmtDate(dd[4]))}${dd[7] ? `<span class="m"> · ${esc(dd[7])}${dd[10] && dd[10] !== dd[2] ? `, ${esc(cname(dd[10]))} ${flag(dd[10])}` : ''}</span>` : ''}</span>` : ''}
-    ${dd[5] ? `<span class="kv-l">Died</span><span>${esc(fmtDate(dd[5]))}</span>` : ''}
-    <span class="kv-l">Team</span><span class="tn">${logo(lp.r[8]) ? teamLogo(lp.r[8], ' sm') : tdot(lp.l, lp.r[8])}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span>${lp.y < Y1 ? `<span class="m">&nbsp;· until ${lp.y}</span>` : ''}</span>
-    <span class="kv-l">In F1</span><span>${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</span>
-    ${titles[d] ? `<span class="kv-l">WDC</span>${yearChips(titles[d].slice().sort((a, b) => a - b), ' gold')}` : ''}
-  </div></div></div>
+  <div class="who-nat"><span${dd[10] && dd[10] !== dd[2] ? ` class="hv" data-tip="Born in ${esc(cname(dd[10]))}, races as ${esc(cname(dd[2]))}: the ${esc(cname(dd[2]))} anthem plays for their wins"` : ''}>${nat.map(x => flag(x) + ' ' + esc(cname(x))).join(' / ')}</span></div>
+  ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] ? ` in ${esc(dd[7])}${dd[10] && dd[10] !== dd[2] ? `, ${esc(cname(dd[10]))}` : ''}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
+  <div class="who-born">In F1 ${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</div>
+  <div class="who-team"><span class="team-pill">${logo(lp.r[8]) ? teamLogo(lp.r[8], ' sm') : tdot(lp.l, lp.r[8])}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
+  </div></div>
   <div class="kv kv6"><div><b>${titles[d] ? titles[d].length : 0}</b><span>WDC titles</span></div><div><b>${tot(2)}</b><span>wins</span></div><div><b>${tot(3)}</b><span>podiums</span></div>
   <div><b>${tot(1)}</b><span>starts</span></div><div data-tip="${ys[0]}–${ys.at(-1)}"><b>${ys.length}</b><span>seasons</span></div><div><b>${Math.round(tot(4))}</b><span>points</span></div></div>
+  ${titles[d] ? `<div class="wdc-band"><span class="wdc-l">★ WDC</span>${yearChips(titles[d].slice().sort((a, b) => a - b), ' gold')}</div>` : ''}
 
   <p><button class="cmpb" data-cmp="${d}">⇆ Compare with another driver</button></p>
   ${f ? `<h3>Fatal accident</h3><p>${esc(f.date)}: ${esc(f.event)}, ${esc(f.circuit)}, ${esc(f.car)} (${esc(f.session)}).</p>` : ''}

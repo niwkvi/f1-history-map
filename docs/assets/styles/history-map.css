@@ -522,15 +522,19 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 .kv-sub .kv-y{margin:0;justify-self:start}
 .who .kv-sub{margin-top:10px;gap:5px 10px}
 .who .kv-sub .ychip{font-size:12px}
-/* driver card header: portrait, then one label/value grid */
-.who.who-d{gap:24px;align-items:flex-start;padding-top:4px}
-.who.who-d>img{width:112px;height:112px}
-.who-b{min-width:0;flex:1}
-.who-b .nick{margin-bottom:10px}
-.facts-d{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 14px;align-items:center;font-size:14px}
-.facts-d .kv-l{font-size:11px;line-height:1.6}
-.facts-d .tn .ico.lg.sm{margin-right:6px}
-.facts-d .ychips{gap:4px}
-.facts-d .ychip{font-size:12px;padding:0 7px}
+/* driver card header: portrait beside nickname, origin and current team */
+.who.who-d{gap:22px;align-items:center}
+.who.who-d>img{width:116px;height:116px}
+.who-b{min-width:0;flex:1;display:grid;gap:4px;justify-items:start}
+.who-b .nick{margin-bottom:6px}
+.who-nat{font-size:17px;font-weight:600}
+.who-born{color:var(--mut);font-size:14px;line-height:1.4}
+.who-team{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:14px}
+.team-pill{display:inline-flex;align-items:center;gap:7px;padding:4px 12px 4px 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+.team-pill .ico.lg.sm{margin:0}
+.team-pill .lk{font-weight:700}
+.team-pill .m{color:var(--mut);font-size:12.5px}
 .who-d+.kv{margin-top:18px}
-@media(max-width:520px){.who.who-d{gap:14px}.who.who-d>img{width:80px;height:80px}}
+.wdc-band{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.wdc-l{margin-right:4px;font-size:12px;font-weight:800;letter-spacing:.05em;color:light-dark(#6f4d00,#ffd76a)}
+@media(max-width:520px){.who.who-d{gap:14px}.who.who-d>img{width:84px;height:84px}.who-nat{font-size:15px}}
