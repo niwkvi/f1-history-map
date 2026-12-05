@@ -302,7 +302,8 @@ function drawTeams() {
     <div class="gut"><svg width="${G}" height="${H}" id="tgut" class="gut-wide">${gutter()}</svg><svg width="${CG}" height="${H}" class="gut-compact">${gutterCompact()}</svg></div>
     <div><svg id="tsvg" width="${W}" height="${H}" class="${st.sel.length ? 'focus' : ''} ${st.lines ? '' : 'nolines'} ${st.team ? 'teamfocus' : ''}"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${eras}<g data-layer="cells"></g><g>${lines}</g><g id="selected-routes"></g><g data-layer="chips"></g><g data-layer="labels"></g></svg></div></div>`;
   mapScene = {chunks, pos, paths, hidden, changedSeats, layers: [...box.querySelectorAll('#tsvg [data-layer]')], first: -1, last: -1};
-  box.scrollLeft = keep[0];
+  // phones start on the narrow year rail so the team columns get the screen
+  box.scrollLeft = innerWidth <= 600 ? Math.max(keep[0], G - CG) : keep[0];
   compactRail();
   box.scrollTop = anchor ? keep[1] + rowY(anchor) - previous.rows[anchor] : keep[1];
   renderMapWindow();
@@ -394,7 +395,7 @@ function gutter() {
     s += `<text x="${X0 + 6}" y="${t + 41}" font-size="10.5" fill="var(--mut)">${esc((v.spec || '').replace(' L ', ' ').replace(' turbo hybrid', ' hybrid').replace(' supercharged', ' s/c'))}</text>`;
     if (v.turbo > 0 && v.turbo < 1) s += `<rect x="${X0 + 6}" y="${t + 46}" width="56" height="4" rx="2" fill="var(--line)"/><rect x="${X0 + 6}" y="${t + 46}" width="${56 * v.turbo}" height="4" rx="2" fill="var(--red)" data-tip="Turbo share: ${Math.round(v.turbo * 100)}%"/>`;
     if (war(y)) { const tot = v.tyres.reduce((a, b) => a + b[1], 0); let xx = X0 + 6;
-      s += `<g data-tip="Tyre war: ${v.tyres.map(([k, n]) => tyn(k) + ' ' + n).join(' · ')} teams">` + v.tyres.map(([k, n]) => { const w = 56 * n / tot, r = `<rect x="${xx}" y="${t + 54}" width="${Math.max(w - 1, 1)}" height="5" fill="${tyc(k)}"/>`; xx += w; return r; }).join('') + `</g>`; }
+      s += `<g data-tw="${y}">` + v.tyres.map(([k, n]) => { const w = 56 * n / tot, r = `<rect x="${xx}" y="${t + 54}" width="${Math.max(w - 1, 1)}" height="5" fill="${tyc(k)}"/>`; xx += w; return r; }).join('') + `</g>`; }
     if (w != null) {
       const cc = m ? tcol(m.l, m.r[8]) : '#888', ph = photo(w, y);
       s += `<g class="gw" data-d="${w}" data-y="${y}" data-l="${m ? esc(m.l.k) : ''}" style="cursor:pointer"><rect x="${X0 + 84}" y="${t + 6}" width="${G - X0 - 84 - 30}" height="27" fill="transparent"/>`;
@@ -449,8 +450,10 @@ $('tv').addEventListener('scroll', scheduleMapWindow, {passive: true});
 addEventListener('resize', scheduleMapWindow);
 
 /* ---------- DRIVERS VIEW ---------- */
-const DRH = 28, NW = 270, YW = 26;
+const DRH = 28, YW = 26;
+let NW = 270;  // name column; narrower on phones, where first names and numbers are dropped
 function drawDrivers() {
+  const phone = innerWidth <= 600; NW = phone ? 180 : 270;
   const allSeasons = Object.keys(app).map(Number).filter(d =>
     (!st.country || D[d][2] === st.country) && (!st.champs || titles[d])
   );
@@ -488,8 +491,8 @@ function drawDrivers() {
     names += `<g class="drow" data-d="${d}" style="cursor:pointer"><rect x="0" y="${t}" width="${NW}" height="${DRH}" fill="${on ? SELC[si] + '33' : 'transparent'}"/>` +
       (tt ? `<rect x="6" y="${t + 6}" width="20" height="16" rx="3" fill="var(--gold)"/><text x="16" y="${t + 18}" text-anchor="middle" font-size="12" font-weight="900" fill="#000">${tt}</text>` : '') +
       `<circle cx="42" cy="${t + 14}" r="11" fill="${cc}"/>` + (ph ? `<image href="${ph}" x="32" y="${t + 4}" width="20" height="20" clip-path="url(#dc)"/>` : `<text x="42" y="${t + 17.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${txtOn(cc)}">${esc(D[d][1])}</text>`) +
-      `<text x="60" y="${t + 19}" font-size="13.5" fill="var(--ink)">${esc(nm.join(' '))} <tspan font-weight="900">${esc(sur.toUpperCase())}</tspan> ${flag(D[d][2])}</text>` +
-      `<text x="${NW - 8}" y="${t + 19}" text-anchor="end" font-size="13" font-weight="700" font-style="italic" fill="${cc}">${esc(num)}</text></g>`;
+      `<text x="60" y="${t + 19}" font-size="13.5" fill="var(--ink)">${phone ? '' : esc(nm.join(' '))} <tspan font-weight="900">${esc((phone ? last(D[d][0]) : sur).toUpperCase())}</tspan> ${flag(D[d][2])}</text>` +
+      (phone ? '' : `<text x="${NW - 8}" y="${t + 19}" text-anchor="end" font-size="13" font-weight="700" font-style="italic" fill="${cc}">${esc(num)}</text>`) + '</g>';
     const byY = {}; for (const p of a) (byY[p.y] ||= []).push(p);
     let endX = 0;
     for (const [yy, ps] of Object.entries(byY)) {
@@ -520,8 +523,10 @@ function drawDrivers() {
   });
   W = Math.max(W, Math.ceil(chainEnd + 16));
   $('dv').innerHTML = `${notice}<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
-   <div class="corner"><span>${list.length} drivers · ${WDC} · orange tick = team change in the season</span></div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
+   <div class="corner"><span>${list.length} drivers${phone ? '' : ` · ${WDC} · orange tick = team change in the season`}</span></div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
    <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>`;
+  // phones open on the latest seasons, where the listed drivers raced
+  if (phone && !$('dv').scrollLeft) $('dv').scrollLeft = X(Y1 + 1) + NW - innerWidth + 40;
 }
 
 /* ---------- EVENTS VIEW ---------- */
@@ -1305,6 +1310,15 @@ function eraTip(l, y) {
     tipTable(fulls.length ? tipRow(`Full name${fulls.length > 1 ? 's' : ''}`, fulls.map(esc).join('<br>')) : '') +
     timeline(l, seg, i) + tipFooter('Click for team history');
 }
+// tyre-war bar: each supplier with its logo and the teams on its tyres
+function tyreWarTip(y) {
+  const by = {};
+  for (const l of L) { const cell = l.c[y]; if (!cell) continue;
+    for (const sg of cell.s) for (const [t] of sg[2] || []) { const m = by[t] ||= new Map(); if (!m.has(cn(sg[0]))) m.set(cn(sg[0]), [l, sg[0]]); } }
+  const team = ([l, cid]) => `<span class="tt-nw">${logo(cid) ? teamLogo(cid, ' sm') : tdot(l, cid)}${esc(cn(cid))}</span>`;
+  return tipHeading('Tyre war', `<span class="tt-season">${y}</span>`) + tipTable(Y[y].tyres.map(([k, n]) =>
+    tipRow(`<span class="tt-nw">${tyLogo(k)}${esc(tyn(k))}</span>`, `<span class="tt-value">${n} team${n > 1 ? 's' : ''}</span><div class="tt-teams">${[...(by[k] || new Map()).values()].map(team).join('')}</div>`)).join('')) + tipFooter('Click the year for the full season');
+}
 function yearTip(y) {
   const v = Y[y], ev = evBy[y], er = eraOf(y), rows = [];
   const row = (label, value) => rows.push(tipRow(label, value));
@@ -1332,28 +1346,42 @@ for (const ev of ['pointerdown', 'wheel', 'blur']) addEventListener(ev, () => { 
 document.documentElement.addEventListener('mouseleave', () => { hideTip(); myTip = false; });
 const bigLogo = el => `<span class="big-logo${el.classList.contains('logo-backed') ? ' logo-backed' : ''}">${logoImg(el.querySelector('img').getAttribute('src'))}</span>`;
 const icoName = el => { const h = el.closest('[data-l]'); return h && LK[h.dataset.l] ? esc(LK[h.dataset.l].t) : ''; };
-document.addEventListener('mousemove', e => {
+function hoverTip(e) {
   const header = e.target.closest?.('.hcol');
   if (header) {
     const detail = eraTip(LK[header.dataset.l], +header.dataset.season);
-    if (detail) { showTip(e, detail); myTip = true; return; }
+    if (detail) { showTip(e, detail); myTip = true; return true; }
   }
   const ic = e.target.closest && e.target.closest('.ico.lg');
-  if (ic && !ic.closest('#tip')) { showTip(e, bigLogo(ic) + `<b>${icoName(ic)}</b>`); myTip = true; return; }
+  if (ic && !ic.closest('#tip')) { showTip(e, bigLogo(ic) + `<b>${icoName(ic)}</b>`); myTip = true; return true; }
   const ph = e.target.closest && e.target.closest('.qres .it>img, .qc>img, .who>img, .champ>img, .cmp .hd2>img');
-  if (ph) { showTip(e, `<img class="big-ph" src="${ph.getAttribute('src')}" alt="">`); myTip = true; return; }
+  if (ph) { showTip(e, `<img class="big-ph" src="${ph.getAttribute('src')}" alt="">`); myTip = true; return true; }
+  const tw = e.target.closest && e.target.closest('[data-tw]');
+  if (tw) { showTip(e, tyreWarTip(+tw.dataset.tw)); myTip = true; return true; }
   const tp = e.target.closest && e.target.closest('[data-tip]');
-  if (tp && !tp.closest('#tip')) { showTip(e, esc(tp.dataset.tip)); myTip = true; return; }
+  if (tp && !tp.closest('#tip')) { showTip(e, esc(tp.dataset.tip)); myTip = true; return true; }
   const nk = e.target.closest && e.target.closest('[data-nk]');
-  if (nk) { showTip(e, nickTip(JSON.parse(nk.dataset.nk))); myTip = true; return; }
+  if (nk) { showTip(e, nickTip(JSON.parse(nk.dataset.nk))); myTip = true; return true; }
   const cty = e.target.closest && e.target.closest('[data-cty]');
-  if (cty) { showTip(e, countryTip(cty.dataset.cty)); myTip = true; return; }
+  if (cty) { showTip(e, countryTip(cty.dataset.cty)); myTip = true; return true; }
   const t = e.target.closest && e.target.closest('[data-tn],[data-te],[data-l]');
   if (t && !t.closest('svg')) {
     const h = t.dataset.tn != null ? numTip(t.dataset.tn) : t.dataset.te != null ? engTip(t.dataset.te) : lineTip(t.dataset.l);
-    if (h) { showTip(e, h); myTip = true; return; }
+    if (h) { showTip(e, h); myTip = true; return true; }
   }
   if (myTip) { hideTip(); myTip = false; }
+  return false;
+}
+document.addEventListener('mousemove', e => { if (lastPT !== 'touch') hoverTip(e); });
+// phones have no hover: a tap on anything that only explains itself (dotted words, numbers, flags, bars) shows its card
+let lastPT = '';
+addEventListener('pointerdown', e => { lastPT = e.pointerType; }, true);
+document.addEventListener('click', e => {
+  if (lastPT !== 'touch') return;
+  const t = e.target.closest && e.target.closest('.hv, [data-tw], [data-cty], [data-tip], [data-nk], [data-tn], [data-te], .ico.lg, .who>img');
+  if (!t || t.closest('#tip') || (t.closest('button, a, .lk, [data-goseason], [data-gp]') && !t.matches('.ico.lg'))) return;
+  if (t.closest('[data-l], [data-d]') && !t.matches('.hv')) return;
+  setTimeout(() => hoverTip(e), 0);
 });
 let hov = null;
 function setHov(d) {
@@ -1529,6 +1557,7 @@ function makeSearch(inp, box) {
     if (!v) { const cd = curD(), ct = curT(); hits = [...cd, ...ct];
       B.innerHTML = `<div class="qh">Drivers · ${Y1} grid, by championship position</div><div class="qgrid">${cd.map((it, i) => cell(it, i)).join('')}</div><div class="qh">Teams · ${Y1}, by Constructors’ standings</div><div class="qgrid">${ct.map((it, i) => cell(it, cd.length + i)).join('')}</div>`;
     } else B.innerHTML = hits.length ? hits.map((it, i) => (i === 0 || hits[i - 1].t !== it.t ? `<div class="qh">${it.t === 'd' ? 'Drivers' : 'Teams'}</div>` : '') + row(it, i)).join('') : `<div class="none">No driver or team matches.</div>`;
+    B.style.top = innerWidth <= 600 ? I.getBoundingClientRect().bottom + 4 + 'px' : '';
     B.classList.remove('hide'); I.setAttribute('aria-expanded', 'true');
   };
   const go = i => { const it = hits[i]; if (!it) return; I.value = ''; quick = false; hits = []; render(); I.blur();
@@ -1545,6 +1574,8 @@ function makeSearch(inp, box) {
   I.addEventListener('blur', () => setTimeout(() => { quick = false; B.classList.add('hide'); I.setAttribute('aria-expanded', 'false'); }, 120));
 }
 makeSearch('q', 'qres');
+// phones: secondary controls fold behind one button
+$('opts').addEventListener('click', () => { const o = document.querySelector('.tb').classList.toggle('open'); $('opts').setAttribute('aria-expanded', o); });
 function fillTeams() {}
 $('from').innerHTML = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020, Y1].map(y => `<option value="${y}">${y === Y1 ? 'Current grid' : y === Y0 ? 'All seasons' : 'Since ' + y}</option>`).join('');
 const driverCountries = [...new Set(Object.keys(app).map(d => D[d][2]).filter(Boolean))];

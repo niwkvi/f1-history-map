@@ -156,7 +156,7 @@ main{flex:1;min-height:0;position:relative}
 @keyframes skeleton-sweep{from{background-position:100% 0}to{background-position:-40% 0}}
 
 .sc{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain}
-.grid{display:grid;position:relative}
+.grid{display:grid;position:relative;width:max-content}
 .corner{position:sticky;top:0;left:0;z-index:4;background:var(--pan);border-right:1px solid var(--line);border-bottom:1px solid var(--line);
   display:flex;align-items:flex-end;padding:6px 10px;font-size:12px;color:var(--mut);line-height:1.2}
 .hd{position:sticky;top:0;z-index:3;background:var(--pan);border-bottom:1px solid var(--line)}
@@ -607,3 +607,33 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 .gpc-hit b{color:var(--ink);background:color-mix(in srgb,var(--gold) 30%,transparent);border-radius:3px;padding:0 3px}
 .gp-q input{box-sizing:border-box;height:40px;font-size:14px}
 .ico.lg.brand{height:19px;max-width:62px}
+#tip .tt-teams{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:4px}
+#tip .tt-teams .tt-nw{display:inline-flex;align-items:center;gap:5px;font-size:12.5px}
+
+/* phones: one compact header, tabs in a swipeable row, options folded, cards full screen */
+.optsb{display:none}
+@media(max-width:600px){
+  header.top{flex-wrap:nowrap;align-items:center;gap:10px;padding:6px 10px}
+  header.top h1{font-size:20px;white-space:nowrap}
+  header.top .sub{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
+  header.top .themeb{width:34px;height:34px;min-height:34px;margin-left:auto;flex:none}
+  .tb{gap:6px;padding:6px 8px}
+  .tb .tabs{order:-2;width:100%;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}
+  .tb .tabs::-webkit-scrollbar{display:none}
+  .tb .tabs button{flex:1 0 auto;white-space:nowrap;padding:0 7px;font-size:11.5px;letter-spacing:.02em}
+  .ev>.tabs,.gp-top .tabs{display:flex!important;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+  .ev>.tabs button,.gp-top .tabs button{white-space:nowrap;flex:none}
+  .tb .qwrap{order:-1;flex:1 1 140px;min-width:0}
+  .tb .qwrap input{width:100%}
+  .tb #help{order:-1;font-size:0;gap:0;padding:0 10px}
+  .tb #help::before{margin:0}
+  .optsb{display:inline-flex;order:-1;align-items:center;gap:6px;font-weight:600;padding:0 12px}
+  .optsb::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+  .tb.open .optsb::after{transform:translateY(2px) rotate(-135deg)}
+  .tb:not(.open)>:is(#cmode,.ns,.grp,.dec-nav){display:none!important}
+  .tb .dec-nav{overflow-x:auto;max-width:100%;flex-wrap:nowrap}
+  .qres{position:fixed;left:8px!important;right:8px;width:auto;max-width:none;top:auto}
+  aside{position:fixed;inset:0;width:100%!important;z-index:15;border-left:0}
+  aside .panel-heading{position:sticky;top:0}
+  #tip{max-width:calc(100vw - 16px);font-size:14px}
+}
