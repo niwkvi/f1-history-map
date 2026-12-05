@@ -978,7 +978,7 @@ function raceStats(d) {
   const rr = F.RR[d] || [], tot = F.TOT[d] || [], born = D[d][4]; let n = 0, fin = 0, fsum = 0, q = 0, qsum = 0, front = 0, win1 = null;
   for (let i = 0; i < rr.length; i += 4) { n++; if (rr[i + 3]) { fin++; fsum += rr[i + 1]; } if (rr[i + 2]) { q++; qsum += rr[i + 2]; if (rr[i + 2] <= 2) front++; } if (rr[i + 1] === 1 && rr[i + 3] && win1 == null) win1 = rr[i]; }
   const t1 = (titles[d] || []).slice().sort((x, y) => x - y)[0], tdate = t1 && (Y[t1].races || []).at(-1);
-  return {finp: n ? fin / n * 100 : null, avgF: fin ? fsum / fin : null, avgQ: q ? qsum / q : null, front, polep: n ? (tot[0] || 0) / n * 100 : 0, ppr: n ? sum4(d) / n : 0,
+  return {finp: n ? fin / n * 100 : null, avgF: fin ? fsum / fin : null, avgQ: q ? qsum / q : null, front, frontp: n ? front / n * 100 : 0, polep: n ? (tot[0] || 0) / n * 100 : 0, ppr: n ? sum4(d) / n : 0,
     dotd: dyears(d).at(-1) >= 2016 ? tot[3] || 0 : null, ageDeb: rr.length ? ageAt(born, RDATE[rr[0]]) : null, ageWin: win1 ? ageAt(born, RDATE[win1]) : null, ageTitle: tdate ? ageAt(born, tdate[3]) : null};
 }
 const sum4 = d => app[d].reduce((s, p) => s + p.r[4], 0);
@@ -995,7 +995,7 @@ function h2h(a, b) {
 function comparePanel() {
   const ds = st.sel, S = ds.map(careerStats); const pct = v => v.toFixed(1) + '%';
   const rows = [['World titles', 'titles', 1], ['Seasons', 'seasons', 1], ['Starts', 'starts', 1], ['Wins', 'wins', 1], ['Win rate', 'winp', 1, pct],
-    ['Podiums', 'podiums', 1], ['Podium rate', 'podp', 1, pct], ['Pole positions', 'poles', 1], ['Pole rate', 'polep', 1, pct], ['Front-row qualifying', 'front', 1], ['Fastest laps', 'fl', 1],
+    ['Podiums', 'podiums', 1], ['Podium rate', 'podp', 1, pct], ['Pole positions', 'poles', 1], ['Pole rate', 'polep', 1, pct], ['Front-row qualifying', 'front', 1], ['Front-row rate', 'frontp', 1, pct], ['Fastest laps', 'fl', 1],
     ['Grand slams', 'slams', 1], ['Points', 'pts', 1], ['Points per start', 'ppr', 1, v => v.toFixed(2)], ['Finish rate', 'finp', 1, v => v == null ? '—' : pct(v)],
     ['Average qualifying', 'avgQ', -1, v => v == null ? '—' : v.toFixed(1)], ['Average finish', 'avgF', -1, v => v == null ? '—' : v.toFixed(1)], ['Driver of the Day', 'dotd', 1, v => v ?? '—'],
     ['Age at debut', 'ageDeb', 0, v => v ?? '—'], ['Age at first win', 'ageWin', -1, v => v ?? '—'], ['Age at first title', 'ageTitle', -1, v => v ?? '—'], ['Best championship', 'best', -1, v => v == null ? '—' : ord(v)], ['Teams', 'teams', 0], ['Career', 'first', 0, (v, x) => `${x.first}–${x.last}`]];
