@@ -517,10 +517,10 @@ function drawDrivers() {
     grid += `<path d="M${X(y)} 0V${H}" stroke="var(--line)" stroke-width="${dec ? 1.4 : .6}"/>`;
   }
   list.forEach((d, i) => {
-    const t = i * DRH, a = app[d], on = st.sel.includes(d), si = st.sel.indexOf(d), lp = a.at(-1);
+    const t = i * DRH, a = app[d], lp = a.at(-1);
     const tt = titles[d] ? titles[d].length : 0, num = F.latestNumbers?.[d]?.[0] ?? lp.r[6] ?? D[d][6] ?? '';
     const nm = D[d][0].split(' '), sur = nm.pop(), cc = tcol(lp.l, lp.r[8]), ph = photo(d);
-    names += `<g class="drow" data-d="${d}"><rect x="0" y="${t}" width="${NW}" height="${DRH}" fill="${on ? SELC[si] + '33' : 'transparent'}"/>` +
+    names += `<g class="drow" data-d="${d}"><rect x="0" y="${t}" width="${NW}" height="${DRH}" fill="${driverRowFill(d)}"/>` +
       (tt ? `<rect x="6" y="${t + 6}" width="20" height="16" rx="3" fill="var(--gold)"/><text x="16" y="${t + 18}" text-anchor="middle" font-size="12" font-weight="900" fill="#000">${tt}</text>` : '') +
       `<circle cx="42" cy="${t + 14}" r="11" fill="${cc}"/>` + (ph ? `<image href="${ph}" x="32" y="${t + 4}" width="20" height="20" clip-path="url(#dc)"/>` : `<text x="42" y="${t + 17.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${txtOn(cc)}">${esc(D[d][1])}</text>`) +
       `<text x="60" y="${t + 19}" font-size="13.5" fill="var(--ink)">${phone ? '' : esc(nm.join(' '))} <tspan font-weight="900">${esc((phone ? last(D[d][0]) : sur).toUpperCase())}</tspan> ${flagT(D[d][2])}</text>` +
@@ -1274,38 +1274,48 @@ function showSelectionPanel() {
   selPanel = st.sel.length > 0;
   $('pmin').classList.toggle('hide', !selPanel || !['teams', 'drivers'].includes(st.view));
 }
+function driverRowFill(d) {
+  const index = st.sel.indexOf(d);
+  return index < 0 ? 'transparent' : SELC[index] + '33';
+}
+function updateSelection(previous) {
+  hideTip();
+  if (st.view === 'drivers') {
+    const list = $('dv');
+    for (const d of new Set([...previous, ...st.sel])) {
+      const background = list.querySelector(`.drow[data-d="${d}"] > rect`);
+      const fill = driverRowFill(d);
+      if (background && background.getAttribute('fill') !== fill) background.setAttribute('fill', fill);
+    }
+  } else if (st.view === 'teams') {
+    // Hidden seats or changed seat positions need a new map layout.
+    if (!mapScene || mapScene.changedSeats || st.sel.some(d => mapScene.hidden.has(d))) return false;
+    setHov(null);
+    updateMapSelection();
+  }
+  return true;
+}
 function removeSelectedDriver(d) {
-  st.sel = st.sel.filter(x => x !== d);
+  const previous = st.sel;
+  st.sel = previous.filter(x => x !== d);
   cmpMode = false;
   if (selPanel) showSelectionPanel();
   renderPick();
-  redraw();
+  if (!updateSelection(previous)) redraw();
   setHash();
 }
 function select(d, add, behavior = 'smooth') {
-  if (cmpMode && st.sel.length && !st.sel.includes(d)) add = true;
+  const previous = st.sel;
+  if (cmpMode && previous.length && !previous.includes(d)) add = true;
   cmpMode = false;
-  if (add) st.sel = st.sel.includes(d) ? st.sel.filter(x => x !== d) : [...st.sel, d].slice(-4);
-  else st.sel = st.sel.length === 1 && st.sel[0] === d ? [] : [d];
+  if (add) st.sel = previous.includes(d) ? previous.filter(x => x !== d) : [...previous, d].slice(-4);
+  else st.sel = previous.length === 1 && previous[0] === d ? [] : [d];
   renderPick();
   showSelectionPanel();
   setHash();
 
   const view = st.view, selection = st.sel;
-  if (view === 'drivers') {
-    for (const row of $('dv').querySelectorAll('.drow')) {
-      const index = selection.indexOf(+row.dataset.d);
-      row.firstElementChild.setAttribute('fill', index < 0 ? 'transparent' : SELC[index] + '33');
-    }
-    if (selection.includes(d)) reveal(d, behavior);
-    return;
-  }
-  if (view !== 'teams') return;
-  // Reuse the existing season cells unless a selected driver needs a hidden seat.
-  if (mapScene && !mapScene.changedSeats && selection.every(d => !mapScene.hidden.has(d))) {
-    hideTip();
-    setHov(null);
-    updateMapSelection();
+  if (updateSelection(previous)) {
     if (selection.includes(d)) reveal(d, behavior);
     return;
   }
@@ -1331,7 +1341,12 @@ function setHash() {
 }
 function route(h = hashRef()) {
   if (VIEWS.includes(h)) { if (h !== st.view) setView(h); return; }
-  if (byRef[h] != null) { if (!['teams', 'drivers'].includes(st.view)) setView('teams'); if (!(st.sel.length === 1 && st.sel[0] === byRef[h])) { st.sel = []; select(byRef[h], false, 'auto'); } }
+  const driver = byRef[h];
+  if (driver == null) return;
+  if (!['teams', 'drivers'].includes(st.view)) setView('teams');
+  if (st.sel.length === 1 && st.sel[0] === driver) return;
+  cmpMode = false;
+  select(driver, false, 'auto');
 }
 function renderPick() { updSel(); const onMap = ['teams', 'drivers'].includes(st.view);
   $('pick').classList.toggle('hide', !onMap);  // chips only where the selection is drawn
@@ -1709,10 +1724,13 @@ function pickTeam(k, y) {
 // closing the panel ends what it showed: a driver's card (or the comparison) also clears that selection and its toolbar chip
 function closePanel() {
   $('panel').classList.remove('open');
-  const hadSel = selPanel && st.sel.length; selPanel = false;
-  if (hadSel) { st.sel = []; cmpMode = false; renderPick(); setHash(); }
-  if (st.team) st.team = null;
-  if (hadSel || st.view === 'teams') redraw();
+  const previous = st.sel;
+  const hadSelection = selPanel && previous.length, hadTeam = st.team != null;
+  selPanel = false;
+  if (hadSelection) { st.sel = []; cmpMode = false; renderPick(); setHash(); }
+  st.team = null;
+  if (hadTeam && st.view === 'teams') redraw();
+  else if (hadSelection && !updateSelection(previous)) redraw();
 }
 $('px').addEventListener('click', closePanel);
 // hide the card but keep the selected drivers and their lines on the map; their chip in the toolbar opens it again
@@ -1734,7 +1752,13 @@ addEventListener('keydown', e => { if (e.key === 'Escape') {
   if (!zoom.classList.contains('hide')) { zoom.classList.add('hide'); return; }
   if ($('panel').classList.contains('open')) { closePanel(); return; }
   if (expandedCell && st.view === 'teams') { toggleLineup(); return; }
-  if (st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
+  if (st.sel.length) {
+    const previous = st.sel;
+    st.sel = [];
+    renderPick();
+    if (!updateSelection(previous)) redraw();
+    setHash();
+  }
 } });
 
 /* ---------- controls ---------- */
