@@ -162,10 +162,12 @@ function layout() {
     const y = +key;
     if (eraLabelId(l, y)) labelYears.add(y);
   }
+  // an era boundary gets the same breathing room as a team name, so its dotted line never touches the cards
+  const eraGaps = new Set((F.eras || []).filter(e => e.y0 > Y0).map(e => e.y0 - 1));
   const rows = {};
   let height = 0;
   for (const y of years) {
-    if (labelYears.has(y)) height += TEAM_LABEL_GAP;
+    if (labelYears.has(y) || eraGaps.has(y)) height += TEAM_LABEL_GAP;
     rows[y] = height;
     height += RH;
   }
