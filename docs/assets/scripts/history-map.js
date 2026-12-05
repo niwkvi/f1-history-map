@@ -773,7 +773,7 @@ function driverPanel(d) {
   ${dd[10] && dd[10] !== dd[2] ? `<div class="note"><b>Born in ${esc(cname(dd[10]))}, races as ${esc(cname(dd[2]))}</b>: the ${esc(cname(dd[2]))} anthem plays for their wins</div>` : ''}</div></div>
   <div class="kv kv6"><div><b>${titles[d] ? titles[d].length : 0}</b><span>titles</span></div><div><b>${tot(2)}</b><span>wins</span></div><div><b>${tot(3)}</b><span>podiums</span></div>
   <div><b>${tot(1)}</b><span>starts</span></div><div data-tip="${ys[0]}–${ys.at(-1)}"><b>${ys.length}</b><span>seasons</span></div><div><b>${Math.round(tot(4))}</b><span>points</span></div></div>
-  <div class="kv-sub"><span class="note">${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</span>${titles[d] ? yearChips(titles[d].slice().sort((a, b) => a - b), ' gold') : ''}</div>
+  <div class="kv-sub"><span class="kv-l">In F1</span><b class="kv-y">${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</b>${titles[d] ? `<span class="kv-l">World title${titles[d].length > 1 ? 's' : ''}</span>${yearChips(titles[d].slice().sort((a, b) => a - b), ' gold')}` : ''}</div>
   <p><button class="cmpb" data-cmp="${d}">⇆ Compare with another driver</button></p>
   ${f ? `<h3>Fatal accident</h3><p>${esc(f.date)}: ${esc(f.event)}, ${esc(f.circuit)}, ${esc(f.car)} (${esc(f.session)}).</p>` : ''}
   <h3>Team moves</h3><p class="chips">${chipSequence(stints.map(s => `<span class="chipn">${logo(s.cid) ? teamLogo(s.cid, ' sm') : tdot(s.l, s.cid)}<b class="hv" data-l="${esc(s.l.k)}" data-y="${s.y1}">${esc(cn(s.cid))}</b><span>${s.y0 === s.y1 ? s.y0 : s.y0 + '–' + s.y1}</span></span>`))}</p>

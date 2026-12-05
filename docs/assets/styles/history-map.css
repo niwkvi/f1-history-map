@@ -510,3 +510,5 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 .sn h4 .h3n{margin-left:6px;color:var(--mut);letter-spacing:0}
 .tl.tl2 .tl-n .note{font-weight:400}
 @media(max-width:520px){.pr-s{white-space:normal}}
+.kv-l{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.kv-y{font-size:14px;font-variant-numeric:tabular-nums;margin-right:10px}
