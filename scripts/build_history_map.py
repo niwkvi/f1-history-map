@@ -237,6 +237,16 @@ def wiki_engine_eras(after):
     return out
 
 
+def with_era_notes(eras, notes):
+    """Hand-written era notes (history_notes.json "era_notes", keyed "y0-y1"): a summary that replaces the article's
+    opening sentences, and a short label that fits the era strip."""
+    for era in eras:
+        note = notes.get(f"{era['y0']}-{era['y1']}", {})
+        era["s"] = note.get("s", era["s"])
+        era["short"] = note.get("short", era["t"])
+    return eras
+
+
 def wiki_season_regs(reviewed):
     """'Regulation changes' of each season article: [{h: subsection, s: text}] per year."""
     f = WIKI / "seasons_regs.json"
@@ -386,7 +396,7 @@ def main():
             photo.get("file") or (1 if (DRIVER_IMAGES / f"{d}.jpg").exists() else None),
             a2(m.countryOfBirthCountryId),
             # official formula1.com portrait (in that season's team kit): the season it was taken
-            (heads.get(d) or {}).get("year") if (DRIVER_IMAGES / f"{d}.png").exists() else None,
+            (heads.get(d) or {}).get("year") if (DRIVER_IMAGES / f"{d}.webp").exists() else None,
         ])
         if photo.get("source") and photo.get("page"):
             D[-1].append([photo["source"], photo["page"]])
@@ -613,6 +623,10 @@ def main():
                     and years_of.loc[x, "min"] - 1 <= f["y"] <= years_of.loc[x, "max"] + 1]
             d = cand[0] if len(cand) == 1 else None
         f["d"] = didx.get(d) if d else None
+    what = {(w["name"], w["date"]): w["what"] for w in history_notes.get("fatal_what", [])}  # reviewed one-line account of each accident
+    for f in fat:
+        if (f["name"], f["date"]) in what:
+            f["what"] = what[(f["name"], f["date"])]
     track_staff = history_notes.get("track_staff_accidents", [])
     fat.extend({**entry, "kind": "championship", "d": None} for entry in track_staff)
     fat.sort(key=lambda entry: entry["date"])
@@ -633,7 +647,7 @@ def main():
     out = {
         "D": D, "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
-        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "eras": (eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), "points": wiki_points(),
+        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "eras": with_era_notes((eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {})), "points": wiki_points(),
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,

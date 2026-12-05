@@ -1783,5 +1783,328 @@
       ],
       "event": "Canadian Grand Prix"
     }
-  ]
+  ],
+  "fatal_what": [
+    {
+      "name": "Cameron Earl",
+      "date": "1952-06-18",
+      "what": "His ERA overturned during a test run at the MIRA track. He died in hospital from a fractured skull."
+    },
+    {
+      "name": "Chet Miller",
+      "date": "1953-05-15",
+      "what": "He crashed in the south turn during practice, the first driver to die at a World Championship event."
+    },
+    {
+      "name": "Charles de Tornaco",
+      "date": "1953-09-18",
+      "what": "He rolled his Ferrari in practice. With no proper medical help at the track, he died on the way to hospital in a private car."
+    },
+    {
+      "name": "Onofre Marimón",
+      "date": "1954-07-31",
+      "what": "He lost control of his Maserati in practice, went into a ditch and rolled: the first fatality at a World Championship Grand Prix outside Indianapolis."
+    },
+    {
+      "name": "Mario Alborghetti",
+      "date": "1955-04-11",
+      "what": "He crashed on his Grand Prix debut. The impact tore off his helmet, and several spectators were hurt."
+    },
+    {
+      "name": "Manny Ayulo",
+      "date": "1955-05-16",
+      "what": "His car went straight into a concrete wall in practice."
+    },
+    {
+      "name": "Bill Vukovich",
+      "date": "1955-05-30",
+      "what": "The two-time winner was leading by 17 seconds on lap 57 when he was caught in a chain-reaction crash and his car went over the backstretch wall."
+    },
+    {
+      "name": "Eugenio Castellotti",
+      "date": "1957-03-14",
+      "what": "He crashed during a private Ferrari test at Modena and died instantly from a skull fracture."
+    },
+    {
+      "name": "Keith Andrews",
+      "date": "1957-05-15",
+      "what": "He crashed Giuseppe Farina's car on a practice run and was crushed between the cowl and the fuel tank."
+    },
+    {
+      "name": "Pat O'Connor",
+      "date": "1958-05-30",
+      "what": "He was caught in a 15-car pile-up on the first lap. His car rolled and caught fire."
+    },
+    {
+      "name": "Luigi Musso",
+      "date": "1958-07-06",
+      "what": "His Ferrari left the track on lap 10 while he chased Mike Hawthorn. He died in hospital the same day from head injuries."
+    },
+    {
+      "name": "Peter Collins",
+      "date": "1958-08-03",
+      "what": "Chasing Tony Brooks's Vanwall, he went off the road, was thrown from the car and hit a tree."
+    },
+    {
+      "name": "Stuart Lewis-Evans",
+      "date": "1958-10-19",
+      "what": "His engine seized and the Vanwall hit a barrier and caught fire. He died of his burns six days later."
+    },
+    {
+      "name": "Jerry Unser Jr.",
+      "date": "1959-05-02",
+      "what": "He lost control coming out of turn 4 in practice. He died two weeks later. After his crash, fire-resistant suits became mandatory."
+    },
+    {
+      "name": "Bob Cortner",
+      "date": "1959-05-19",
+      "what": "He crashed in practice in a strong wind, a day after passing his rookie test, and died of head injuries that evening."
+    },
+    {
+      "name": "Harry Schell",
+      "date": "1960-05-13",
+      "what": "He crashed his Cooper at Abbey Curve in wet practice. He had campaigned for roll-bars on European racing cars."
+    },
+    {
+      "name": "Chris Bristow",
+      "date": "1960-06-19",
+      "what": "He crashed at Burnenville while fighting Willy Mairesse for position, at the same corner where Stirling Moss had been badly hurt the day before."
+    },
+    {
+      "name": "Alan Stacey",
+      "date": "1960-06-19",
+      "what": "A bird hit him in the face at about 190 km/h on lap 25, and his Lotus left the road at Burnenville, minutes after Chris Bristow's crash."
+    },
+    {
+      "name": "Shane Summers",
+      "date": "1961-06-01",
+      "what": "He spun at Paddock Hill Bend in wet practice and hit a concrete wall at the pit tunnel entrance."
+    },
+    {
+      "name": "Giulio Cabianca",
+      "date": "1961-06-15",
+      "what": "In a test at Modena his throttle stuck and the car went out through an open gate onto a public road, killing him and three people outside."
+    },
+    {
+      "name": "Wolfgang von Trips",
+      "date": "1961-09-10",
+      "what": "Leading the championship, he touched Jim Clark's Lotus. His Ferrari flew into the crowd, killing him and 15 spectators."
+    },
+    {
+      "name": "Ricardo Rodríguez",
+      "date": "1962-11-01",
+      "what": "His Lotus's rear suspension failed at the Peraltada and the car hit the barriers. At 20 he was the youngest F1 driver to die."
+    },
+    {
+      "name": "Gary Hocking",
+      "date": "1962-12-21",
+      "what": "He crashed in practice and his head struck the roll hoop. He died hours later in hospital."
+    },
+    {
+      "name": "Carel Godin de Beaufort",
+      "date": "1964-08-01",
+      "what": "His Porsche left the track at Bergwerk in practice. With no seat belt, he was thrown out and died the next day."
+    },
+    {
+      "name": "John Taylor",
+      "date": "1966-08-07",
+      "what": "He collided with Jacky Ickx's Matra on the first lap and his car caught fire. He died of his burns four weeks later."
+    },
+    {
+      "name": "Lorenzo Bandini",
+      "date": "1967-05-07",
+      "what": "Running second, he hit the harbour chicane. His Ferrari overturned and caught fire, and he died three days later."
+    },
+    {
+      "name": "Bob Anderson",
+      "date": "1967-08-14",
+      "what": "He slid off in the wet during a test and hit a marshal's post. He died in hospital from chest and neck injuries."
+    },
+    {
+      "name": "Jo Schlesser",
+      "date": "1968-07-07",
+      "what": "On only the third lap, his new air-cooled Honda slid wide at Six Frères in the rain, hit a bank and burst into flames."
+    },
+    {
+      "name": "Gerhard Mitter",
+      "date": "1969-08-01",
+      "what": "His BMW Formula 2 car crashed at Schwedenkreuz during practice."
+    },
+    {
+      "name": "Martin Brain",
+      "date": "1970-05-25",
+      "what": "His Cooper left the track and flipped during a close fight with Graham Eden's Chevron."
+    },
+    {
+      "name": "Piers Courage",
+      "date": "1970-06-21",
+      "what": "His De Tomaso went off and caught fire. A front wheel broke off in the impact and hit his head, tearing away his helmet."
+    },
+    {
+      "name": "Jochen Rindt",
+      "date": "1970-09-05",
+      "what": "A brake shaft failed in practice and his Lotus hit a poorly fitted barrier that gave way. He became the only posthumous world champion."
+    },
+    {
+      "name": "Jo Siffert",
+      "date": "1971-10-24",
+      "what": "A mechanical failure sent his BRM off. The car rolled and he was trapped underneath as it burned."
+    },
+    {
+      "name": "Roger Williamson",
+      "date": "1973-07-29",
+      "what": "His March overturned and caught fire on lap 8. David Purley stopped to help him, but with no fire-suit marshals nearby he died of asphyxiation."
+    },
+    {
+      "name": "François Cevert",
+      "date": "1973-10-06",
+      "what": "Pushing for his first pole position, he lost control in the uphill esses and his Tyrrell went into the barriers."
+    },
+    {
+      "name": "Peter Revson",
+      "date": "1974-03-22",
+      "what": "A front suspension part failed during testing and his Shadow hit the barrier at Barbecue Bend."
+    },
+    {
+      "name": "Helmut Koinigg",
+      "date": "1974-10-06",
+      "what": "In only his second Grand Prix, his Surtees went into a barrier at low speed. The barrier gave way and he was killed."
+    },
+    {
+      "name": "Mark Donohue",
+      "date": "1975-08-17",
+      "what": "A tyre failure in practice sent his March into the catch fencing, and debris killed a marshal. Donohue seemed unhurt but died of a brain haemorrhage the next day."
+    },
+    {
+      "name": "Tom Pryce",
+      "date": "1977-03-05",
+      "what": "At full speed he hit a marshal who was running across the track to a stopped car. The marshal's fire extinguisher struck Pryce, and both men were killed."
+    },
+    {
+      "name": "Brian McGuire",
+      "date": "1977-08-29",
+      "what": "He crashed his self-built McGuire BM1 in practice for a Shellsport race."
+    },
+    {
+      "name": "Ronnie Peterson",
+      "date": "1978-09-10",
+      "what": "He was caught in a multi-car crash at the start and his Lotus caught fire. He died the next day from complications of his leg injuries."
+    },
+    {
+      "name": "Patrick Depailler",
+      "date": "1980-08-01",
+      "what": "During a private test his Alfa Romeo left the track at the fast Ostkurve and went over the barriers."
+    },
+    {
+      "name": "Gilles Villeneuve",
+      "date": "1982-05-08",
+      "what": "He hit the back of Jochen Mass's slower March in qualifying. His Ferrari was launched into the air and he was thrown from the car."
+    },
+    {
+      "name": "Riccardo Paletti",
+      "date": "1982-06-13",
+      "what": "He hit Didier Pironi's Ferrari, which had stalled on the grid, at high speed in only his second Grand Prix start."
+    },
+    {
+      "name": "Elio de Angelis",
+      "date": "1986-05-14",
+      "what": "The rear wing of his Brabham came off at speed during testing and the car caught fire. He died the next day, mainly from smoke inhalation, after slow rescue."
+    },
+    {
+      "name": "Roland Ratzenberger",
+      "date": "1994-04-30",
+      "what": "His front wing failed in qualifying and his Simtek hit the concrete wall at the Villeneuve corner at about 315 km/h."
+    },
+    {
+      "name": "Ayrton Senna",
+      "date": "1994-05-01",
+      "what": "Leading the race, his Williams went straight on at Tamburello and hit the concrete wall. Part of the suspension struck his helmet."
+    },
+    {
+      "name": "John Dawson-Damer",
+      "date": "2000-06-24",
+      "what": "His Lotus 63 crashed near the finish of the hillclimb, killing him and marshal Andrew Carpenter."
+    },
+    {
+      "name": "Fritz Glatz",
+      "date": "2002-07-14",
+      "what": "His old Footwork bounced over a kerb in a EuroBOSS race and became airborne."
+    },
+    {
+      "name": "Denis Welch",
+      "date": "2014-07-27",
+      "what": "He crashed during the Silverstone Classic and died later in the circuit's medical centre."
+    },
+    {
+      "name": "Jules Bianchi",
+      "date": "2014-10-05",
+      "what": "In heavy rain his Marussia slid off and hit a recovery vehicle. He died nine months later without waking from a coma, the most recent fatality in a World Championship race."
+    }
+  ],
+  "era_notes": {
+    "1950-1950": {
+      "short": "Pre-war rules",
+      "s": "Formula One was defined in 1946 from the pre-war Grand Prix rules: 1.5-litre supercharged or 4.5-litre unsupercharged engines. The World Championship began at Silverstone on 13 May 1950, and Alfa Romeo’s pre-war 158 won every round except the Indianapolis 500, with Giuseppe Farina the first champion."
+    },
+    "1950-1957": {
+      "short": "Front-engined factory cars",
+      "s": "Factory teams from Italy and Germany won with front-engined cars: Alfa Romeo, Ferrari, Maserati and Mercedes-Benz. Juan Manuel Fangio took five titles with four different teams. The championship ran to Formula Two rules in 1952 and 1953, then to a 2.5-litre formula from 1954."
+    },
+    "1958-1961": {
+      "short": "Rear-engine revolution",
+      "s": "Small British teams such as Cooper and Lotus, the \"garagistes\", put the engine behind the driver. Cooper won the 1959 and 1960 titles with Jack Brabham, and within three years the front-engined car was obsolete. The Constructors’ Championship began in 1958, won by Vanwall, and Ferrari’s \"sharknose\" 156 won the first 1.5-litre season in 1961."
+    },
+    "1962-1967": {
+      "short": "1.5-litre engines",
+      "s": "British teams and drivers dominated the 1.5-litre formula. Lotus brought the monocoque chassis with the 25 in 1962, and Jim Clark, Graham Hill and John Surtees shared the titles. Engines doubled to 3 litres in 1966, and Jack Brabham became champion in a car bearing his own name."
+    },
+    "1968-1976": {
+      "short": "Cosworth DFV and sponsors",
+      "s": "The Cosworth DFV V8, sold to any team, powered most of the grid and won 155 Grands Prix between 1967 and 1985. Sponsors’ liveries arrived in 1968 with Lotus’s Gold Leaf colours, and wings appeared the same year. Ferrari’s flat-12 answered with Niki Lauda’s 1975 title."
+    },
+    "1977-1982": {
+      "short": "Ground effect",
+      "s": "Lotus’s 78 and 79 used shaped underbodies to suck the car to the track, and Mario Andretti won the 1978 title. Renault brought the first turbocharged engine in 1977. The FISA-FOCA war over control of the sport was settled by the first Concorde Agreement in 1981; sliding skirts were banned that year, and ground-effect underbodies were outlawed for 1983."
+    },
+    "1983-1988": {
+      "short": "Turbo era",
+      "s": "Turbocharged engines took over, reaching well over 1,000 hp in qualifying trim, and flat bottoms replaced ground effect. McLaren with TAG-Porsche power and Williams with Honda power won most of the titles; in 1988 Ayrton Senna and Alain Prost won 15 of 16 races for McLaren-Honda."
+    },
+    "1989-1993": {
+      "short": "3.5 litres and electronics",
+      "s": "Turbos were banned and 3.5-litre naturally aspirated engines took over. Electronics changed the cars: semi-automatic gearboxes, traction control and active suspension, which carried Williams-Renault to the 1992 and 1993 titles. The Senna-Prost rivalry decided the 1989 and 1990 championships with collisions at Suzuka."
+    },
+    "1994-1994": {
+      "short": "Safety",
+      "s": "Driver aids were banned and refuelling returned. At Imola, Roland Ratzenberger and Ayrton Senna were killed on consecutive days, and the FIA answered with sweeping safety changes. Michael Schumacher won his first title after a collision with Damon Hill in Adelaide."
+    },
+    "1995-1999": {
+      "short": "3-litre engines",
+      "s": "Engines were cut to 3 litres. Schumacher won again with Benetton in 1995 before moving to Ferrari, and Williams took the 1996 and 1997 titles with Damon Hill and Jacques Villeneuve. Narrower cars on grooved tyres arrived in 1998, and Mika Hakkinen won twice for McLaren-Mercedes."
+    },
+    "2000-2005": {
+      "short": "V10s and car makers",
+      "s": "3-litre V10 engines became mandatory, and car makers such as BMW, Toyota, Honda, Renault and Mercedes joined as teams or partners. Schumacher and Ferrari won five drivers’ titles in a row from 2000 to 2004, until Fernando Alonso and Renault ended the run in 2005."
+    },
+    "2006-2008": {
+      "short": "2.4-litre V8s",
+      "s": "Engines shrank to 2.4-litre V8s, and from 2007 Bridgestone was the only tyre supplier. Alonso, Kimi Raikkonen and Lewis Hamilton won the three titles; 2007 was overshadowed by the McLaren spy case."
+    },
+    "2009-2013": {
+      "short": "Cost cutting",
+      "s": "New aerodynamic rules, slick tyres and KERS came in 2009, the year Brawn GP won both titles from the remains of Honda’s team. Honda, BMW and Toyota left, and new budget teams joined in 2010. Red Bull and Sebastian Vettel won four double titles in a row; DRS arrived in 2011, when Pirelli replaced Bridgestone."
+    },
+    "2014-2021": {
+      "short": "Hybrid V6",
+      "s": "1.6-litre turbocharged V6 hybrid power units replaced the V8s. Mercedes won eight constructors’ titles in a row, and Lewis Hamilton won six drivers’ titles, Nico Rosberg one. The halo became mandatory in 2018, a budget cap arrived in 2021, and Max Verstappen won a disputed 2021 decider in Abu Dhabi."
+    },
+    "2022-2025": {
+      "short": "Ground effect returns",
+      "s": "Ground-effect underbodies returned so that cars could follow each other closely, together with 18-inch wheels. Max Verstappen and Red Bull dominated 2022 and 2023, Verstappen winning 19 of 22 races in 2023, and he kept the drivers’ title in 2024. McLaren took the constructors’ titles in 2024 and 2025, and Lando Norris became champion in 2025."
+    },
+    "2026-2030": {
+      "short": "2026 power units",
+      "s": "New power units take about half their output from electric power and run on fully sustainable fuel. Cars are smaller and lighter with movable aerodynamics, and Audi and Cadillac join the grid."
+    }
+  }
 }
