@@ -88,6 +88,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Bristol-Signature-2019.jpg",
     "source": "Wikimedia Commons"
   },
+  "brm": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:logo-png.svg",
+    "page": "https://www.britishracingmotors.co.uk/about-brm/",
+    "source": "British Racing Motors",
+    "note": "Same mark as the brm team logo"
+  },
   "bugatti": {
     "author": "Bugatti",
     "changes": "Rendered to PNG",
@@ -97,6 +104,17 @@
     "page": "https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "bwt-mercedes": {
+    "author": "Mercedes-Benz",
+    "changes": "Rendered to PNG",
+    "file": "File:Mercedes-Benz Logo 2010.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg",
+    "source": "Wikimedia Commons",
+    "kind": "brand_logo",
+    "note": "Same mark as the mercedes engine logo"
   },
   "cosworth": {
     "author": "Unknown author Unknown author",
@@ -138,6 +156,13 @@
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
   },
+  "era": {
+    "changes": "Resized or converted to PNG",
+    "file": "wd21tl1744274177.png",
+    "page": "https://www.thesportsdb.com/team/151845-era",
+    "source": "TheSportsDB",
+    "note": "Same mark as the era team logo"
+  },
   "ferrari": {
     "author": "Ferrari",
     "changes": "Rendered to PNG",
@@ -147,6 +172,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "fondmetal": {
+    "author": "MiniPictures",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Mini_Free_Logo_Fondmetal.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Fondmetal.png",
+    "source": "Wikimedia Commons",
+    "note": "Same mark as the fondmetal team logo"
   },
   "ford": {
     "author": "Ford Motor Company",
@@ -177,6 +212,17 @@
     "page": "https://commons.wikimedia.org/wiki/File:Honda_logo.svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "honda-rbpt": {
+    "author": "TTTNIS",
+    "changes": "Rendered to PNG",
+    "file": "File:Honda logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_logo.svg",
+    "source": "Wikimedia Commons",
+    "kind": "brand_logo",
+    "note": "Same mark as the honda engine logo"
   },
   "ilmor": {
     "author": "Logical consequences , Paul Reynolds",
@@ -358,6 +404,24 @@
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
   },
+  "rbpt": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026redbullracinglogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true,
+    "note": "Same mark as the red-bull team logo"
+  },
+  "red-bull-ford": {
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "2026redbullracinglogo",
+    "page": "https://www.formula1.com/en/teams",
+    "source": "formula1.com",
+    "white": true,
+    "note": "Same mark as the red-bull team logo"
+  },
   "renault": {
     "author": "Renault S.A.",
     "changes": "Rendered to PNG",
@@ -418,6 +482,23 @@
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
   },
+  "tecno": {
+    "changes": "Resized or converted to PNG",
+    "file": "3eyl1a1743852025.png",
+    "page": "https://www.thesportsdb.com/team/151736-tecno",
+    "source": "TheSportsDB",
+    "note": "Same mark as the tecno team logo"
+  },
+  "toro-rosso": {
+    "article": "Scuderia Toro Rosso",
+    "changes": "Resized or converted to PNG",
+    "clean": true,
+    "file": "File:Scuderia Toro Rosso logo.svg",
+    "license": "Fair use",
+    "page": "https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg",
+    "source": "English Wikipedia",
+    "note": "Same mark as the toro-rosso team logo"
+  },
   "toyota": {
     "author": "Toyota Motor Corporation",
     "changes": "Rendered to PNG",
@@ -427,6 +508,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Toyota.svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "vanwall": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Vanwall.gif",
+    "page": "https://www.f1technical.net/f1db/teams/8",
+    "source": "F1Technical",
+    "note": "Same mark as the vanwall team logo"
   },
   "veritas": {
     "author": "PerOX",
@@ -447,5 +535,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Motor_2025.svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "zakspeed": {
+    "changes": "Resized or converted to PNG",
+    "file": "File:Zakspeed.png",
+    "page": "https://seeklogo.com/vector-logo/155660/zakspeed",
+    "source": "Seeklogo",
+    "note": "Same mark as the zakspeed team logo"
   }
 }

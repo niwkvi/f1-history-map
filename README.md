@@ -69,7 +69,7 @@ Wikipedia pages can change between builds. To reuse downloaded inputs, run the b
 Select an image name to view the copy used on the map, or open its original source for the full credit. Portraits were cropped or resized, and some logos were adapted for contrast. Images marked *Fair use (non-free)* are low-resolution non-free files from English Wikipedia, used here to identify the driver; their rights stay with the original holders. Rights and licence terms are set by the original sources.
 
 <details>
-<summary>Driver photos (650)</summary>
+<summary>Driver photos (654)</summary>
 
 | Driver | Original source | Author | Licence |
 | --- | --- | --- | --- |
@@ -267,6 +267,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Gérard Larrousse](docs/assets/images/drivers/gerard-larrousse.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GerardLarrousse1975.jpg) | Eddi Laumanns aka RX-Guru | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Gerhard Berger](docs/assets/images/drivers/gerhard-berger.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA_%28cropped%29.jpg) | StuSeeger | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Gerhard Mitter](docs/assets/images/drivers/gerhard-mitter.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MitterGerhard1968.jpg) | — | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) |
+| [Gerino Gerini](docs/assets/images/drivers/gerino-gerini.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gerino_Gerini_1954-10-06.jpg) | Unknown author | Public domain |
 | [Giacomo Russo](docs/assets/images/drivers/giacomo-russo.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giacomo_Russo_1966.jpg) | Unknown author | Public domain |
 | [Giancarlo Baghetti](docs/assets/images/drivers/giancarlo-baghetti.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1961_Syracuse_GP_-_Giancarlo_Baghetti_%28Ferrari_156_F1%29.jpg) | Unknown author | Public domain |
 | [Giancarlo Fisichella](docs/assets/images/drivers/giancarlo-fisichella.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giancarlo_Fisichella_2012_WEC_Fuji.jpg) | Morio | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -359,6 +360,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Jenson Button](docs/assets/images/drivers/jenson-button.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Token2049_JensonButton_08102026.jpg) | Asalover2004 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jérôme d'Ambrosio](docs/assets/images/drivers/jerome-dambrosio.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DAmbrosioBerlin_%28cropped%29.jpg) | F1editor22 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jerry Unser Jr.](docs/assets/images/drivers/jerry-unser-jr.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jerry_Unser_Jr.%2C_23-01-1953.png) | Unknown author | Public domain |
+| [Jesús Iglesias](docs/assets/images/drivers/jesus-iglesias.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jes%C3%BAs_Ricardo_Iglesias_-_El_Gr%C3%A1fico_1687.jpg) | El Gráfico | Public domain |
 | [Jim Clark](docs/assets/images/drivers/jim-clark.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jim_Clark_in_1963_%28cropped%29.JPG) | Joop van Bilsen / Anefo | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Jim Crawford](docs/assets/images/drivers/jim-crawford.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JimCrawford1988Indy500.JPG) | Doctorindy | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Jim Hall](docs/assets/images/drivers/jim-hall.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jim_Hall_%28racer%29.jpg) | Oldwizzard | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -390,6 +392,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Johnny Herbert](docs/assets/images/drivers/johnny-herbert.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Johnny_Herbert_%2831729263593%29.jpg) | David Merrett from Daventry, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Johnny Mantz](docs/assets/images/drivers/johnny-mantz.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Johnny_Mantz_USAC_circa_1957.jpg) | Trenton International Speedway | Public domain |
 | [Johnny McDowell](docs/assets/images/drivers/johnny-mcdowell.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Johnny_McDowell_and_Jean_Marshall_1947.jpg) | Unknown author | Public domain |
+| [Johnny Servoz-Gavin](docs/assets/images/drivers/johnny-servoz-gavin.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cervos-Gavin_et_Martin.jpg) | Basileus | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jolyon Palmer](docs/assets/images/drivers/jolyon-palmer.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jolyon_Palmer_2016_Malaysia.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jonathan Palmer](docs/assets/images/drivers/jonathan-palmer.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jonathan_Palmer_Profile.jpg) | Richardrandle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Jonathan Williams](docs/assets/images/drivers/jonathan-williams.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jonathan_Williams_1966.jpg) | Unknown author | Public domain |
@@ -576,6 +579,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Ralf Schumacher](docs/assets/images/drivers/ralf-schumacher.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ralf_Schumacher%2C_2016.png) | 9EkieraM1 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Ralph Firman](docs/assets/images/drivers/ralph-firman.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ralph_Firman_2008_Super_GT.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Raul Boesel](docs/assets/images/drivers/raul-boesel.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raul_Boesel_2007_Mil_Milhas_Brasil.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| [Ray Crawford](docs/assets/images/drivers/ray-crawford.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ray_Crawford_1949_%28cropped%29.jpg) | Unknown | Public domain |
 | [Raymond Sommer](docs/assets/images/drivers/raymond-sommer.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raymond_Sommer_1932.jpg) | Agence de presse Meurisse | Public domain |
 | [Reg Parnell](docs/assets/images/drivers/reg-parnell.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Autoraces_te_Zandvoort%2C_Bestanddeelnr_902-9002.jpg) | Daan Noske / Anefo | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Reine Wisell](docs/assets/images/drivers/reine-wisell.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reine_Wisell_1970_N%C3%BCrburgring.JPG) | Raimund Kommer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -961,7 +965,7 @@ Select an image name to view the copy used on the map, or open its original sour
 </details>
 
 <details>
-<summary>Engine maker marks (45)</summary>
+<summary>Engine maker marks (56)</summary>
 
 | Engine maker | Original source | Author | Licence |
 | --- | --- | --- | --- |
@@ -974,15 +978,20 @@ Select an image name to view the copy used on the map, or open its original sour
 | [BMW](docs/assets/images/engine-logos/bmw.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BMW_1936-1963_Logo.svg) | BMW / Vector graphic : Kilyann Le Hen | Public domain |
 | [Borgward](docs/assets/images/engine-logos/borgward.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borgward-logo.png) | Borgward Company | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Bristol](docs/assets/images/engine-logos/bristol.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bristol-Signature-2019.jpg) | Matthias v.d. Elbe | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| [BRM](docs/assets/images/engine-logos/brm.png) | [British Racing Motors](https://www.britishracingmotors.co.uk/about-brm/) | — | Unverified |
 | [Bugatti](docs/assets/images/engine-logos/bugatti.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg) | Bugatti | Public domain |
+| [BWT Mercedes](docs/assets/images/engine-logos/bwt-mercedes.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg) | Mercedes-Benz | Public domain |
 | [Cosworth](docs/assets/images/engine-logos/cosworth.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Cosworth.svg) | Unknown author Unknown author | Public domain |
 | [Cummins](docs/assets/images/engine-logos/cummins.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cummins_logo.svg) | Paul Rand | Public domain |
 | [De Tomaso](docs/assets/images/engine-logos/de-tomaso.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Detomaso_automobili_logo.png) | Unknown author Unknown author | Public domain |
 | [EMW](docs/assets/images/engine-logos/emw.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eisenacher_Motorenwerk.svg) | EMWWME | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [ERA](docs/assets/images/engine-logos/era.png) | [TheSportsDB](https://www.thesportsdb.com/team/151845-era) | — | Unverified |
 | [Ferrari](docs/assets/images/engine-logos/ferrari.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg) | Ferrari | Public domain |
+| [Fondmetal](docs/assets/images/engine-logos/fondmetal.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Fondmetal.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Ford](docs/assets/images/engine-logos/ford.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ford_logo_flat.svg) | Ford Motor Company | Public domain |
 | [Gordini](docs/assets/images/engine-logos/gordini.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gordini_Logo.svg) | Vectorized by Connormah | Public domain |
 | [Honda](docs/assets/images/engine-logos/honda.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Honda_logo.svg) | TTTNIS | Public domain |
+| [Honda RBPT](docs/assets/images/engine-logos/honda-rbpt.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Honda_logo.svg) | TTTNIS | Public domain |
 | [Ilmor](docs/assets/images/engine-logos/ilmor.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ILMOR_logo_ico.gif) | Logical consequences , Paul Reynolds | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Jaguar](docs/assets/images/engine-logos/jaguar.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_2024.svg) | Jaguar Cars | Public domain |
 | [JAP](docs/assets/images/engine-logos/jap.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JAP_Motor_(1903)_Badge.jpg) | Unknown author Unknown author | Public domain |
@@ -1001,15 +1010,21 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Peugeot](docs/assets/images/engine-logos/peugeot.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg) | Peugeot | Public domain |
 | [Porsche](docs/assets/images/engine-logos/porsche.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg) | Unknown author Unknown author | Public domain |
 | [Pratt & Whitney](docs/assets/images/engine-logos/pratt-whitney.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pratt_%26_Whitney_logo2023.svg) | Unknown | Public domain |
+| [RBPT](docs/assets/images/engine-logos/rbpt.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
+| [Red Bull Ford](docs/assets/images/engine-logos/red-bull-ford.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Renault](docs/assets/images/engine-logos/renault.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg) | Renault S.A. | Public domain |
 | [Sauber](docs/assets/images/engine-logos/sauber.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Sauber_F1.png) | Juanchocarbonero | Public domain |
 | [Scarab](docs/assets/images/engine-logos/scarab.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scarab_badge.jpg) | In Vitrio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Subaru](docs/assets/images/engine-logos/subaru.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Subaru_logo_(transparent).svg) | Subaru Corporation | Public domain |
 | [TAG Heuer](docs/assets/images/engine-logos/tag-heuer.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TAG_Heuer_logo.svg) | TAG Heuer | Public domain |
 | [Talbot-Lago](docs/assets/images/engine-logos/talbot-lago.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png) | Unknown author Unknown author | Public domain |
+| [Tecno](docs/assets/images/engine-logos/tecno.png) | [TheSportsDB](https://www.thesportsdb.com/team/151736-tecno) | — | Unverified |
+| [Toro Rosso](docs/assets/images/engine-logos/toro-rosso.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg) | — | Fair use |
 | [Toyota](docs/assets/images/engine-logos/toyota.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toyota.svg) | Toyota Motor Corporation | Public domain |
+| [Vanwall](docs/assets/images/engine-logos/vanwall.png) | [F1Technical](https://www.f1technical.net/f1db/teams/8) | — | Unverified |
 | [Veritas](docs/assets/images/engine-logos/veritas.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veritas_logo.png) | PerOX | Public domain |
 | [Yamaha](docs/assets/images/engine-logos/yamaha.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yamaha_Motor_2025.svg) | Yamaha Motor Co., Ltd. | Public domain |
+| [Zakspeed](docs/assets/images/engine-logos/zakspeed.png) | [Seeklogo](https://seeklogo.com/vector-logo/155660/zakspeed) | — | Unverified |
 
 </details>
 
