@@ -8,6 +8,8 @@ if (!F) {
 }
 const {D, C, E, Y, L, P} = F;
 const $ = id => document.getElementById(id);
+// phones in either orientation get the compact layout (kept in step with the CSS media query)
+const isPhone = () => matchMedia('(max-width:600px), (max-height:500px) and (pointer:coarse)').matches;
 const afterPaint = work => requestAnimationFrame(() => requestAnimationFrame(work));
 function showLoading(el) {
   el.setAttribute('aria-busy', 'true');
@@ -303,7 +305,7 @@ function drawTeams() {
     <div><svg id="tsvg" width="${W}" height="${H}" class="${st.sel.length ? 'focus' : ''} ${st.lines ? '' : 'nolines'} ${st.team ? 'teamfocus' : ''}"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${eras}<g data-layer="cells"></g><g>${lines}</g><g id="selected-routes"></g><g data-layer="chips"></g><g data-layer="labels"></g></svg></div></div>`;
   mapScene = {chunks, pos, paths, hidden, changedSeats, layers: [...box.querySelectorAll('#tsvg [data-layer]')], first: -1, last: -1};
   // phones start on the narrow year rail so the team columns get the screen
-  box.scrollLeft = innerWidth <= 600 ? Math.max(keep[0], G - CG) : keep[0];
+  box.scrollLeft = isPhone() ? Math.max(keep[0], G - CG) : keep[0];
   compactRail();
   box.scrollTop = anchor ? keep[1] + rowY(anchor) - previous.rows[anchor] : keep[1];
   renderMapWindow();
@@ -451,9 +453,9 @@ addEventListener('resize', scheduleMapWindow);
 
 /* ---------- DRIVERS VIEW ---------- */
 const DRH = 28, YW = 26;
-let NW = 270;  // name column; narrower on phones, where first names and numbers are dropped
+let NW = 270, drvKey = '';  // name column; narrower on phones, where first names and numbers are dropped
 function drawDrivers() {
-  const phone = innerWidth <= 600; NW = phone ? 180 : 270;
+  const phone = isPhone(); NW = phone ? 180 : 270;
   const allSeasons = Object.keys(app).map(Number).filter(d =>
     (!st.country || D[d][2] === st.country) && (!st.champs || titles[d])
   );
@@ -525,8 +527,9 @@ function drawDrivers() {
   $('dv').innerHTML = `${notice}<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
    <div class="corner"><span>${list.length} drivers${phone ? '' : ` · ${WDC} · orange tick = team change in the season`}</span></div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
    <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>`;
-  // phones open on the latest seasons, where the listed drivers raced
-  if (phone && !$('dv').scrollLeft) $('dv').scrollLeft = X(Y1 + 1) + NW - innerWidth + 40;
+  // a new list opens on the latest seasons, where most of its drivers raced
+  const key = [st.from, st.country, st.champs, st.sort].join('|');
+  if (key !== drvKey) requestAnimationFrame(() => { const box = $('dv'); if (!box.clientWidth) return; drvKey = key; box.scrollLeft = Math.max(0, X(Y1 + 1) + NW - box.clientWidth + 130); });
 }
 
 /* ---------- EVENTS VIEW ---------- */
@@ -1183,6 +1186,7 @@ const tipStep = '<i class="cha" aria-hidden="true"></i>';
 const yearSpan = (a, b, open) => a === b ? `${a}` : `${a}–${open ? 'now' : b}`;
 let tipMarkup = '', tipWidth = 0, tipHeight = 0, tipVisible = false;
 function showTip(e, html) {
+  if (lastPT === 'touch' && !tapping) return;
   if (!tipVisible || html !== tipMarkup) {
     if (html !== tipMarkup) tip.innerHTML = tipMarkup = html;
     tip.style.display = 'block';
@@ -1374,15 +1378,20 @@ function hoverTip(e) {
 }
 document.addEventListener('mousemove', e => { if (lastPT !== 'touch') hoverTip(e); });
 // phones have no hover: a tap on anything that only explains itself (dotted words, numbers, flags, bars) shows its card
-let lastPT = '';
+let lastPT = '', tapping = false, tapEl = null;
 addEventListener('pointerdown', e => { lastPT = e.pointerType; }, true);
-document.addEventListener('click', e => {
+addEventListener('click', e => {
   if (lastPT !== 'touch') return;
   const t = e.target.closest && e.target.closest('.hv, [data-tw], [data-cty], [data-tip], [data-nk], [data-tn], [data-te], .ico.lg, .who>img');
-  if (!t || t.closest('#tip') || (t.closest('button, a, .lk, [data-goseason], [data-gp]') && !t.matches('.ico.lg'))) return;
-  if (t.closest('[data-l], [data-d]') && !t.matches('.hv')) return;
-  setTimeout(() => hoverTip(e), 0);
-});
+  if (!t || t.closest('#tip')) { tapEl = null; return; }
+  // things whose tap is a plain action (open a card, a season, a Grand Prix) just act
+  const acts = t.closest('button, .lk, [data-goseason], [data-gp], .hcol, .gpc') || (t.closest('[data-l], [data-d]') && !t.matches('.hv'));
+  if (acts && !t.matches('[data-nk], [data-cty], .ico.lg')) { tapEl = null; return; }
+  if (tapEl === t) { tapEl = null; return; }  // second tap on the same thing: let it do what it does
+  e.preventDefault(); e.stopPropagation();
+  tapping = true; const shown = hoverTip(e); tapping = false;
+  tapEl = shown ? t : null;
+}, true);
 let hov = null;
 function setHov(d) {
   if (hov === d) return;
@@ -1557,7 +1566,7 @@ function makeSearch(inp, box) {
     if (!v) { const cd = curD(), ct = curT(); hits = [...cd, ...ct];
       B.innerHTML = `<div class="qh">Drivers · ${Y1} grid, by championship position</div><div class="qgrid">${cd.map((it, i) => cell(it, i)).join('')}</div><div class="qh">Teams · ${Y1}, by Constructors’ standings</div><div class="qgrid">${ct.map((it, i) => cell(it, cd.length + i)).join('')}</div>`;
     } else B.innerHTML = hits.length ? hits.map((it, i) => (i === 0 || hits[i - 1].t !== it.t ? `<div class="qh">${it.t === 'd' ? 'Drivers' : 'Teams'}</div>` : '') + row(it, i)).join('') : `<div class="none">No driver or team matches.</div>`;
-    B.style.top = innerWidth <= 600 ? I.getBoundingClientRect().bottom + 4 + 'px' : '';
+    B.style.top = isPhone() ? I.getBoundingClientRect().bottom + 4 + 'px' : '';
     B.classList.remove('hide'); I.setAttribute('aria-expanded', 'true');
   };
   const go = i => { const it = hits[i]; if (!it) return; I.value = ''; quick = false; hits = []; render(); I.blur();
@@ -1594,7 +1603,7 @@ document.addEventListener('click', e => {
   // a country link means its whole history: every season, every driver
   const from = $('from'); if (from.value !== String(Y0)) { from.value = String(Y0); from.dispatchEvent(new Event('change')); }
   if ($('champs').checked) { $('champs').checked = false; $('champs').dispatchEvent(new Event('change')); }
-  sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers');
+  sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers'); $('panel').classList.remove('open');
 });
 // the browser's own select menu opens on top of the field (macOS); a menu that drops below it instead
 function niceSelect(sel) {

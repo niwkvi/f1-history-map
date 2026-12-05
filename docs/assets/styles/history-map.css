@@ -141,7 +141,7 @@ aside table.sbs td{white-space:nowrap}
 .hl>i svg{transform:scale(1.5)}
 .hl p{margin:0;font-size:14.5px}
 .legend i{display:inline-block;vertical-align:-3px;margin-right:5px}
-main{flex:1;min-height:0;position:relative}
+main{flex:1;min-height:0;position:relative;overflow:hidden}
 .startup-loading{position:absolute;inset:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));grid-auto-rows:82px;gap:8px;padding:12px;overflow:hidden;pointer-events:none;background:var(--bg)}
 .skeleton-block{border-radius:8px;background:var(--line)}
 .content-loading{display:grid;gap:12px;padding:18px 12px;max-width:640px}
@@ -612,7 +612,7 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 
 /* phones: one compact header, tabs in a swipeable row, options folded, cards full screen */
 .optsb{display:none}
-@media(max-width:600px){
+@media(max-width:600px),(max-height:500px) and (pointer:coarse){
   header.top{flex-wrap:nowrap;align-items:center;gap:10px;padding:6px 10px}
   header.top h1{font-size:20px;white-space:nowrap}
   header.top .sub{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
@@ -636,4 +636,10 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
   aside{position:fixed;inset:0;width:100%!important;z-index:15;border-left:0}
   aside .panel-heading{position:sticky;top:0}
   #tip{max-width:calc(100vw - 16px);font-size:14px}
+}
+/* phones held sideways: tabs, search and options share one row */
+@media (max-height:500px) and (pointer:coarse){
+  header.top{padding:4px 10px}
+  .tb .tabs{width:auto;flex:0 1 auto}
+  .tb{flex-wrap:wrap}
 }
