@@ -1127,6 +1127,9 @@ function holdersTip(map, title, label, limit = 18) {
     (rows.length > limit ? tipFooter(`and ${rows.length - limit} more`) : '');
 }
 // a country, like a team or a car number: who raced for it, titles and wins
+// hovercard list entries: a small portrait (driver) or team mark beside the name
+const tipPerson = (d, extra = '') => { const ph = photo(d); return `<span class="tt-person">${ph ? `<img class="tt-avatar" src="${ph}" alt="">` : '<span class="tt-avatar"></span>'}<span>${esc(D[d][0])}${extra}</span></span>`; };
+const tipTeam = (c, extra = '') => { const l = L.find(x => Object.values(x.c).some(cell => cell.s.some(s => s[0] === c))); return `<span class="tt-person"><span class="tt-mark">${logo(c) ? teamLogo(c, ' sm') : l ? tdot(l, c) : ''}</span><span>${esc(cn(c))}${extra}</span></span>`; };
 function countryTip(c) {
   const ds = Object.keys(app).map(Number).filter(d => D[d][2] === c);
   if (!ds.length) return tipHeading(`${flag(c)} ${esc(cname(c))}`, 'No Formula 1 drivers yet');
@@ -1135,17 +1138,17 @@ function countryTip(c) {
   const rows = ds.map(d => [d, dyears(d)]).sort((a, b) => b[1].at(-1) - a[1].at(-1) || b[1].length - a[1].length);
   const limit = 12;
   return tipHeading(`${flag(c)} ${esc(cname(c))}`, [`${ds.length} driver${ds.length === 1 ? '' : 's'}`, wdc ? `${wdc} WDC title${wdc === 1 ? '' : 's'}` : '', wins ? `${wins} win${wins === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ')) +
-    tipTable(rows.slice(0, limit).map(([d, ys]) => tipRow(ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`, `${esc(D[d][0])}${titles[d] ? ` <span class="m">★ ${titles[d].length}</span>` : ''}`)).join('')) +
+    tipTable(rows.slice(0, limit).map(([d, ys]) => tipRow(ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`, tipPerson(d, titles[d] ? ` <span class="m">★ ${titles[d].length}</span>` : ''))).join('')) +
     tipFooter(`${rows.length > limit ? `and ${rows.length - limit} more · ` : ''}Click to see all drivers from ${esc(cname(c))}`);
 }
 function numTip(n) {
   if (!numIdx) buildIdx(); const m = numIdx[n]; if (!m) return '';
-  const lab = {}; for (const d in m) lab[`${esc(D[d][0])} ${flag(D[d][2])}${D[d][6] == n ? ' <span class="m">personal number</span>' : ''}`] = m[d];
+  const lab = {}; for (const d in m) lab[tipPerson(d, ` ${flag(D[d][2])}${D[d][6] == n ? ' <span class="m">personal</span>' : ''}`)] = m[d];
   return holdersTip(lab, `Car ${esc(n)}`, 'drivers') + tipFooter('Drivers choose a personal number. The reigning champion can race with 1.');
 }
 function engTip(e) {
   if (!engIdx) buildIdx(); const m = engIdx[e]; if (!m) return '';
-  const lab = {}; for (const c in m) lab[`${esc(cn(c))} ${flag(cfl(c))}`] = m[c];
+  const lab = {}; for (const c in m) lab[tipTeam(c, ` ${flag(cfl(c))}`)] = m[c];
   return holdersTip(lab, `${esc(en(e))} engines ${flag(E[e] && E[e][1])}`, 'teams');
 }
 // the name era a label or header points at: its years, its full names, and where it sits in the lineage

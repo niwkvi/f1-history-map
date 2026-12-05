@@ -540,3 +540,8 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 @media(max-width:520px){.who.who-d{gap:14px}.who.who-d>img{width:84px;height:84px}.who-nat{font-size:15px}}
 .who-cap{margin-right:8px;color:var(--mut);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 .nw{white-space:nowrap}
+#tip .tt-t .tt-person{gap:8px}
+#tip .tt-t .tt-avatar{width:22px;height:22px;display:inline-block}
+#tip .tt-mark{display:inline-flex;width:24px;justify-content:center}
+#tip .tt-mark .ico.lg.sm{margin:0}
+#tip .tt-t:has(.tt-avatar,.tt-mark){gap:3px 12px}
