@@ -758,6 +758,7 @@ function svSearch() {
   box.innerHTML = `<p class="note">${res.length ? `${res.length} season${res.length === 1 ? '' : 's'}` : 'No season found. Try a year, a champion, a team or a word such as “turbo” or “refuelling”.'}</p>` +
     res.slice(0, 60).map(([it, [k, t]]) => `<button type="button" class="svh" data-goseason="${it.y}"><b>${it.y}</b><span><span class="svk">${esc(k)}</span> ${snip(t)}</span></button>`).join('');
   box.classList.remove('hide');
+  placeFlyout(box);
 }
 $('svq').addEventListener('input', svSearch);
 $('svq').addEventListener('focus', svSearch);
@@ -989,6 +990,7 @@ let panelRequest = 0;
 let selPanel = false;
 function open(content, wide = false, onReady) {
   selPanel = false;
+  $('pmin').classList.add('hide');
   const panel = $('panel'), body = $('pc'), title = $('panel-title'), request = ++panelRequest;
   panel.dataset.card = '';
   panel.classList.add('open');
@@ -1064,7 +1066,7 @@ function driverPanel(d) {
   <div class="who-team"><span class="team-pill">${mark(lp.r[8], lp.l)}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
   </div></div>
   <div class="kv kv8"><div><b>${titles[d] ? titles[d].length : 0}</b><span>${WDC}</span></div><div><b>${tot(2)}</b><span>wins</span></div><div><b>${(F.TOT[d] || [0])[0]}</b><span>poles</span></div><div><b>${tot(3)}</b><span>podiums</span></div>
-  <div><b>${tot(1)}</b><span>starts</span></div><div data-tip="${ys[0]}–${ys.at(-1)}"><b>${ys.length}</b><span>seasons</span></div><div><b>${(F.TOT[d] || [0, 0])[1]}</b><span>fastest laps</span></div><div><b>${Math.round(tot(4))}</b><span>points</span></div></div>
+  <div><b>${driverStarts(d)}</b><span>starts</span></div><div data-tip="${ys[0]}–${ys.at(-1)}"><b>${ys.length}</b><span>seasons</span></div><div><b>${(F.TOT[d] || [0, 0])[1]}</b><span>fastest laps</span></div><div><b>${Math.round(tot(4))}</b><span>points</span></div></div>
   ${titles[d] ? `<div class="wdc-band"><span class="wdc-l">${WDC}</span>${yearChips(titles[d].slice().sort((a, b) => a - b), ' gold')}</div>` : ''}
 
   <p><button class="cmpb" data-cmp="${d}">${icon('compare')} Compare with another driver</button></p>
@@ -1084,9 +1086,10 @@ function driverPanel(d) {
   <p class="note">Data: F1DB. Points include sprints and are counted per team. Pos = final championship position.${dd[11] ? ` Portrait: formula1.com (${dd[11]}).` : ''}${dd[12] ? ` Photo · <a href="${esc(dd[12][1])}" target="_blank" rel="noopener noreferrer">${esc(dd[12][0])}</a>.` : typeof dd[9] === 'string' ? ` Photo · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(dd[9].replace(/^File:/i, ''))}" target="_blank" rel="noopener">Wikimedia Commons</a>.` : ''}</p>`};
 }
 
+const driverStarts = d => (F.RR[d]?.length ?? 0) / 4;
 function careerStats(d) {
   const a = app[d], tot = F.TOT[d] || [0, 0, 0, 0, 0, 0], ys = dyears(d);
-  const sum = k => a.reduce((s, p) => s + p.r[k], 0), starts = sum(1);
+  const sum = k => a.reduce((s, p) => s + p.r[k], 0), starts = driverStarts(d);
   const best = Math.min(...Object.values(P[d] || {}).map(v => parseInt(v[0]) || 999));
   return {titles: (titles[d] || []).length, seasons: ys.length, first: ys[0], last: ys.at(-1), starts, wins: sum(2), podiums: sum(3),
     poles: tot[0], fl: tot[1], slams: tot[2], pts: Math.round(sum(4)), best: best === 999 ? null : best,
@@ -1105,12 +1108,16 @@ function raceStats(d) {
 const sum4 = d => app[d].reduce((s, p) => s + p.r[4], 0);
 function h2h(a, b) {
   const ra = F.RR[a] || [], rb = F.RR[b] || [], mb = {};
-  for (let i = 0; i < rb.length; i += 4) mb[rb[i]] = [rb[i + 1], rb[i + 2]];
+  for (let i = 0; i < rb.length; i += 4) mb[rb[i]] = [rb[i + 1], rb[i + 2], rb[i + 3]];
   let n = 0, fa = 0, fb = 0, qa = 0, qb = 0; const yr = {};  // race key = year * 100 + round
   for (let i = 0; i < ra.length; i += 4) { const o = mb[ra[i]]; if (!o) continue; n++;
-    const t = yr[Math.floor(ra[i] / 100)] ||= [0, 0];
-    if (ra[i + 1] < o[0]) { fa++; t[0]++; } else { fb++; t[1]++; }
-    if (ra[i + 2] && o[1]) { if (ra[i + 2] < o[1]) qa++; else qb++; } }
+    const finishOrder = o[2] - ra[i + 3] || ra[i + 1] - o[0];
+    if (finishOrder) {
+      const t = yr[Math.floor(ra[i] / 100)] ||= [0, 0];
+      if (finishOrder < 0) { fa++; t[0]++; } else { fb++; t[1]++; }
+    }
+    const qaHere = ra[i + 2], qbHere = o[1];
+    if (qaHere && qbHere && qaHere !== qbHere) { if (qaHere < qbHere) qa++; else qb++; } }
   return {n, fa, fb, qa, qb, yr};
 }
 function comparePanel() {
@@ -1121,16 +1128,16 @@ function comparePanel() {
     ['Average qualifying', 'avgQ', -1, v => v == null ? '—' : v.toFixed(1)], ['Average finish', 'avgF', -1, v => v == null ? '—' : v.toFixed(1)], ['Driver of the Day', 'dotd', 1, v => v ?? '—'],
     ['Age at debut', 'ageDeb', 0, v => v ?? '—'], ['Age at first win', 'ageWin', -1, v => v ?? '—'], ['Age at first title', 'ageTitle', -1, v => v ?? '—'], ['Best championship', 'best', -1, v => v == null ? '—' : ord(v)], ['Teams', 'teams', 0], ['Career', 'first', 0, (v, x) => `${x.first}–${x.last}`]];
   const head = ds.map((d, i) => { const lp = app[d].at(-1);
-    return `<th><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}${esc(cn(lp.r[8]))} <span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
+    return `<th scope="col"><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}${esc(cn(lp.r[8]))} <span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
   const body = rows.map(([lab, k, dir, fmt, cnt]) => { const vals = S.map(x => x[k]);
     const ok = vals.filter(v => v != null), bestV = dir > 0 ? Math.max(...ok) : dir < 0 ? Math.min(...ok) : null;
     const bars = dir > 0 && ok.length && Math.max(...ok) > 0;  // a bar under each number, scaled to the row's best
-    return `<tr><td>${lab}</td>${S.map((x, i) => { const best = dir && vals[i] === bestV && ok.length > 1 && new Set(ok).size > 1;
+    return `<tr><th scope="row">${lab}</th>${S.map((x, i) => { const best = dir && vals[i] === bestV && ok.length > 1 && new Set(ok).size > 1;
       return `<td class="${best ? 'best' : ''}"><span class="v">${fmt ? fmt(vals[i], x) : vals[i]}</span>${bars ? `<i class="cb" style="--w:${(vals[i] || 0) / Math.max(...ok) * 100}%;--c:${SELC[i]}"></i>` : ''}${cnt ? `<small class="cnt">${x[cnt[0]]} ${cnt[1]}</small>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   let duels = '';
   for (let i = 0; i < ds.length; i++) for (let j = i + 1; j < ds.length; j++) {
     const a = ds[i], b = ds[j], h = h2h(a, b); if (!h.n) { duels += `<p class="note">${esc(D[a][1])} and ${esc(D[b][1])} never raced in the same Grand Prix.</p>`; continue; }
-    const pc = (x, y) => Math.round(x / (x + y || 1) * 100);
+    const pc = (x, y) => Math.round(x / (x + y) * 100);
     const bar = (x, y, ci, cj) => `<div class="bar"><span style="width:${x / (x + y || 1) * 100}%;background:${SELC[ci]}"></span><span style="width:${y / (x + y || 1) * 100}%;background:${SELC[cj]}"></span><i class="mid"></i></div>`;
     const yrs = Object.keys(h.yr).map(Number).sort((p, q) => p - q);
     const seasons = yrs.length > 1 ? `<figure class="h2-chart"><div class="h2y">${yrs.map(yy => {
@@ -1141,8 +1148,11 @@ function comparePanel() {
         ${year ? `<small>${year}</small>` : ''}
       </div>`;
     }).join('')}</div><figcaption class="note">Finished ahead by season · ${esc(D[a][1])} above · ${esc(D[b][1])} below</figcaption></figure>` : '';
+    const result = (label, x, y, empty) => `<span>${label}</span>${x + y
+      ? `<b>${x} : ${y} <span class="m">(${pc(x, y)}% : ${100 - pc(x, y)}%)</span></b>${bar(x, y, i, j)}`
+      : `<span class="note h2-empty">${empty}</span>`}`;
     duels += `<p class="h2h-t"><b>${esc(D[a][1])} vs ${esc(D[b][1])}</b> <span class="note">· ${h.n} races both started</span></p>
-    <div class="h2h"><span>Finished ahead</span><b>${h.fa} : ${h.fb} <span class="m">(${pc(h.fa, h.fb)}% : ${100 - pc(h.fa, h.fb)}%)</span></b>${bar(h.fa, h.fb, i, j)}<span>Qualified ahead</span><b>${h.qa} : ${h.qb} <span class="m">(${pc(h.qa, h.qb)}% : ${100 - pc(h.qa, h.qb)}%)</span></b>${bar(h.qa, h.qb, i, j)}</div>${seasons}`;
+    <div class="h2h">${result('Finished ahead', h.fa, h.fb, 'No finish-order difference')}${result('Qualified ahead', h.qa, h.qb, 'No comparable qualifying positions')}</div>${seasons}`;
   }
   // championship position by season
   const x0 = Math.min(...S.map(x => x.first)), x1 = Math.max(...S.map(x => x.last)), W = 760, H = 220, ml = 30, mb = 22, mt = 8;
@@ -1156,10 +1166,10 @@ function comparePanel() {
     let path = ''; pts.forEach(([y, p], k) => { path += (k && y - pts[k - 1][0] === 1 ? 'L' : 'M') + X(y) + ' ' + Yp(p); });
     ch += `<path d="${path}" fill="none" stroke="${SELC[i]}" stroke-width="2.5"${SELD[i] ? ' stroke-dasharray="7 4"' : ''}/>` + pts.map(([y, p]) => `<circle cx="${X(y)}" cy="${Yp(p)}" r="${p === 1 ? 5.5 : 3.5}" fill="${p === 1 ? 'var(--gold)' : SELC[i]}" stroke="${SELC[i]}" stroke-width="${p === 1 ? 2 : 0}" data-tip="${esc(D[d][1])} ${y}: P${p}"/>`).join(''); });
   return {title: 'Compare drivers', body: `<p class="cmpbar">${ds.length < 4 ? `<button class="cmpb" data-cmp="add">+ Add a driver</button>` : ''}<span class="note">Up to 4 drivers. The leader of each row is marked; bars show each value against the best.</span></p>
-  <div class="scroll"><table class="cmp"><tr><th></th>${head}</tr>${body}</table></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Driver comparison table"><table class="cmp" style="--drivers:${ds.length}"><tr><th scope="col"></th>${head}</tr>${body}</table></div>
   <h3>Championship position by season</h3><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Championship positions">${ch}</svg>
   <h3>Head to head (every Grand Prix both started)</h3>${duels}
-  <p class="note">Data: F1DB. Poles, fastest laps and grand slams are F1DB career totals; head to head counts finishing order (including retirements) and qualifying position.</p>`};
+  <p class="note">Data: F1DB. Poles, fastest laps and grand slams are F1DB career totals; Head to head counts each common start once. Finishing order includes retirements. Qualifying uses recorded positions for both drivers. Ties count for neither driver.</p>`};
 }
 
 // the years something happened as a strip over a span, instead of a long list of years: a filled cell opens that season
@@ -1239,25 +1249,44 @@ function yearPanel(y) {
 $('pc').addEventListener('click', e => {
   const gs = e.target.closest('[data-goseason]'); if (gs) { setView('seasons'); goSeason(+gs.dataset.goseason); return; }
   const cb = e.target.closest('[data-cmp]');
-  if (cb) { cmpMode = true; cb.outerHTML = `<p class="cmphint">Now pick the ${st.sel.length > 1 ? 'next' : 'second'} driver: click one on the map or type a name in the search box.</p>`; $('q').focus(); return; }
+  if (cb) {
+    cmpMode = true;
+    if (!['teams', 'drivers'].includes(st.view)) setView('teams');
+    if (isPhone()) collapseSelectionPanel();
+    else cb.outerHTML = `<p class="cmphint">Now pick the ${st.sel.length > 1 ? 'next' : 'second'} driver: click one on the map or type a name in the search box.</p>`;
+    $('q').focus();
+    return;
+  }
   const rm = e.target.closest('[data-rm]');
-  if (rm) { st.sel = st.sel.filter(x => x !== +rm.dataset.rm); renderPick(); redraw(); setHash();
-    if (st.sel.length >= 2) open(comparePanel, true); else if (st.sel.length) open(driverPanel(st.sel[0])); else $('panel').classList.remove('open'); selPanel = st.sel.length > 0; return; }
+  if (rm) { removeSelectedDriver(+rm.dataset.rm); return; }
   const t = e.target.closest('[data-d],[data-l]'); if (!t) return;
   if (t.dataset.d != null) select(+t.dataset.d, e.shiftKey); else pickTeam(t.dataset.l, +t.dataset.y);
 });
 
 /* ---------- selection & interaction ---------- */
 let cmpMode = false;
+function showSelectionPanel() {
+  if (st.sel.length >= 2) open(comparePanel, true);
+  else if (st.sel.length) open(driverPanel(st.sel[0]));
+  else if (selPanel) $('panel').classList.remove('open');
+  selPanel = st.sel.length > 0;
+  $('pmin').classList.toggle('hide', !selPanel || !['teams', 'drivers'].includes(st.view));
+}
+function removeSelectedDriver(d) {
+  st.sel = st.sel.filter(x => x !== d);
+  cmpMode = false;
+  if (selPanel) showSelectionPanel();
+  renderPick();
+  redraw();
+  setHash();
+}
 function select(d, add, behavior = 'smooth') {
   if (cmpMode && st.sel.length && !st.sel.includes(d)) add = true;
   cmpMode = false;
   if (add) st.sel = st.sel.includes(d) ? st.sel.filter(x => x !== d) : [...st.sel, d].slice(-4);
   else st.sel = st.sel.length === 1 && st.sel[0] === d ? [] : [d];
   renderPick();
-  if (st.sel.length >= 2) open(comparePanel, true);
-  else if (st.sel.includes(d)) open(driverPanel(d));
-  selPanel = st.sel.length > 0;
+  showSelectionPanel();
   setHash();
 
   const view = st.view, selection = st.sel;
@@ -1288,21 +1317,34 @@ function select(d, add, behavior = 'smooth') {
   else afterPaint(updateMap);
 }
 const VIEWS = ['teams', 'drivers', 'seasons', 'gp', 'events'];  // the quiz is switched off for now
-const byRef = {}; D.forEach((x, i) => { if (app[i]) byRef[x[8]] = i; });
+const byRef = Object.create(null);
+D.forEach((x, i) => { if (app[i]) byRef[x[8]] = i; });
+function hashRef() {
+  const raw = location.hash.slice(1);
+  try { return decodeURIComponent(raw); } catch { return raw; }
+}
 function setHash() {
   const h = st.sel.length === 1 && ['teams', 'drivers'].includes(st.view) ? D[st.sel[0]][8] : st.view;
   if (location.hash.slice(1) !== h) history.replaceState(null, '', '#' + h);
 }
-function route(h = decodeURIComponent(location.hash.slice(1))) {
+function route(h = hashRef()) {
   if (VIEWS.includes(h)) { if (h !== st.view) setView(h); return; }
   if (byRef[h] != null) { if (!['teams', 'drivers'].includes(st.view)) setView('teams'); if (!(st.sel.length === 1 && st.sel[0] === byRef[h])) { st.sel = []; select(byRef[h], false, 'auto'); } }
 }
 function renderPick() { updSel(); const onMap = ['teams', 'drivers'].includes(st.view);
   $('pick').classList.toggle('hide', !onMap);  // chips only where the selection is drawn
-  $('pmin').classList.toggle('hide', !onMap || !st.sel.length);
   $('pick').innerHTML = st.sel.map((d, i) => `<span style="background:${SELC[i]};color:${txtOn(SELC[i])}" data-o="${d}" title="Open ${esc(D[d][0])}">${esc(D[d][1])} <button data-x="${d}" aria-label="Remove">${icon('close')}</button></span>`).join('') + (st.sel.length >= 2 ? `<button id="cmpbtn">Compare ${st.sel.length}</button>` : ''); }
-$('pick').onclick = e => { if (e.target.id === 'cmpbtn') { open(comparePanel, true); selPanel = true; return; } const b = e.target.closest('[data-x]'); if (b) { st.sel = st.sel.filter(x => x !== +b.dataset.x); renderPick(); redraw(); setHash(); return; }
-  const o = e.target.closest('[data-o]'); if (o) { open(() => driverPanel(+o.dataset.o)); selPanel = true; } };
+$('pick').onclick = e => {
+  if (e.target.id === 'cmpbtn') { showSelectionPanel(); return; }
+  const b = e.target.closest('[data-x]');
+  if (b) { removeSelectedDriver(+b.dataset.x); return; }
+  const o = e.target.closest('[data-o]');
+  if (o) {
+    open(() => driverPanel(+o.dataset.o));
+    selPanel = true;
+    $('pmin').classList.remove('hide');
+  }
+};
 function reveal(d, behavior) {
   if (st.view === 'teams') {
     const point = mapScene?.pos[d]?.at(-1);
@@ -1647,7 +1689,6 @@ document.addEventListener('click', e => {
   z.innerHTML = `<div class="zb">${ic ? (ic.classList.contains('lg') ? bigLogo(ic) : ic.outerHTML) : `<img class="ph" src="${ph.getAttribute('src')}" alt="">`}${name ? `<b>${esc(name.textContent)}</b>` : ''}</div>`;
   z.classList.remove('hide'); hideTip();
 }, true);
-addEventListener('keydown', e => { if (e.key === 'Escape') $('zoom').classList.add('hide'); });
 /* scroll the panel to a section and blink it: the heading and everything up to the next heading */
 function flashSec(id) {
   const h = document.getElementById(id); if (!h) return;
@@ -1676,14 +1717,20 @@ $('pmin').innerHTML = icon('collapse');
 $('px').innerHTML = icon('close');
 document.querySelector('#champs + .mk').innerHTML = starHTML;
 $('lgev').innerHTML = `<svg class="pill-ic" width="18" height="18" aria-hidden="true">${railPill(0, 0, '✝', 'var(--ink)', 'var(--bg)')}</svg> fatal accident · <svg class="pill-ic" width="18" height="18" aria-hidden="true">${railPill(0, 0, '!', 'var(--swap)', '#000')}</svg> controversy (red ring = major) · <svg class="pill-ic" width="32" height="18" aria-hidden="true">${railPill(0, 0, 'pts', 'color-mix(in srgb,var(--mut) 22%,transparent)', 'var(--ink)')}</svg> new points system · left strip = era`;
-$('pmin').addEventListener('click', () => { $('panel').classList.remove('open'); selPanel = false; if (st.team) { st.team = null; redraw(); } });
+function collapseSelectionPanel() {
+  $('panel').classList.remove('open');
+  selPanel = false;
+  if (st.team) { st.team = null; redraw(); }
+}
+$('pmin').addEventListener('click', collapseSelectionPanel);
 $('dv').addEventListener('mousemove', e => { myTip = false; const b = e.target.closest('.bar'); if (b) showTip(e, chipTip(+b.dataset.d, +b.dataset.y, b.dataset.l)); else hideTip(); });
 $('dv').addEventListener('mouseleave', hideTip);
 $('dv').addEventListener('click', e => { const r = e.target.closest('.drow,.bar'); if (r) select(+r.dataset.d, e.shiftKey || e.metaKey); });
 addEventListener('keydown', e => { if (e.key === 'Escape') {
-  if (expandedCell && st.view === 'teams') { toggleLineup(); return; }
-  // Escape closes the panel (and the selection it shows); with no panel it clears the highlighted drivers
+  const zoom = $('zoom');
+  if (!zoom.classList.contains('hide')) { zoom.classList.add('hide'); return; }
   if ($('panel').classList.contains('open')) { closePanel(); return; }
+  if (expandedCell && st.view === 'teams') { toggleLineup(); return; }
   if (st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
 } });
 
@@ -1767,6 +1814,31 @@ function searchSIDX(v0, pool = SIDX) { const cyr = /[\u0400-\u04ff]/.test(v0); l
     const ds = res.filter(x => x[0].t === 'd').slice(0, 7), ts = res.filter(x => x[0].t === 't').slice(0, 5);
     const g = ts.length && (!ds.length || ts[0][1] > ds[0][1]) ? [ts, ds] : [ds, ts];
     return g.flat().map(x => x[0]); }
+function placeFlyout(menu) {
+  const anchor = menu.previousElementSibling;
+  if (!anchor?.getClientRects().length) return;
+  const viewport = window.visualViewport;
+  const left = (viewport?.offsetLeft ?? 0) + 8, top = (viewport?.offsetTop ?? 0) + 8;
+  const right = left + (viewport?.width ?? innerWidth) - 16;
+  const bottom = top + (viewport?.height ?? innerHeight) - 16;
+  const bounds = anchor.getBoundingClientRect();
+  menu.style.minWidth = Math.min(bounds.width, right - left) + 'px';
+  menu.style.maxWidth = (right - left) + 'px';
+  menu.style.maxHeight = '';
+  menu.style.left = left + 'px';
+  const size = menu.getBoundingClientRect();
+  const below = bottom - bounds.bottom - 4, above = bounds.top - top - 4;
+  const opensAbove = size.height > below && above > below;
+  menu.style.maxHeight = Math.max(0, Math.min(size.height, opensAbove ? above : below)) + 'px';
+  menu.style.left = Math.max(left, Math.min(bounds.left, right - size.width)) + 'px';
+  menu.style.top = (opensAbove ? bounds.top - 4 - menu.offsetHeight : bounds.bottom + 4) + 'px';
+}
+function refitFlyouts() {
+  document.querySelectorAll('.qres:not(.hide), .nsm:not(.hide)').forEach(placeFlyout);
+}
+addEventListener('resize', refitFlyouts);
+window.visualViewport?.addEventListener('resize', refitFlyouts);
+
 function makeSearch(inp, box) {
   const I = $(inp), B = $(box), pool = SIDX;
   let hits = [], on = 0, quick = false;
@@ -1782,8 +1854,8 @@ function makeSearch(inp, box) {
     if (!v) { const cd = curD(), ct = curT(); hits = [...cd, ...ct];
       B.innerHTML = `<div class="qh">Drivers · ${Y1} grid, by championship position</div><div class="qgrid">${cd.map((it, i) => cell(it, i)).join('')}</div><div class="qh">Teams · ${Y1}, by Constructors’ standings</div><div class="qgrid">${ct.map((it, i) => cell(it, cd.length + i)).join('')}</div>`;
     } else B.innerHTML = hits.length ? hits.map((it, i) => (i === 0 || hits[i - 1].t !== it.t ? `<div class="qh">${it.t === 'd' ? 'Drivers' : 'Teams'}</div>` : '') + row(it, i)).join('') : `<div class="none">No driver or team matches.</div>`;
-    B.style.top = isPhone() ? I.getBoundingClientRect().bottom + 4 + 'px' : '';
     B.classList.remove('hide'); I.setAttribute('aria-expanded', 'true');
+    placeFlyout(B);
   };
   const go = i => { const it = hits[i]; if (!it) return; I.value = ''; quick = false; hits = []; render(); I.blur();
     if (it.t === 'd') select(it.id, false); else goTeam(it.id); };
@@ -1793,7 +1865,10 @@ function makeSearch(inp, box) {
     if (e.key === 'ArrowDown') { on = Math.min(on + 1, hits.length - 1); render(); e.preventDefault(); }
     else if (e.key === 'ArrowUp') { on = Math.max(on - 1, 0); render(); e.preventDefault(); }
     else if (e.key === 'Enter') { go(Math.max(on, 0)); e.preventDefault(); }
-    else if (e.key === 'Escape') { I.value = ''; quick = false; hits = []; render(); I.blur(); e.stopPropagation(); }
+    else if (e.key === 'Escape') {
+      I.value = ''; quick = false; hits = []; render(); I.blur(); e.stopPropagation();
+      if (cmpMode) { cmpMode = false; showSelectionPanel(); }
+    }
   });
   B.addEventListener('mousedown', e => { const r = e.target.closest('[data-i]'); if (r) { e.preventDefault(); go(+r.dataset.i); } });
   I.addEventListener('blur', () => setTimeout(() => { quick = false; B.classList.add('hide'); I.setAttribute('aria-expanded', 'false'); }, 120));
@@ -1826,6 +1901,7 @@ function niceSelect(sel) {
   const wrap = document.createElement('span'); wrap.className = 'ns';
   const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'nsb'; btn.setAttribute('aria-haspopup', 'listbox');
   btn.setAttribute('aria-label', sel.getAttribute('aria-label') || '');
+  btn.setAttribute('aria-expanded', 'false');
   const menu = document.createElement('div'); menu.className = 'nsm hide'; menu.setAttribute('role', 'listbox');
   sel.parentNode.insertBefore(wrap, sel); wrap.append(sel, btn, menu); sel.classList.add('nsel');
   let on = -1;
@@ -1833,13 +1909,17 @@ function niceSelect(sel) {
   const cap = sel.dataset.cap;
   const label = () => { const o = sel.options[sel.selectedIndex]; btn.innerHTML = (cap ? `<span class="cap">${esc(cap)}</span>` : '') + `<span>${o ? esc(o.text) : ''}</span>`; };
   const draw = () => { menu.innerHTML = (cap ? `<div class="qh">${esc(cap)}</div>` : '') + opts().map((o, i) => `<div class="nso${o.selected ? ' sel' : ''}${i === on ? ' on' : ''}" role="option" aria-selected="${o.selected}" data-i="${i}">${esc(o.text)}</div>`).join(''); };
-  const show = v => { menu.classList.toggle('hide', !v); btn.setAttribute('aria-expanded', v); if (v) { on = sel.selectedIndex; draw(); } };
+  const show = v => {
+    menu.classList.toggle('hide', !v);
+    btn.setAttribute('aria-expanded', v);
+    if (v) { on = sel.selectedIndex; draw(); placeFlyout(menu); menu.querySelector('.on')?.scrollIntoView({block: 'nearest'}); }
+  };
   const pick = i => { if (i < 0) return; if (sel.selectedIndex !== i) { sel.selectedIndex = i; sel.dispatchEvent(new Event('change')); } label(); show(false); btn.focus(); };
   btn.onclick = () => show(menu.classList.contains('hide'));
   menu.addEventListener('mousedown', e => { const o = e.target.closest('[data-i]'); if (o) { e.preventDefault(); pick(+o.dataset.i); } });
   btn.addEventListener('keydown', e => {
     const open = !menu.classList.contains('hide'), n = sel.options.length;
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!open) show(true); else { on = (on + (e.key === 'ArrowDown' ? 1 : -1) + n) % n; draw(); } e.preventDefault(); }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!open) show(true); else { on = (on + (e.key === 'ArrowDown' ? 1 : -1) + n) % n; draw(); menu.querySelector('.on')?.scrollIntoView({block: 'nearest'}); } e.preventDefault(); }
     else if ((e.key === 'Enter' || e.key === ' ') && open) { pick(on); e.preventDefault(); }
     else if (e.key === 'Escape' && open) { show(false); e.stopPropagation(); }
   });
@@ -1859,8 +1939,10 @@ function setView(v, defer = false) {
     cmpMode = false;
     renderPick();
     $('panel').classList.remove('open');
+    selPanel = false;
   }
   st.view = v;
+  $('opts').classList.toggle('hide', v === 'gp');
   renderPick();
   for (const k of VIEWS) { $('v-' + k).setAttribute('aria-pressed', k === v); $(BOX[k]).classList.toggle('hide', k !== v); }
   document.querySelector('.tv-only').classList.toggle('hide', v !== 'teams');
@@ -1930,7 +2012,7 @@ $('decs').onclick = e => {
   else if (st.view === 'seasons') goSeason(Math.min(d + 9, Y1));
 };
 addEventListener('hashchange', () => route());
-const h0 = decodeURIComponent(location.hash.slice(1));
+const h0 = hashRef();
 if (byRef[h0] != null) { st.view = 'teams'; fillTeams(); route(h0); }
 else {
   setView(VIEWS.includes(h0) ? h0 : 'teams');

@@ -347,6 +347,7 @@ def main():
     rinfo = races.set_index("id")[["date", "grandPrixId", "gpName"]]
     res = res.join(rinfo, on="raceId")
     res["indy"] = res.grandPrixId.eq("indianapolis")
+    res["started"] = ~res.positionText.isin(["DNQ", "DNPQ", "DNS", "DNP", "EX"])
 
     def a2(cid):
         return countries.alpha2Code.get(cid) if isinstance(cid, str) else None
@@ -514,7 +515,7 @@ def main():
             pts = float(gg.points.fillna(0).sum()) + sum(sp.get((y, did, c), 0) for c in gg.constructorId.unique())
             best = gg.positionNumber.min()
             rows.append([
-                didx[did], len(gg), int(gg.win.sum()), int(gg.pod.sum()), round(pts, 1),
+                didx[did], gg.loc[gg.started, "raceId"].nunique(), int(gg.win.sum()), int(gg.pod.sum()), round(pts, 1),
                 int(best) if pd.notna(best) else None, nums.most_common(1)[0][0] if nums else None,
                 gg.date.min(), gg.constructorId.value_counts().index[0],
             ])
@@ -579,13 +580,22 @@ def main():
     tmf = t("tyre-manufacturers").set_index("id")
     T = {k: [tmf.loc[k, "name"], a2(tmf.loc[k, "countryId"]), TYRE_COLORS.get(k), 1 if (IMAGES / "tyre-logos" / f"{k}.png").exists() else 0] for k in res.tyreManufacturerId.dropna().unique()}
 
-    # per-driver race list for head-to-head: [year*100+round, finishing order, qualifying position, classified]
-    rr = res.sort_values(["year", "round"])
+    # One start per driver and race, even when a driver shared more than one car.
+    # Keep the best result and the qualifying position from whichever entry records it.
+    starts = res[res.started].sort_values(["year", "round", "positionDisplayOrder"])
+    rr = (
+        starts.assign(
+            finish=starts.positionNumber.fillna(starts.positionDisplayOrder),
+            classified=starts.positionNumber.notna(),
+        )
+        .groupby(["year", "round", "driverId"], sort=False, as_index=False)
+        .agg(finish=("finish", "first"), qualifying=("qualificationPositionNumber", "min"),
+             classified=("classified", "first"))
+    )
     RR = defaultdict(list)
     for r in rr.itertuples():
-        q = r.qualificationPositionNumber
-        RR[didx[r.driverId]] += [int(r.year) * 100 + int(r.round), int(r.positionDisplayOrder),
-                                 int(q) if pd.notna(q) else 0, 1 if pd.notna(r.positionNumber) else 0]
+        RR[didx[r.driverId]] += [int(r.year) * 100 + int(r.round), int(r.finish),
+                                 int(r.qualifying) if pd.notna(r.qualifying) else 0, int(r.classified)]
     TOT = {}
     for d in used:
         m = drivers.loc[d]
