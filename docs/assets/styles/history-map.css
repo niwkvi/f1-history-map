@@ -250,7 +250,7 @@ svg text{font-family:"Titillium Web",system-ui,sans-serif}
 #tip b{font-size:14.5px}#tip .m{color:var(--mut)}
 #tip .ph{float:left;width:96px;height:96px;border-radius:50%;margin:0 10px 4px 0;object-fit:cover;background:var(--line)}
 aside{position:absolute;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--pan);border-left:1px solid var(--line);z-index:10;
-  overflow:auto;padding:16px 18px 40px;transform:translateX(105%);transition:transform .22s ease;box-shadow:-10px 0 30px #0003}
+  display:flex;flex-direction:column;min-width:0;transform:translateX(105%);transition:transform .22s ease;box-shadow:-10px 0 30px #0003}
 aside.open{transform:none}
 aside.wide{width:min(820px,100%)}
 .cmp{table-layout:fixed}.cmp th,.cmp td{text-align:center;padding:7px 8px}.cmp th:first-child,.cmp td:first-child{text-align:left;color:var(--mut);width:150px;font-size:13.5px}
@@ -264,9 +264,12 @@ aside.wide{width:min(820px,100%)}
 .h2h .bar{height:8px;border-radius:4px;background:var(--line);display:flex;overflow:hidden}
 #cmpbtn{background:var(--ink);color:var(--bg)}
 @media (prefers-reduced-motion:reduce){aside{transition:none}}
-aside h2{margin:0 36px 2px 0;font-size:26px;line-height:1.1;font-weight:900}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;padding:12px 18px;border-bottom:1px solid var(--line)}
+.panel-heading h2{min-width:0;margin:0;font-size:26px;line-height:1.1;font-weight:900;overflow-wrap:anywhere}
+.panel-heading .x{flex:none;min-height:36px;width:36px;margin-left:auto;padding:0}
+#pc{position:relative;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px 18px 40px}
+#pc>:first-child{margin-top:0}
 aside h3{margin:18px 0 6px;font-size:13px;color:var(--mut);font-weight:700;border-bottom:1px solid var(--line);padding-bottom:3px}
-aside .x{position:absolute;right:12px;top:12px;min-height:36px;width:36px;padding:0}
 aside table{width:100%;border-collapse:collapse;font-size:13px}
 aside td,aside th{padding:3px 4px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 aside th{color:var(--mut);font-weight:600}
@@ -281,7 +284,7 @@ aside .scroll{overflow-x:auto}
 #tip .tt-season{white-space:nowrap}
 #tip .tt-season b{color:var(--ink);font-size:15px;font-weight:700}
 #tip .tt-standing{margin-top:3px}
-.who h2 .car-number{margin-left:.25em}
+.panel-heading .car-number{margin-left:.25em}
 .kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
 .kv div{background:var(--bg);border-radius:8px;padding:6px 8px}
 .kv b{display:block;font-size:20px;line-height:1.1}.kv span{font-size:12px;color:var(--mut)}

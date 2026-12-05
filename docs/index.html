@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F1 History Map</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="stylesheet" href="assets/styles/history-map.css?v=20261205-4">
+<link rel="stylesheet" href="assets/styles/history-map.css?v=20261205-5">
 </head>
 <body>
 <script src="assets/scripts/theme.js"></script>
@@ -61,7 +61,13 @@
     <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
     <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
   </div>
-  <aside id="panel" aria-live="polite"><button class="x" id="px" aria-label="Close">✕</button><div id="pc"></div></aside>
+  <aside id="panel" aria-labelledby="panel-title" aria-live="polite">
+    <header class="panel-heading">
+      <h2 id="panel-title"></h2>
+      <button class="x" id="px" type="button" aria-label="Close">✕</button>
+    </header>
+    <div id="pc"></div>
+  </aside>
 </main>
 <div id="tip"></div>
 <div id="zoom" class="hide" role="dialog" aria-label="Enlarged image"></div>
@@ -74,6 +80,6 @@
   </div>
 </template>
 <script defer src="assets/data/history-map-data.js?v=20261205-5"></script>
-<script defer src="assets/scripts/history-map.js?v=20261205-4"></script>
+<script defer src="assets/scripts/history-map.js?v=20261205-5"></script>
 </body>
 </html>
