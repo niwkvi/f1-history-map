@@ -538,3 +538,4 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 .wdc-band{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--gold) 10%,transparent)}
 .wdc-l{margin-right:4px;font-size:12px;font-weight:800;letter-spacing:.05em;color:light-dark(#6f4d00,#ffd76a)}
 @media(max-width:520px){.who.who-d{gap:14px}.who.who-d>img{width:84px;height:84px}.who-nat{font-size:15px}}
+.who-cap{margin-right:8px;color:var(--mut);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
