@@ -748,7 +748,10 @@ $('theme').onclick = () => { const t = document.documentElement.dataset.theme ==
 
 /* ---------- PANEL ---------- */
 let panelRequest = 0;
+// true while the panel shows the selected driver (or the comparison), so closing it also clears that selection
+let selPanel = false;
 function open(content, wide = false, onReady) {
+  selPanel = false;
   const panel = $('panel'), body = $('pc'), title = $('panel-title'), request = ++panelRequest;
   panel.classList.add('open');
   panel.classList.toggle('wide', wide);
@@ -807,8 +810,8 @@ function driverPanel(d) {
   const color = tcol(lp.l, lp.r[8]);
   const number = nums.at(-1)?.n ?? dd[6];
   return {title: `${esc(dd[0])}${number != null ? ` ${carNumber(number, color)}` : ''}`, body: `<div class="who who-d">${ph ? `<img src="${ph}" alt="${esc(dd[0])}" style="--c:${color}">` : ''}<div class="who-b">${nickHTML(NK.d[dd[8]])}
-  <div class="who-nat"><span class="who-cap">${ys.at(-1) === Y1 ? 'Represents' : 'Represented'}</span><span${dd[10] && dd[10] !== dd[2] ? ` class="hv" data-tip="Born in ${esc(cname(dd[10]))}, races as ${esc(cname(dd[2]))}: the ${esc(cname(dd[2]))} anthem plays for their wins"` : ''}>${nat.map(x => flag(x) + ' ' + esc(cname(x))).join(' / ')}</span></div>
-  ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] || dd[10] ? ` in ${[dd[7] ? esc(dd[7]) : '', dd[10] ? `<span class="nw">${flag(dd[10])} ${esc(cname(dd[10]))}</span>` : ''].filter(Boolean).join(', ')}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
+  <div class="who-nat"><span class="who-cap">${ys.at(-1) === Y1 ? 'Represents' : 'Represented'}</span><span>${nat.map(x => `<span class="hv" data-cty="${esc(x)}">${flag(x)} ${esc(cname(x))}</span>`).join(' / ')}</span></div>
+  ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] || dd[10] ? ` in ${[dd[7] ? esc(dd[7]) : '', dd[10] ? `<span class="nw hv" data-cty="${esc(dd[10])}">${flag(dd[10])} ${esc(cname(dd[10]))}</span>` : ''].filter(Boolean).join(', ')}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
   <div class="who-born">In F1 ${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</div>
   <div class="who-team"><span class="team-pill">${logo(lp.r[8]) ? teamLogo(lp.r[8], ' sm') : tdot(lp.l, lp.r[8])}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
   </div></div>
@@ -972,7 +975,7 @@ $('pc').addEventListener('click', e => {
   if (cb) { cmpMode = true; cb.outerHTML = `<p class="cmphint">Now pick the ${st.sel.length > 1 ? 'next' : 'second'} driver: click one on the map or type a name in “Find a driver…”.</p>`; $('q').focus(); return; }
   const rm = e.target.closest('[data-rm]');
   if (rm) { st.sel = st.sel.filter(x => x !== +rm.dataset.rm); renderPick(); redraw(); setHash();
-    if (st.sel.length >= 2) open(comparePanel, true); else if (st.sel.length) open(driverPanel(st.sel[0])); else $('panel').classList.remove('open'); return; }
+    if (st.sel.length >= 2) open(comparePanel, true); else if (st.sel.length) open(driverPanel(st.sel[0])); else $('panel').classList.remove('open'); selPanel = st.sel.length > 0; return; }
   const t = e.target.closest('[data-d],[data-l]'); if (!t) return;
   if (t.dataset.d != null) select(+t.dataset.d, e.shiftKey); else pickTeam(t.dataset.l, +t.dataset.y);
 });
@@ -987,6 +990,7 @@ function select(d, add, behavior = 'smooth') {
   renderPick();
   if (st.sel.length >= 2) open(comparePanel, true);
   else if (st.sel.includes(d)) open(driverPanel(d));
+  selPanel = st.sel.length > 0;
   setHash();
 
   const view = st.view, selection = st.sel;
@@ -1027,7 +1031,7 @@ function route(h = decodeURIComponent(location.hash.slice(1))) {
   if (byRef[h] != null) { if (!['teams', 'drivers'].includes(st.view)) setView('teams'); if (!(st.sel.length === 1 && st.sel[0] === byRef[h])) { st.sel = []; select(byRef[h], false, 'auto'); } }
 }
 function renderPick() { updSel(); $('pick').innerHTML = st.sel.map((d, i) => `<span style="background:${SELC[i]};color:${txtOn(SELC[i])}">${esc(D[d][1])} <button data-x="${d}" aria-label="Remove">✕</button></span>`).join('') + (st.sel.length >= 2 ? `<button id="cmpbtn">Compare ${st.sel.length}</button>` : ''); }
-$('pick').onclick = e => { if (e.target.id === 'cmpbtn') { open(comparePanel, true); return; } const b = e.target.closest('[data-x]'); if (b) { st.sel = st.sel.filter(x => x !== +b.dataset.x); renderPick(); redraw(); setHash(); } };
+$('pick').onclick = e => { if (e.target.id === 'cmpbtn') { open(comparePanel, true); selPanel = true; return; } const b = e.target.closest('[data-x]'); if (b) { st.sel = st.sel.filter(x => x !== +b.dataset.x); renderPick(); redraw(); setHash(); } };
 function reveal(d, behavior) {
   if (st.view === 'teams') {
     const point = mapScene?.pos[d]?.at(-1);
@@ -1122,6 +1126,18 @@ function holdersTip(map, title, label, limit = 18) {
     tipTable(rows.slice(0, limit).map(([k, ys]) => tipRow(ranges(ys), k)).join('')) +
     (rows.length > limit ? tipFooter(`and ${rows.length - limit} more`) : '');
 }
+// a country, like a team or a car number: who raced for it, titles and wins
+function countryTip(c) {
+  const ds = Object.keys(app).map(Number).filter(d => D[d][2] === c);
+  if (!ds.length) return tipHeading(`${flag(c)} ${esc(cname(c))}`, 'No Formula 1 drivers yet');
+  const sum = k => ds.reduce((n, d) => n + app[d].reduce((m, p) => m + p.r[k], 0), 0);
+  const wdc = ds.reduce((n, d) => n + (titles[d] ? titles[d].length : 0), 0), wins = sum(2);
+  const rows = ds.map(d => [d, dyears(d)]).sort((a, b) => b[1].at(-1) - a[1].at(-1) || b[1].length - a[1].length);
+  const limit = 12;
+  return tipHeading(`${flag(c)} ${esc(cname(c))}`, [`${ds.length} driver${ds.length === 1 ? '' : 's'}`, wdc ? `${wdc} WDC title${wdc === 1 ? '' : 's'}` : '', wins ? `${wins} win${wins === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ')) +
+    tipTable(rows.slice(0, limit).map(([d, ys]) => tipRow(ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`, `${esc(D[d][0])}${titles[d] ? ` <span class="m">★ ${titles[d].length}</span>` : ''}`)).join('')) +
+    tipFooter(`${rows.length > limit ? `and ${rows.length - limit} more · ` : ''}Click to see all drivers from ${esc(cname(c))}`);
+}
 function numTip(n) {
   if (!numIdx) buildIdx(); const m = numIdx[n]; if (!m) return '';
   const lab = {}; for (const d in m) lab[`${esc(D[d][0])} ${flag(D[d][2])}${D[d][6] == n ? ' <span class="m">personal number</span>' : ''}`] = m[d];
@@ -1188,6 +1204,8 @@ document.addEventListener('mousemove', e => {
   if (tp && !tp.closest('#tip')) { showTip(e, esc(tp.dataset.tip)); myTip = true; return; }
   const nk = e.target.closest && e.target.closest('[data-nk]');
   if (nk) { showTip(e, nickTip(JSON.parse(nk.dataset.nk))); myTip = true; return; }
+  const cty = e.target.closest && e.target.closest('[data-cty]');
+  if (cty) { showTip(e, countryTip(cty.dataset.cty)); myTip = true; return; }
   const t = e.target.closest && e.target.closest('[data-tn],[data-te],[data-l]');
   if (t && !t.closest('svg')) {
     const h = t.dataset.tn != null ? numTip(t.dataset.tn) : t.dataset.te != null ? engTip(t.dataset.te) : lineTip(t.dataset.l);
@@ -1298,7 +1316,11 @@ function pickTeam(k, y) {
     if (st.view === 'teams' && st.team === k) drawTeams();
   }));
 }
-$('px').addEventListener('click', () => { if (st.team) { st.team = null; if (st.view === 'teams') drawTeams(); } });
+$('px').addEventListener('click', () => {
+  if (selPanel && st.sel.length) { st.sel = []; renderPick(); redraw(); setHash(); }
+  selPanel = false;
+  if (st.team) { st.team = null; if (st.view === 'teams') drawTeams(); }
+});
 $('dv').addEventListener('mousemove', e => { myTip = false; const b = e.target.closest('.bar'); if (b) showTip(e, chipTip(+b.dataset.d, +b.dataset.y, b.dataset.l)); else hideTip(); });
 $('dv').addEventListener('mouseleave', hideTip);
 $('dv').addEventListener('click', e => { const r = e.target.closest('.drow,.bar'); if (r) select(+r.dataset.d, e.shiftKey || e.metaKey); });
@@ -1398,6 +1420,11 @@ if (!driverCountries.includes(st.country)) st.country = '';
 const bind = (id, key) => { const el = $(id); if (el.type === 'checkbox') el.checked = st[key]; else el.value = st[key]; el.addEventListener('change', () => { st[key] = el.type === 'checkbox' ? el.checked : (typeof st[key] === 'number' ? +el.value : el.value); save(); redraw(); if (key === 'small') fillTeams(); }); };
 ['lab', 'lines', 'small', 'tsort', 'from', 'country', 'sort', 'champs', 'cmode'].forEach(k => bind(k, k));
 $('country').addEventListener('change', () => { $('dv').scrollTop = 0; });
+document.addEventListener('click', e => {
+  const cty = e.target.closest('[data-cty]'); if (!cty) return;
+  const sel = $('country'); if (![...sel.options].some(o => o.value === cty.dataset.cty)) return;
+  hideTip(); sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers');
+});
 // the browser's own select menu opens on top of the field (macOS); a menu that drops below it instead
 function niceSelect(sel) {
   const wrap = document.createElement('span'); wrap.className = 'ns';
