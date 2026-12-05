@@ -141,7 +141,7 @@ aside table.sbs td{white-space:nowrap}
 .hl>i svg{transform:scale(1.5)}
 .hl p{margin:0;font-size:14.5px}
 .legend i{display:inline-block;vertical-align:-3px;margin-right:5px}
-main{flex:1;min-height:0;position:relative;overflow:hidden}
+main{flex:1;min-height:0;position:relative;overflow:hidden;overflow:clip}
 .startup-loading{position:absolute;inset:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));grid-auto-rows:82px;gap:8px;padding:12px;overflow:hidden;pointer-events:none;background:var(--bg)}
 .skeleton-block{border-radius:8px;background:var(--line)}
 .content-loading{display:grid;gap:12px;padding:18px 12px;max-width:640px}
@@ -227,7 +227,7 @@ aside.wide{width:min(820px,100%)}
 .cmp{table-layout:fixed}.cmp th,.cmp td{text-align:center;padding:7px 8px}.cmp th:first-child,.cmp td:first-child{text-align:left;color:var(--mut);width:150px;font-size:13.5px}
 .cmp tr:nth-child(even) td{background:color-mix(in srgb,var(--bg) 70%,transparent)}
 .cmp td .v{font-size:15px;font-variant-numeric:tabular-nums}
-.cmp td .cnt{margin-left:6px;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}
+.cmp td .cnt{display:block;margin-top:3px;font-size:12px;line-height:1.2;color:var(--mut);font-variant-numeric:tabular-nums}
 .cmp .cb{display:block;height:4px;margin:4px auto 0;width:80%;border-radius:2px;background:linear-gradient(90deg,var(--c) var(--w),color-mix(in srgb,var(--mut) 18%,transparent) var(--w))}
 .cmp td.best .v{font-weight:700;background:color-mix(in srgb,var(--gold) 28%,transparent);border-radius:6px;padding:1px 8px}
 .cmp .hd2{display:flex;flex-direction:column;align-items:center;gap:3px;white-space:normal;text-align:center;font-size:14px}
@@ -635,7 +635,7 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
   .tb .dec-nav{overflow-x:auto;max-width:100%;flex-wrap:nowrap}
   .qres{position:fixed;left:8px!important;right:8px;width:auto;max-width:none;top:auto}
   aside{position:fixed;inset:0;width:100%!important;z-index:15;border-left:0}
-  aside .panel-heading{position:sticky;top:0}
+  aside .panel-heading{position:relative;z-index:1;background:var(--pan)}
   #tip{max-width:calc(100vw - 16px);font-size:14px}
 }
 /* phones held sideways: tabs, search and options share one row */

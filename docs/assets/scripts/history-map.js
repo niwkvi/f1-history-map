@@ -1005,7 +1005,7 @@ function comparePanel() {
     const ok = vals.filter(v => v != null), bestV = dir > 0 ? Math.max(...ok) : dir < 0 ? Math.min(...ok) : null;
     const bars = dir > 0 && ok.length && Math.max(...ok) > 0;  // a bar under each number, scaled to the row's best
     return `<tr><td>${lab}</td>${S.map((x, i) => { const best = dir && vals[i] === bestV && ok.length > 1 && new Set(ok).size > 1;
-      return `<td class="${best ? 'best' : ''}"><span class="v">${fmt ? fmt(vals[i], x) : vals[i]}</span>${cnt ? `<small class="cnt">${x[cnt[0]]} ${cnt[1]}</small>` : ''}${bars ? `<i class="cb" style="--w:${(vals[i] || 0) / Math.max(...ok) * 100}%;--c:${SELC[i]}"></i>` : ''}</td>`; }).join('')}</tr>`; }).join('');
+      return `<td class="${best ? 'best' : ''}"><span class="v">${fmt ? fmt(vals[i], x) : vals[i]}</span>${bars ? `<i class="cb" style="--w:${(vals[i] || 0) / Math.max(...ok) * 100}%;--c:${SELC[i]}"></i>` : ''}${cnt ? `<small class="cnt">${x[cnt[0]]} ${cnt[1]}</small>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   let duels = '';
   for (let i = 0; i < ds.length; i++) for (let j = i + 1; j < ds.length; j++) {
     const a = ds[i], b = ds[j], h = h2h(a, b); if (!h.n) { duels += `<p class="note">${esc(D[a][1])} and ${esc(D[b][1])} never raced in the same Grand Prix.</p>`; continue; }
