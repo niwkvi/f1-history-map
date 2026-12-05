@@ -13,6 +13,13 @@ Explore Formula 1 from 1950 to 2026. Follow teams through their name changes and
 
 </details>
 
+<details>
+<summary>Preview the Grands Prix view</summary>
+
+[![Grands Prix with their latest circuit layouts, and the Belgian Grand Prix card with every Spa layout and its named corners](screenshots/grands-prix.webp)](https://niwkvi.github.io/f1-history-map/#gp)
+
+</details>
+
 ## Run locally
 
 The site runs in the browser and needs no server-side application or account.
