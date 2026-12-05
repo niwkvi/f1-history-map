@@ -140,7 +140,11 @@ aside table tr.ch td{background:color-mix(in srgb,var(--gold) 16%,transparent)}
 .chips .cha{flex:none;display:inline-block;width:7px;height:7px;border-top:2px solid var(--mut);border-right:2px solid var(--mut);transform:rotate(45deg);margin:0 3px 0 2px;align-self:center;opacity:.7}
 .chipn.latest{border-color:var(--red)}
 .chipn em{font-style:normal;font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.05em}
-.cmpt{font-size:13px;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.cmpt .ico.lg.sm{margin-right:0}
+.cmpt,.cmpt-marks{display:flex;align-items:center;justify-content:center}
+.cmpt{flex-wrap:wrap;gap:1px 4px;font-size:13px}
+.cmpt-marks{gap:4px;flex:none}
+.cmpt .ico.lg.sm{margin-right:0}
+.cmpt>.m{white-space:nowrap}
 .h2h .bar{position:relative;height:8px;border-radius:4px;background:var(--line);display:flex;overflow:hidden}
 .h2h .bar .mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--pan)}
 .h2-chart{margin:12px 0 0}
@@ -246,7 +250,13 @@ aside.wide{width:min(820px,100%)}
 .cmp tbody tr:nth-child(even)>*{background:color-mix(in srgb,var(--bg) 70%,var(--pan))}
 .cmp .hd2>*{max-width:100%}
 .cmp .hd2 .lk,.cmp .cmpt{overflow-wrap:anywhere;white-space:normal}
-@media(max-width:600px){.cmp{--cmp-label:108px}.cmp tr>:first-child{font-size:12.5px}}
+.cmp thead th{vertical-align:top}
+@media(max-width:600px){
+  .cmp{--cmp-label:108px}
+  .cmp tr>:first-child{font-size:12.5px}
+  .cmp .hd2>.lk{display:grid;place-items:center;min-height:2.9em}
+  .cmp .cmpt{flex-direction:column;gap:0}
+}
 .cmp td .v{font-size:15px;font-variant-numeric:tabular-nums}
 .cmp td .cnt{display:block;margin-top:3px;font-size:12px;line-height:1.2;color:var(--mut);font-variant-numeric:tabular-nums}
 .cmp .cb{display:block;height:4px;margin:4px auto 0;width:80%;border-radius:2px;background:linear-gradient(90deg,var(--c) var(--w),color-mix(in srgb,var(--mut) 18%,transparent) var(--w))}

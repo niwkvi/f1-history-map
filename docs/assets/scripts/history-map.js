@@ -1128,7 +1128,7 @@ function comparePanel() {
     ['Average qualifying', 'avgQ', -1, v => v == null ? '—' : v.toFixed(1)], ['Average finish', 'avgF', -1, v => v == null ? '—' : v.toFixed(1)], ['Driver of the Day', 'dotd', 1, v => v ?? '—'],
     ['Age at debut', 'ageDeb', 0, v => v ?? '—'], ['Age at first win', 'ageWin', -1, v => v ?? '—'], ['Age at first title', 'ageTitle', -1, v => v ?? '—'], ['Best championship', 'best', -1, v => v == null ? '—' : ord(v)], ['Teams', 'teams', 0], ['Career', 'first', 0, (v, x) => `${x.first}–${x.last}`]];
   const head = ds.map((d, i) => { const lp = app[d].at(-1);
-    return `<th scope="col"><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}${esc(cn(lp.r[8]))} <span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
+    return `<th scope="col"><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt"><span class="cmpt-marks">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}</span><span>${esc(cn(lp.r[8]))}</span><span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
   const body = rows.map(([lab, k, dir, fmt, cnt]) => { const vals = S.map(x => x[k]);
     const ok = vals.filter(v => v != null), bestV = dir > 0 ? Math.max(...ok) : dir < 0 ? Math.min(...ok) : null;
     const bars = dir > 0 && ok.length && Math.max(...ok) > 0;  // a bar under each number, scaled to the row's best
@@ -1166,7 +1166,7 @@ function comparePanel() {
     let path = ''; pts.forEach(([y, p], k) => { path += (k && y - pts[k - 1][0] === 1 ? 'L' : 'M') + X(y) + ' ' + Yp(p); });
     ch += `<path d="${path}" fill="none" stroke="${SELC[i]}" stroke-width="2.5"${SELD[i] ? ' stroke-dasharray="7 4"' : ''}/>` + pts.map(([y, p]) => `<circle cx="${X(y)}" cy="${Yp(p)}" r="${p === 1 ? 5.5 : 3.5}" fill="${p === 1 ? 'var(--gold)' : SELC[i]}" stroke="${SELC[i]}" stroke-width="${p === 1 ? 2 : 0}" data-tip="${esc(D[d][1])} ${y}: P${p}"/>`).join(''); });
   return {title: 'Compare drivers', body: `<p class="cmpbar">${ds.length < 4 ? `<button class="cmpb" data-cmp="add">+ Add a driver</button>` : ''}<span class="note">Up to 4 drivers. The leader of each row is marked; bars show each value against the best.</span></p>
-  <div class="scroll" tabindex="0" role="region" aria-label="Driver comparison table"><table class="cmp" style="--drivers:${ds.length}"><tr><th scope="col"></th>${head}</tr>${body}</table></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Driver comparison table"><table class="cmp" style="--drivers:${ds.length}"><thead><tr><th scope="col"></th>${head}</tr></thead><tbody>${body}</tbody></table></div>
   <h3>Championship position by season</h3><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Championship positions">${ch}</svg>
   <h3>Head to head (every Grand Prix both started)</h3>${duels}
   <p class="note">Data: F1DB. Poles, fastest laps and grand slams are F1DB career totals; Head to head counts each common start once. Finishing order includes retirements. Qualifying uses recorded positions for both drivers. Ties count for neither driver.</p>`};
