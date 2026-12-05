@@ -1413,7 +1413,7 @@ function makeSearch(inp, box, kind) {
 makeSearch('q', 'qres', 'd');
 makeSearch('tq', 'tqres', 't');
 function fillTeams() {}
-$('from').innerHTML = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020, Y1].map(y => `<option value="${y}">${y === Y1 ? 'Current grid' : 'Since ' + y}</option>`).join('');
+$('from').innerHTML = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020, Y1].map(y => `<option value="${y}">${y === Y1 ? 'Current grid' : y === Y0 ? 'All seasons' : 'Since ' + y}</option>`).join('');
 const driverCountries = [...new Set(Object.keys(app).map(d => D[d][2]).filter(Boolean))];
 driverCountries.sort((a, b) => cname(a).localeCompare(cname(b)));
 for (const country of driverCountries) {
@@ -1426,7 +1426,11 @@ $('country').addEventListener('change', () => { $('dv').scrollTop = 0; });
 document.addEventListener('click', e => {
   const cty = e.target.closest('[data-cty]'); if (!cty) return;
   const sel = $('country'); if (![...sel.options].some(o => o.value === cty.dataset.cty)) return;
-  hideTip(); sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers');
+  hideTip();
+  // a country link means its whole history: every season, every driver
+  const from = $('from'); if (from.value !== String(Y0)) { from.value = String(Y0); from.dispatchEvent(new Event('change')); }
+  if ($('champs').checked) { $('champs').checked = false; $('champs').dispatchEvent(new Event('change')); }
+  sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers');
 });
 // the browser's own select menu opens on top of the field (macOS); a menu that drops below it instead
 function niceSelect(sel) {
