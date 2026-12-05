@@ -1,4 +1,14 @@
 {
+  "acer": {
+    "author": "Unknown author",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Acer-Logo 2001.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Acer-Logo_2001.svg",
+    "source": "Wikimedia Commons",
+    "kind": "brand_logo"
+  },
   "alfa-romeo": {
     "author": "Ivan Radic",
     "changes": "Cropped, resized and converted to PNG",
@@ -117,7 +127,7 @@
     "note": "Same mark as the mercedes engine logo"
   },
   "cosworth": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Rendered to PNG",
     "file": "File:Logo Cosworth.svg",
     "license": "Public domain",
@@ -137,7 +147,7 @@
     "kind": "brand_logo"
   },
   "de-tomaso": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Cropped, resized and converted to PNG",
     "file": "File:Detomaso automobili logo.png",
     "license": "Public domain",
@@ -245,7 +255,7 @@
     "kind": "brand_logo"
   },
   "jap": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Cropped, resized and converted to PNG",
     "file": "File:JAP Motor (1903) Badge.jpg",
     "license": "Public domain",
@@ -315,7 +325,7 @@
     "kind": "brand_logo"
   },
   "mecachrome": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Cropped, resized and converted to PNG",
     "file": "File:Nouveau logo Mecachrome.png",
     "license": "CC BY-SA 4.0",
@@ -355,7 +365,7 @@
     "kind": "historic_badge_photo"
   },
   "osella": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Rendered to PNG",
     "file": "File:Osella.svg",
     "license": "Public domain",
@@ -385,7 +395,7 @@
     "kind": "brand_logo"
   },
   "porsche": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Rendered to PNG",
     "file": "File:Porsche Schriftzug.svg",
     "license": "Public domain",
@@ -432,6 +442,16 @@
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
   },
+  "repco": {
+    "author": "Ben Sutherland from Crystal Palace, London, UK",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Brabham Repco logo on the nose of the BT24 (14662144031).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brabham_Repco_logo_on_the_nose_of_the_BT24_(14662144031).jpg",
+    "source": "Wikimedia Commons",
+    "kind": "badge_photo"
+  },
   "sauber": {
     "author": "Juanchocarbonero",
     "changes": "Cropped, resized and converted to PNG",
@@ -452,6 +472,16 @@
     "source": "Wikimedia Commons",
     "kind": "historic_badge_photo"
   },
+  "serenissima": {
+    "author": "No machine-readable author provided. Sfoskett~commonswiki assumed (based on copyright claims).",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:1961 Ferrari 250 TR 61 Spyder Fantuzzi Serenissima.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_Serenissima.jpg",
+    "source": "Wikimedia Commons",
+    "kind": "badge_photo"
+  },
   "subaru": {
     "author": "Subaru Corporation",
     "changes": "Rendered to PNG",
@@ -461,6 +491,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Subaru_logo_(transparent).svg",
     "source": "Wikimedia Commons",
     "kind": "brand_logo"
+  },
+  "tag": {
+    "author": "Ben Sutherland from Crystal Palace, London, UK",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:TAG Techniques d' Avant Garde logo on the side of the 1980 Williams FW07 (14663158374).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TAG_Techniques_d%27_Avant_Garde_logo_on_the_side_of_the_1980_Williams_FW07_(14663158374).jpg",
+    "source": "Wikimedia Commons",
+    "kind": "badge_photo"
   },
   "tag-heuer": {
     "author": "TAG Heuer",
@@ -473,7 +513,7 @@
     "kind": "brand_logo"
   },
   "talbot-lago": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Cropped, resized and converted to PNG",
     "file": "File:Talbot brand logo 1954.png",
     "license": "Public domain",

@@ -965,10 +965,11 @@ Select an image name to view the copy used on the map, or open its original sour
 </details>
 
 <details>
-<summary>Engine maker marks (56)</summary>
+<summary>Engine maker marks (60)</summary>
 
 | Engine maker | Original source | Author | Licence |
 | --- | --- | --- | --- |
+| [Acer](docs/assets/images/engine-logos/acer.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Acer-Logo_2001.svg) | Unknown author | Public domain |
 | [Alfa Romeo](docs/assets/images/engine-logos/alfa-romeo.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ALFA_ROMEO_badge_on_a_car_(cropped).jpg) | Ivan Radic | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Alta](docs/assets/images/engine-logos/alta.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alta_badge.jpg) | In Vitrio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Arrows](docs/assets/images/engine-logos/arrows.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png) | Arrows Grand Prix International | Public domain |
@@ -981,9 +982,9 @@ Select an image name to view the copy used on the map, or open its original sour
 | [BRM](docs/assets/images/engine-logos/brm.png) | [British Racing Motors](https://www.britishracingmotors.co.uk/about-brm/) | — | Unverified |
 | [Bugatti](docs/assets/images/engine-logos/bugatti.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg) | Bugatti | Public domain |
 | [BWT Mercedes](docs/assets/images/engine-logos/bwt-mercedes.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg) | Mercedes-Benz | Public domain |
-| [Cosworth](docs/assets/images/engine-logos/cosworth.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Cosworth.svg) | Unknown author Unknown author | Public domain |
+| [Cosworth](docs/assets/images/engine-logos/cosworth.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Cosworth.svg) | Unknown author | Public domain |
 | [Cummins](docs/assets/images/engine-logos/cummins.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cummins_logo.svg) | Paul Rand | Public domain |
-| [De Tomaso](docs/assets/images/engine-logos/de-tomaso.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Detomaso_automobili_logo.png) | Unknown author Unknown author | Public domain |
+| [De Tomaso](docs/assets/images/engine-logos/de-tomaso.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Detomaso_automobili_logo.png) | Unknown author | Public domain |
 | [EMW](docs/assets/images/engine-logos/emw.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eisenacher_Motorenwerk.svg) | EMWWME | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [ERA](docs/assets/images/engine-logos/era.png) | [TheSportsDB](https://www.thesportsdb.com/team/151845-era) | — | Unverified |
 | [Ferrari](docs/assets/images/engine-logos/ferrari.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ferrari_wordmark.svg) | Ferrari | Public domain |
@@ -994,30 +995,33 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Honda RBPT](docs/assets/images/engine-logos/honda-rbpt.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Honda_logo.svg) | TTTNIS | Public domain |
 | [Ilmor](docs/assets/images/engine-logos/ilmor.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ILMOR_logo_ico.gif) | Logical consequences , Paul Reynolds | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Jaguar](docs/assets/images/engine-logos/jaguar.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_2024.svg) | Jaguar Cars | Public domain |
-| [JAP](docs/assets/images/engine-logos/jap.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JAP_Motor_(1903)_Badge.jpg) | Unknown author Unknown author | Public domain |
+| [JAP](docs/assets/images/engine-logos/jap.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JAP_Motor_(1903)_Badge.jpg) | Unknown author | Public domain |
 | [Lamborghini](docs/assets/images/engine-logos/lamborghini.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lamborghini_-_logo_wordmark%2Bpayoff_(Italy,_1963-).svg) | Self made | Public domain |
 | [Lancia](docs/assets/images/engine-logos/lancia.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LogoLancia1929.jpg) | SurfAst | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Lea Francis](docs/assets/images/engine-logos/lea-francis.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lea_Francis_radiator_badge.jpg) | DeFacto | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
 | [Life](docs/assets/images/engine-logos/life.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Life_Engines_Logo_(from_Vector).png) | Raulongo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Maserati](docs/assets/images/engine-logos/maserati.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maserati_logo_2.svg) | Maserati | Public domain |
 | [Matra](docs/assets/images/engine-logos/matra.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Matra_sports_logo.svg) | Matra Sports | Public domain |
-| [Mecachrome](docs/assets/images/engine-logos/mecachrome.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nouveau_logo_Mecachrome.png) | Unknown author Unknown author | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Mecachrome](docs/assets/images/engine-logos/mecachrome.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nouveau_logo_Mecachrome.png) | Unknown author | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Mercedes](docs/assets/images/engine-logos/mercedes.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg) | Mercedes-Benz | Public domain |
 | [Mugen-Honda](docs/assets/images/engine-logos/mugen-honda.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mugen_logo.jpg) | Unknown | Public domain |
 | [OSCA](docs/assets/images/engine-logos/osca.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:OSCA_badge_-_Flickr_-_exfordy.jpg) | Brian Snelson from Hockley, Essex, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
-| [Osella](docs/assets/images/engine-logos/osella.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osella.svg) | Unknown author Unknown author | Public domain |
+| [Osella](docs/assets/images/engine-logos/osella.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osella.svg) | Unknown author | Public domain |
 | [Petronas](docs/assets/images/engine-logos/petronas.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PETRONAS-logo.svg) | Petronas | Public domain |
 | [Peugeot](docs/assets/images/engine-logos/peugeot.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wordmark_Peugeot_2021.svg) | Peugeot | Public domain |
-| [Porsche](docs/assets/images/engine-logos/porsche.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg) | Unknown author Unknown author | Public domain |
+| [Porsche](docs/assets/images/engine-logos/porsche.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_Schriftzug.svg) | Unknown author | Public domain |
 | [Pratt & Whitney](docs/assets/images/engine-logos/pratt-whitney.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pratt_%26_Whitney_logo2023.svg) | Unknown | Public domain |
 | [RBPT](docs/assets/images/engine-logos/rbpt.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Red Bull Ford](docs/assets/images/engine-logos/red-bull-ford.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Renault](docs/assets/images/engine-logos/renault.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg) | Renault S.A. | Public domain |
+| [Repco](docs/assets/images/engine-logos/repco.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brabham_Repco_logo_on_the_nose_of_the_BT24_(14662144031).jpg) | Ben Sutherland from Crystal Palace, London, UK | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Sauber](docs/assets/images/engine-logos/sauber.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Sauber_F1.png) | Juanchocarbonero | Public domain |
 | [Scarab](docs/assets/images/engine-logos/scarab.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scarab_badge.jpg) | In Vitrio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Serenissima](docs/assets/images/engine-logos/serenissima.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_Serenissima.jpg) | No machine-readable author provided. Sfoskett~commonswiki assumed (based on copyright claims). | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Subaru](docs/assets/images/engine-logos/subaru.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Subaru_logo_(transparent).svg) | Subaru Corporation | Public domain |
+| [TAG](docs/assets/images/engine-logos/tag.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TAG_Techniques_d%27_Avant_Garde_logo_on_the_side_of_the_1980_Williams_FW07_(14663158374).jpg) | Ben Sutherland from Crystal Palace, London, UK | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [TAG Heuer](docs/assets/images/engine-logos/tag-heuer.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TAG_Heuer_logo.svg) | TAG Heuer | Public domain |
-| [Talbot-Lago](docs/assets/images/engine-logos/talbot-lago.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png) | Unknown author Unknown author | Public domain |
+| [Talbot-Lago](docs/assets/images/engine-logos/talbot-lago.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png) | Unknown author | Public domain |
 | [Tecno](docs/assets/images/engine-logos/tecno.png) | [TheSportsDB](https://www.thesportsdb.com/team/151736-tecno) | — | Unverified |
 | [Toro Rosso](docs/assets/images/engine-logos/toro-rosso.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Scuderia_Toro_Rosso_logo.svg) | — | Fair use |
 | [Toyota](docs/assets/images/engine-logos/toyota.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toyota.svg) | Toyota Motor Corporation | Public domain |
@@ -1029,16 +1033,17 @@ Select an image name to view the copy used on the map, or open its original sour
 </details>
 
 <details>
-<summary>Tyre maker marks (8)</summary>
+<summary>Tyre maker marks (9)</summary>
 
 | Tyre maker | Original source | Author | Licence |
 | --- | --- | --- | --- |
-| [Avon](docs/assets/images/tyre-logos/avon.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avon-logo.svg) | Unknown author Unknown author | Public domain |
+| [Avon](docs/assets/images/tyre-logos/avon.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avon-logo.svg) | Unknown author | Public domain |
 | [Bridgestone](docs/assets/images/tyre-logos/bridgestone.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bridgestone_logo.svg) | Bridgestone | Public domain |
 | [Continental](docs/assets/images/tyre-logos/continental.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Continental_logo.svg) | Great Brightstar | Public domain |
-| [Dunlop](docs/assets/images/tyre-logos/dunlop.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dunlop_brand_logo.svg) | Unknown author Unknown author | Public domain |
+| [Dunlop](docs/assets/images/tyre-logos/dunlop.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dunlop_brand_logo.svg) | Unknown author | Public domain |
 | [Englebert](docs/assets/images/tyre-logos/englebert.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pneu_Englebert.svg) | Pneu Englebert | Public domain |
 | [Firestone](docs/assets/images/tyre-logos/firestone.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Firestone.svg) | Firestone | Public domain |
+| [Goodyear](docs/assets/images/tyre-logos/goodyear.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goodyear_tires.jpg) | _morgado2 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | [Michelin](docs/assets/images/tyre-logos/michelin.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg) | Trademarked by Michelin/Registrado por Michelin. Upload by: Spider_pig | Public domain |
 | [Pirelli](docs/assets/images/tyre-logos/pirelli.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pirelli_-_logo_full_(Italy,_1997).svg) | Pierluigi Cerri | Public domain |
 

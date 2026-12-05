@@ -1,6 +1,6 @@
 {
   "avon": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Rendered to PNG",
     "file": "File:Avon-logo.svg",
     "license": "Public domain",
@@ -30,7 +30,7 @@
     "kind": "tyre_brand_logo"
   },
   "dunlop": {
-    "author": "Unknown author Unknown author",
+    "author": "Unknown author",
     "changes": "Rendered to PNG",
     "file": "File:Dunlop brand logo.svg",
     "license": "Public domain",
@@ -58,6 +58,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Firestone.svg",
     "source": "Wikimedia Commons",
     "kind": "tyre_brand_logo"
+  },
+  "goodyear": {
+    "author": "_morgado2",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Goodyear tires.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goodyear_tires.jpg",
+    "source": "Wikimedia Commons",
+    "kind": "badge_photo"
   },
   "michelin": {
     "author": "Trademarked by Michelin/Registrado por Michelin. Upload by: Spider_pig",
