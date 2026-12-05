@@ -463,7 +463,8 @@ function drawDrivers() {
     titles: (a, b) => (titles[b] || []).length - (titles[a] || []).length || starts(b) - starts(a),
   };
   list.sort(sorters[st.sort]);
-  const x0 = Math.min(...list.map(d => ys(d)[0]), Y1), W = (Y1 - x0 + 1) * YW + 300, H = list.length * DRH;
+  const x0 = Math.min(...list.map(d => ys(d)[0]), Y1), H = list.length * DRH;
+  let W = (Y1 - x0 + 1) * YW + 300, chainEnd = 0;
   const X = y => (y - x0) * YW;
   let axis = '', grid = '', bars = '', names = '';
   for (let y = x0; y <= Y1; y++) {
@@ -494,10 +495,21 @@ function drawDrivers() {
       if (fatalBy[d + ':' + yy]) bars += `<text x="${X(+yy) + YW + 2}" y="${t + 19}" font-size="12" font-weight="900" fill="var(--ink)">✝</text>`;
       endX = Math.max(endX, X(+yy) + YW);
     }
-    const teams = []; for (const p of a) if (cn(p.r[8]) !== teams.at(-1)) teams.push(cn(p.r[8]));
-    bars += `<text x="${endX + 14}" y="${t + 18}" font-size="11.5" fill="var(--mut)">${esc(teams.join(' → '))}</text>`;
-    if (i % 2) grid += `<rect x="0" y="${t}" width="${W}" height="${DRH}" fill="var(--ink)" opacity=".035"/>`;
+    // the career as a chain of team marks: logo (or livery dot) and short name, a chevron between moves
+    const teams = []; for (const p of a) if (!teams.length || cn(p.r[8]) !== cn(teams.at(-1).cid)) teams.push({cid: p.r[8], l: p.l});
+    let tx = endX + 14;
+    teams.forEach(({cid, l}, k) => {
+      if (k) { bars += `<path d="M${tx} ${t + 10}l3.5 4l-3.5 4" fill="none" stroke="var(--mut)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>`; tx += 11; }
+      bars += logo(cid) ? logoSVG(cid, tx, t + 7, 22, 14) : `<circle cx="${tx + 11}" cy="${t + 14}" r="4.5" fill="${tcol(l, cid)}"/>`;
+      tx += 26;
+      const name = cn(cid);
+      bars += `<text x="${tx}" y="${t + 18}" font-size="11.5" fill="var(--mut)">${esc(name)}</text>`;
+      tx += name.length * 6.1 + 10;
+    });
+    chainEnd = Math.max(chainEnd, tx);
+    if (i % 2) grid += `<rect x="0" y="${t}" width="100%" height="${DRH}" fill="var(--ink)" opacity=".035"/>`;
   });
+  W = Math.max(W, Math.ceil(chainEnd + 16));
   $('dv').innerHTML = `${notice}<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
    <div class="corner">${list.length} drivers · ▼ title · orange tick = team change in the season</div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
    <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>`;
