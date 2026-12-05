@@ -2,21 +2,37 @@
 
 ## [Open the live map ↗](https://niwkvi.github.io/f1-history-map/)
 
-[![Teams view showing Formula 1 team lineages and driver moves](screenshots/teams-2026-12.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+Explore Formula 1 from 1950 to 2026. Follow team name changes and driver moves, filter drivers by country, and compare up to four careers with head-to-head results for shared Grands Prix. Browse season standings and race winners, circuit layouts by year, and historical events with source links.
 
-Explore Formula 1 from 1950 to 2026. Follow teams through their name changes and drivers through their transfers, compare careers, and browse seasons, every Grand Prix with its circuit layouts, and historical events. F1 History Map is an independent fan project. The results snapshot ends at the 2026 Qatar Grand Prix.
+F1 History Map is an independent fan project. The results snapshot runs through the 2026 Qatar Grand Prix on 29 November 2026.
+
+[![Teams view with team lineages, season champions and driver routes](screenshots/teams-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#teams)
 
 <details>
-<summary>Preview the Seasons view in dark mode</summary>
+<summary>Drivers and career history</summary>
 
-[![1994 season card with champions, standings, race winners and regulation changes](screenshots/seasons-2026-12.webp)](https://niwkvi.github.io/f1-history-map/#seasons)
+[![Drivers timeline and the Carlos Sainz Jr. profile showing his stats, team moves and car number](screenshots/drivers-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#carlos-sainz-jr)
 
 </details>
 
 <details>
-<summary>Preview the Grands Prix view</summary>
+<summary>Seasons in dark mode</summary>
 
-[![Grands Prix with their latest circuit layouts, and the Belgian Grand Prix card with every Spa layout and its named corners](screenshots/grands-prix-2026-12.webp)](https://niwkvi.github.io/f1-history-map/#gp)
+[![1994 season with champions, standings and regulation changes](screenshots/seasons-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#seasons)
+
+</details>
+
+<details>
+<summary>Grands Prix and circuit layouts</summary>
+
+[![Grand Prix list and Belgian Grand Prix card showing Spa layouts and named corners](screenshots/grands-prix-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#gp)
+
+</details>
+
+<details>
+<summary>Historical events and sources</summary>
+
+[![Events timeline with race stories, controversies and source links](screenshots/events-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#events)
 
 </details>
 
@@ -28,12 +44,13 @@ The site runs in the browser and needs no server-side application or account.
 python3 -m http.server 8000 --directory docs
 ```
 
-Open [localhost:8000](http://localhost:8000).
+Open [localhost:8000](http://localhost:8000). GitHub Pages publishes the site from the `docs/` directory on `main`.
 
 ## Project structure
 
-- [docs/](docs/) is the GitHub Pages site. Its [assets](docs/assets/) are grouped into `data`, `fonts`, `images`, `scripts`, and `styles`. [Driver portraits](docs/assets/images/drivers/), [team logos](docs/assets/images/team-logos/), [engine](docs/assets/images/engine-logos/) and [tyre](docs/assets/images/tyre-logos/) maker marks have their own directories. Circuit drawings are in `data/circuit-layouts.js`.
+- [docs/](docs/) is the GitHub Pages site. Its [assets](docs/assets/) are grouped into `data`, `fonts`, `images`, `scripts`, and `styles`. [Driver portraits](docs/assets/images/drivers/), [team logos](docs/assets/images/team-logos/), [engine](docs/assets/images/engine-logos/) and [tyre](docs/assets/images/tyre-logos/) maker marks have their own directories. The Teams view reuses the map when changing driver highlights and renders season rows near the viewport as you scroll. Season cards render as needed, and circuit drawings load when the Grands Prix view first uses them.
 - [scripts/](scripts/) contains the data builder and the Wikipedia fetcher.
+- [screenshots/](screenshots/) contains the current browser previews used above.
 - [sources/](sources/) contains reviewed historical notes, nickname origins, team base records, circuit notes and layout drawings, and image credits.
 
 ## Rebuild the data
