@@ -545,3 +545,10 @@ aside table.nlb td:last-child{white-space:normal;min-width:140px}
 #tip .tt-mark{display:inline-flex;width:24px;justify-content:center}
 #tip .tt-mark .ico.lg.sm{margin:0}
 #tip .tt-t:has(.tt-avatar,.tt-mark){gap:3px 12px}
+#tip .tt-avatar.sm{width:16px;height:16px;display:inline-block}
+#tip .tt-face{gap:4px;margin-right:2px}
+.facts .fx-d{display:inline-flex;align-items:center;gap:5px;margin:3px 8px 0 0;vertical-align:middle}
+.facts .fx-d .av{width:20px;height:20px}
+.facts .fx-d .lk{font-weight:600}
+.mini{display:inline-flex;align-items:center;gap:4px;vertical-align:middle}
+.mini .av{width:16px;height:16px;box-shadow:none}

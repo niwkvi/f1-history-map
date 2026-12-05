@@ -394,7 +394,7 @@ function gutter() {
       s += `<circle cx="${X0 + 98}" cy="${t + 20}" r="11" fill="${cc}" stroke="var(--gold)" stroke-width="2.5"/>` + (ph ? `<image href="${ph}" x="${X0 + 88.5}" y="${t + 10.5}" width="19" height="19" clip-path="url(#gc)"/>` : '');
       s += `<text x="${X0 + 115}" y="${t + 25}" font-size="13.5" font-weight="700" fill="var(--ink)">${esc(last(D[w][0]))} ${flag(D[w][2])}</text></g>`;
     }
-    if (v.wcc) s += `<g class="gc" data-l="${esc(v.wccLin || '')}" data-y="${y}" style="cursor:pointer"><rect x="${X0 + 84}" y="${t + 34}" width="${G - X0 - 84 - 30}" height="16" fill="transparent"/>${trophySVG(X0 + 85, t + 35.5, .92)}<text x="${X0 + 101}" y="${t + 46}" font-size="11.5" fill="var(--mut)">${esc(cutTo(cn(v.wcc) + (v.wccEng && v.wccEng !== v.wcc ? '-' + en(v.wccEng) : ''), 120, 5.6))} ${flag(cfl(v.wcc))}</text></g>`;
+    if (v.wcc) s += `<g class="gc" data-l="${esc(v.wccLin || '')}" data-y="${y}" style="cursor:pointer"><rect x="${X0 + 84}" y="${t + 34}" width="${G - X0 - 84 - 30}" height="16" fill="transparent"/>${trophySVG(X0 + 85, t + 35.5, .92)}${logo(v.wcc) ? logoSVG(v.wcc, X0 + 101, t + 36, 22, 13) : ''}<text x="${X0 + (logo(v.wcc) ? 127 : 101)}" y="${t + 46}" font-size="11.5" fill="var(--mut)">${esc(cutTo(cn(v.wcc) + (v.wccEng && v.wccEng !== v.wcc ? '-' + en(v.wccEng) : ''), logo(v.wcc) ? 94 : 120, 5.6))} ${flag(cfl(v.wcc))}</text></g>`;
     if (v.done < v.total) s += `<text x="${X0 + 88}" y="${t + 60}" font-size="10" fill="var(--red)">after ${v.done} of ${v.total} rounds</text>`;
     let ex = G - 14;
     if (ev.c.length) { const maj = ev.c.some(c => c.major); s += `<g class="gb" data-y="${y}" data-sec="contro" style="cursor:pointer"><circle cx="${ex}" cy="${t + 19}" r="9" fill="var(--swap)"${maj ? ' stroke="var(--red)" stroke-width="2.5"' : ''}/><text x="${ex}" y="${t + 23}" text-anchor="middle" font-size="11" font-weight="900" fill="#000">${ev.c.length > 1 ? ev.c.length : '!'}</text></g>`; ex -= 22; }
@@ -618,7 +618,7 @@ function seasonCard(y) {
   <div>${w != null ? champ(w) : ''}
     ${v.wcc ? `<div class="champ" style="border-color:var(--gold)">${(() => { const wl = L.find(l => l.k === v.wccLin); return wl ? icoHTML(wl, v.wcc, true) : ''; })()}<div><span class="note" data-tip="World Constructors’ Champion">${trophyHTML} WCC</span><b><span class="hv" data-l="${esc(v.wccLin)}" data-y="${y}">${esc(cn(v.wcc))}</span> ${flag(cfl(v.wcc))}</b>engine <span class="hv" data-te="${esc(v.wccEng)}">${esc(en(v.wccEng))}</span> ${flag(E[v.wccEng] && E[v.wccEng][1])}</div></div>` : ''}
     <div class="facts"><div><b>${v.total}</b>Grands Prix</div><div><b>${Object.keys(wins).length}</b>different winners</div>
-    ${tw[0] ? `<div><b>${tw[0][1]}</b>most wins: ${tw.filter(x => x[1] === tw[0][1]).map(x => esc(D[x[0]][1])).join(', ')}</div>` : ''}${tp[0] ? `<div><b>${tp[0][1]}</b>most poles: ${tp.filter(x => x[1] === tp[0][1]).map(x => esc(D[x[0]][1])).join(', ')}</div>` : ''}
+    ${tw[0] ? `<div><b>${tw[0][1]}</b>most wins: ${tw.filter(x => x[1] === tw[0][1]).map(x => fxD(x[0])).join('')}</div>` : ''}${tp[0] ? `<div><b>${tp[0][1]}</b>most poles: ${tp.filter(x => x[1] === tp[0][1]).map(x => fxD(x[0])).join('')}</div>` : ''}
     <div><b>${esc((v.spec || '—').replace(' L ', ' '))}</b>main engine type</div><div><b>${(v.tyres || []).map(([k]) => esc(tyn(k))).join(' / ') || '—'}</b>tyres${war(y) ? ' (tyre war)' : ''}</div></div>
     ${pts ? `<h4>Points system${ptsStart.has(y) ? '<span class="new">NEW</span>' : ''}</h4><p><b>${esc(pts.pts)}</b>${pts.fl ? ` · +${esc(pts.fl)} fastest lap` : ''}</p>` : ''}
     <h4>Standings</h4><div class="two">${pRows((stand[y] || []).slice(0, 5).map(([d, p, pt]) => { const m = mainIn(d, y); return pRow({cls: v.wdc === d ? 'ch' : '', lead: posB(p), media: av(d, m ? tcol(m.l, m.r[8]) : ''), title: dLink(d), side: `<b>${pt}</b>`}); }).join(''), 'sm')}
@@ -796,8 +796,9 @@ const carNumber = (n, color) => `<span class="car-number" style="--number-color:
 
 // list rows: lead (position, round, year), media (portrait or team mark), name link with a sub-line, numbers on the right
 const av = (d, c) => { const ph = photo(d), st = c ? ` style="--c:${c}"` : ''; return ph ? `<img class="av" src="${ph}" alt="" loading="lazy"${st}>` : `<span class="av"${st}></span>`; };
+const fxD = d => `<span class="fx-d">${av(d)}<span class="lk" data-d="${d}">${esc(last(D[d][0]))}</span></span>`;
 const dLink = (d, fl = true) => `<span class="lk" data-d="${d}">${esc(D[d][0])}</span>${fl ? ' ' + flag(D[d][2]) : ''}`;
-const dCode = d => `<span class="lk" data-d="${d}">${esc(D[d][1])}</span>`;
+const dCode = d => `<span class="mini">${av(d)}<span class="lk" data-d="${d}" data-tip="${esc(D[d][0])}">${esc(D[d][1])}</span></span>`;
 const linOf = (c, y) => L.find(l => l.c[y] && l.c[y].s.some(s => s[0] === c));
 const tName = (c, y, lin = linOf(c, y)) => lin ? `<span class="lk" data-l="${esc(lin.k)}" data-y="${y}">${esc(cn(c))}</span>` : esc(cn(c));
 const tMark = (c, y, lin = linOf(c, y)) => logo(c) ? teamLogo(c, ' sm') : lin ? tdot(lin, c) : '';
@@ -1098,12 +1099,13 @@ new ResizeObserver(([entry]) => {
 addEventListener('resize', hideTip);
 // standings: medal badges for the podium, a small emblem (or the livery dot) before team names
 const posB = p => /^[123]$/.test(String(p)) ? `<span class="pb p${p}">${p}</span>` : esc(p);
+const tipFace = d => { const ph = photo(d); return `<span class="tt-nw tt-face">${ph ? `<img class="tt-avatar sm" src="${ph}" alt="">` : '<span class="tt-avatar sm"></span>'}${esc(last(D[d][0]))}</span>`; };
 const teamCell = (l, cid, y) => `${logo(cid) ? teamLogo(cid, ' sm') : tdot(l, cid)}<span class="hv" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(cid))}</span>`;
 function chipTip(d, y, k) {
   const l = LK[k], cell = l.c[y], r = cell.row[d], seg = cell.s.find(s => s[0] === r[8]) || cell.s[0], eng = seg[1][0] && seg[1][0][0];
   const seat = cell.seats.find(s => s.some(([x]) => x === d));
-  const swap = seat && seat.length > 1 ? seat.map(([x]) => `<span class="tt-nw">${esc(last(D[x][0]))} <span class="m">R${esc(cell.rounds[x] || '?')}</span></span>`).join(tipStep) : '';
-  const mates = cell.seats.filter(s => s !== seat).slice(0, 3).map(s => s.map(([x]) => esc(last(D[x][0]))).join(tipStep)).join(', ');
+  const swap = seat && seat.length > 1 ? seat.map(([x]) => `${tipFace(x)} <span class="m">R${esc(cell.rounds[x] || '?')}</span>`).join(tipStep) : '';
+  const mates = cell.seats.filter(s => s !== seat).slice(0, 3).map(s => s.map(([x]) => tipFace(x)).join(tipStep)).join(' ');
   const ps = P[d] && P[d][y], ph = photo(d);
   const badge = ps ? (Y[y].wdc === d ? tipBadge('★ WDC') : tipBadge(`${esc(/^\d+$/.test(ps[0]) ? ord(+ps[0]) : ps[0])} in the championship`, 'plain')) : '';
   const f = fatalBy[d + ':' + y];
@@ -1185,11 +1187,11 @@ function yearTip(y) {
   const row = (label, value) => rows.push(tipRow(label, value));
   if (v.wdc != null) {
     const d = v.wdc, ph = photo(d);
-    row('Champion', `<span class="tt-person">${ph ? `<img class="tt-avatar" src="${ph}" alt="">` : ''}<b>${esc(D[d][0])}</b> ${flag(D[d][2])}</span>`);
+    row('WDC', `<span class="tt-person">${ph ? `<img class="tt-avatar" src="${ph}" alt="">` : ''}<b>${esc(D[d][0])}</b> ${flag(D[d][2])}</span>`);
   }
   if (v.wcc) {
     const team = LK[v.wccLin];
-    row('Constructors', `<span class="tt-person">${team ? icoHTML(team, v.wcc) : ''}<b>${esc(cn(v.wcc))}</b> ${flag(cfl(v.wcc))}</span>`);
+    row('WCC', `<span class="tt-person">${team ? icoHTML(team, v.wcc) : ''}<b>${esc(cn(v.wcc))}</b> ${flag(cfl(v.wcc))}</span>`);
   }
   if (ptsStart.has(y)) {
     const points = ptsOf(y);
@@ -1279,8 +1281,8 @@ $('tv').addEventListener('mousemove', e => {
     const single = cell && cell.s.length === 1, cur = cell ? cell.s.at(-1)[0] : l.last;
     const engs = es => es.map(([id]) => esc(en(id))).join(' / ');
     const rows = cell ? (single ? (cell.s[0][1].length ? tipRow('Engine', engs(cell.s[0][1])) : '')
-      : cell.s.map(([cid, es]) => tipRow(`<span class="tt-nw">${esc(cn(cid))} ${flag(cfl(cid))}</span>`, es.length ? engs(es) + ' <span class="m">engine</span>' : '')).join('')) +
-      (cell.d.length ? tipRow(`Driver${cell.d.length === 1 ? '' : 's'}`, cell.seats.map(s => s.map(([x]) => esc(last(D[x][0]))).join(tipStep)).join(', ')) : '') : '';
+      : cell.s.map(([cid, es]) => tipRow(`<span class="tt-nw">${logo(cid) ? teamLogo(cid, ' sm') : tdot(l, cid)}${esc(cn(cid))} ${flag(cfl(cid))}</span>`, es.length ? engs(es) + ' <span class="m">engine</span>' : '')).join('')) +
+      (cell.d.length ? tipRow(`Driver${cell.d.length === 1 ? '' : 's'}`, cell.seats.map(s => s.map(([x]) => tipFace(x)).join(tipStep)).join(' ')) : '') : '';
     const subtitle = cell ? `<span class="tt-season">${y}</span> <span class="m">season</span>` : '';
     const name = esc(cell ? cn(cur) : l.t) + (cell ? ' ' + flag(cfl(cur)) : '');
     showTip(e, tipHeading(name, subtitle, icoHTML(l, cur)) + (cell && cell.w ? tipBadge(trophyHTML + ' WCC') : '') +
