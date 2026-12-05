@@ -808,7 +808,7 @@ function driverPanel(d) {
   const number = nums.at(-1)?.n ?? dd[6];
   return {title: `${esc(dd[0])}${number != null ? ` ${carNumber(number, color)}` : ''}`, body: `<div class="who who-d">${ph ? `<img src="${ph}" alt="${esc(dd[0])}" style="--c:${color}">` : ''}<div class="who-b">${nickHTML(NK.d[dd[8]])}
   <div class="who-nat"><span class="who-cap">${ys.at(-1) === Y1 ? 'Represents' : 'Represented'}</span><span${dd[10] && dd[10] !== dd[2] ? ` class="hv" data-tip="Born in ${esc(cname(dd[10]))}, races as ${esc(cname(dd[2]))}: the ${esc(cname(dd[2]))} anthem plays for their wins"` : ''}>${nat.map(x => flag(x) + ' ' + esc(cname(x))).join(' / ')}</span></div>
-  ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] ? ` in ${esc(dd[7])}${dd[10] && dd[10] !== dd[2] ? `, ${esc(cname(dd[10]))}` : ''}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
+  ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] || dd[10] ? ` in ${[dd[7] ? esc(dd[7]) : '', dd[10] ? `<span class="nw">${flag(dd[10])} ${esc(cname(dd[10]))}</span>` : ''].filter(Boolean).join(', ')}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
   <div class="who-born">In F1 ${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</div>
   <div class="who-team"><span class="team-pill">${logo(lp.r[8]) ? teamLogo(lp.r[8], ' sm') : tdot(lp.l, lp.r[8])}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
   </div></div>
