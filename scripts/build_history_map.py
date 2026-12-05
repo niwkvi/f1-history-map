@@ -31,6 +31,9 @@ IMAGES = SITE / "assets" / "images"
 DRIVER_IMAGES = IMAGES / "drivers"
 TEAM_LOGOS = IMAGES / "team-logos"
 IMAGE_CREDITS = SOURCES / "image-credits"
+CIRCUIT_LAYOUTS = SOURCES / "circuit-layouts" / "layouts.json"
+LAYOUTS_OUT = SITE / "assets" / "data" / "circuit-layouts.js"
+CIRCUIT_ALIAS = {"sirius": "sochi"}  # F1DB id -> layout set id
 OUT = SITE / "assets" / "data" / "history-map-data.js"
 
 
@@ -433,6 +436,25 @@ def main():
     win = res[res.positionNumber == 1].groupby("raceId")
     pole = res[res.polePosition == True].groupby("raceId").driverId.first()  # noqa: E712
     ran = set(res.raceId)
+    # circuit drawings (MIT, f1-circuits-svg) are matched by circuit and season, since their layout numbering
+    # can differ from F1DB's; a season after the set's last update keeps the latest drawing
+    lay_src = json.loads(CIRCUIT_LAYOUTS.read_text())["circuits"]
+
+    def seasons(spec):
+        out = set()
+        for part in spec.split(","):
+            a, _, b = part.strip().partition("-")
+            out.update(range(int(a), int(b or a) + 1))
+        return out
+
+    def layout_for(cid, year):
+        ls = [l for l in lay_src.get(CIRCUIT_ALIAS.get(cid, cid), {}).get("layouts", []) if l["d"]]
+        if not ls:
+            return None
+        hit = [l for l in ls if year in seasons(l["seasons"])]
+        return (hit or [min(ls, key=lambda l: min(abs(year - x) for x in seasons(l["seasons"])))])[0]["id"]
+
+    used_layouts = set()
     for r in races.sort_values(["year", "round"]).itertuples():
         y = int(r.year)
         w = win.get_group(r.id) if r.id in win.groups else None
@@ -442,7 +464,24 @@ def main():
             [didx[d] for d in w.driverId] if w is not None else [],
             list(dict.fromkeys(w.constructorId)) if w is not None else [],
             didx.get(pole.get(r.id)), didx.get(fl1.get(r.id)), r.id in ran,
+            r.grandPrixId, r.circuitId, layout_for(r.circuitId, y),
+            int(r.laps) if pd.notna(r.laps) else None, float(r.distance) if pd.notna(r.distance) else None,
         ])
+    used_layouts = {row[12] for yy in Y.values() for row in yy.get("races", []) if row[12]}
+    paths = {l["id"]: [l["d"], l["vb"]] for c in lay_src.values() for l in c["layouts"] if l["id"] in used_layouts}
+    LAYOUTS_OUT.write_text("/* Circuit drawings: f1-circuits-svg by ROY Jules, MIT licence, "
+                           "https://github.com/MisterSix2295/f1-circuits-svg; Madring: Wikimedia Commons, CC0 */\nwindow.F1L=" +
+                           json.dumps(paths, separators=(",", ":")) + ";\n")
+    # Grands Prix and circuits: names, places and every layout (length, turns) raced on
+    last_off = races.sort_values(["year", "round"]).groupby("grandPrixId").officialName.last()
+    GP = {k: [g["name"], g.fullName, a2(g.countryId), last_off.get(k)] for k, g in gp.iterrows() if k in set(races.grandPrixId)}
+    CI = {k: [c["name"], c.fullName, c.type, c.direction, c.placeName, a2(c.countryId), c.latitude, c.longitude]
+          for k, c in circ.iterrows() if k in set(races.circuitId)}
+    # each race's F1DB layout: length and turns (the drawing above is matched separately)
+    LY = {}
+    for r in races.itertuples():
+        LY.setdefault(r.circuitId, {}).setdefault(r.circuitLayoutId, [float(r.courseLength) if pd.notna(r.courseLength) else None,
+                                                                         int(r.turns) if pd.notna(r.turns) else None, []])[2].append(int(r.year))
     for y, g in scs.groupby("year"):
         Y[int(y)]["cs"] = [[r.constructorId, r.engineManufacturerId, r.positionText, float(r.points)]
                            for r in g.sort_values("positionDisplayOrder").itertuples()]
@@ -528,7 +567,7 @@ def main():
         main_tyre = g.groupby("lin").tyreManufacturerId.agg(lambda s: s.value_counts().index[0] if s.notna().any() else None)
         Y[int(y)]["tyres"] = [[k, int(v)] for k, v in main_tyre.value_counts().items()]
     tmf = t("tyre-manufacturers").set_index("id")
-    T = {k: [tmf.loc[k, "name"], a2(tmf.loc[k, "countryId"]), TYRE_COLORS.get(k)] for k in res.tyreManufacturerId.dropna().unique()}
+    T = {k: [tmf.loc[k, "name"], a2(tmf.loc[k, "countryId"]), TYRE_COLORS.get(k), 1 if (IMAGES / "tyre-logos" / f"{k}.png").exists() else 0] for k in res.tyreManufacturerId.dropna().unique()}
 
     # per-driver race list for head-to-head: [year*100+round, finishing order, qualifying position, classified]
     rr = res.sort_values(["year", "round"])
@@ -555,7 +594,7 @@ def main():
     E = {}
     for eid in set(res.engineManufacturerId.dropna()):
         m = emf.loc[eid]
-        E[eid] = [m["name"], a2(m.countryId), ENGINE_COLORS.get(eid)]
+        E[eid] = [m["name"], a2(m.countryId), ENGINE_COLORS.get(eid), 1 if (IMAGES / "engine-logos" / f"{eid}.png").exists() else 0]
     CN = {r.alpha2Code: r.name for r in countries.itertuples() if isinstance(r.alpha2Code, str)}
 
     # ---- events -------------------------------------------------------------
@@ -592,7 +631,7 @@ def main():
         for row in latest_number_rows.itertuples()
     }
     out = {
-        "D": D, "C": C, "E": E, "T": T, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
+        "D": D, "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
         "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "eras": (eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), "points": wiki_points(),
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),

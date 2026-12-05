@@ -1,0 +1,82 @@
+{
+  "avon": {
+    "author": "Unknown author Unknown author",
+    "changes": "Rendered to PNG",
+    "file": "File:Avon-logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Avon-logo.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "bridgestone": {
+    "author": "Bridgestone",
+    "changes": "Rendered to PNG",
+    "file": "File:Bridgestone logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bridgestone_logo.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "continental": {
+    "author": "Great Brightstar",
+    "changes": "Rendered to PNG",
+    "file": "File:Continental logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Continental_logo.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "dunlop": {
+    "author": "Unknown author Unknown author",
+    "changes": "Rendered to PNG",
+    "file": "File:Dunlop brand logo.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dunlop_brand_logo.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "englebert": {
+    "author": "Pneu Englebert",
+    "changes": "Rendered to PNG",
+    "file": "File:Pneu Englebert.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Pneu_Englebert.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "firestone": {
+    "author": "Firestone",
+    "changes": "Rendered to PNG",
+    "file": "File:Firestone.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Firestone.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "michelin": {
+    "author": "Trademarked by Michelin/Registrado por Michelin. Upload by: Spider_pig",
+    "changes": "Rendered to PNG",
+    "file": "File:Michelin Wordmark.svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  },
+  "pirelli": {
+    "author": "Pierluigi Cerri",
+    "changes": "Rendered to PNG",
+    "file": "File:Pirelli - logo full (Italy, 1997).svg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Pirelli_-_logo_full_(Italy,_1997).svg",
+    "source": "Wikimedia Commons",
+    "kind": "tyre_brand_logo"
+  }
+}

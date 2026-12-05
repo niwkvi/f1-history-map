@@ -79,6 +79,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png",
     "source": "Wikimedia Commons"
   },
+  "arzani-volpini": {
+    "author": "CLRiviera",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Arzani-Volpini (Italy) 1955.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arzani-Volpini_(Italy)_1955.png",
+    "source": "Wikimedia Commons"
+  },
   "aston-martin": {
     "changes": "Resized or converted to PNG",
     "clean": true,
@@ -220,6 +229,16 @@
     "page": "https://en.wikipedia.org/wiki/File:Caterham_F1_Team_logo.svg",
     "source": "English Wikipedia"
   },
+  "cisitalia": {
+    "author": "Buch-t",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Emblem Cisitalia.JPG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Emblem_Cisitalia.JPG",
+    "source": "Wikimedia Commons",
+    "kind": "historic_badge_photo"
+  },
   "coloni": {
     "author": "",
     "changes": "Resized or converted to PNG",
@@ -278,6 +297,16 @@
     "file": "File:Eifelland.gif",
     "page": "https://www.f1technical.net/f1db/teams/32",
     "source": "F1Technical"
+  },
+  "emeryson": {
+    "author": "In Vitrio",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Emeryson car badge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emeryson_car_badge.jpg",
+    "source": "Wikimedia Commons",
+    "kind": "historic_badge_photo"
   },
   "emw": {
     "changes": "Resized or converted to PNG",
@@ -364,6 +393,15 @@
     "license": "Fair use",
     "page": "https://en.wikipedia.org/wiki/File:Forti_logo.png",
     "source": "English Wikipedia"
+  },
+  "frank-williams-racing-cars": {
+    "author": "User:Thesupermat; User: Matthias v.d. Elbe",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Frank Williams Racing Cars logo.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Frank_Williams_Racing_Cars_logo.jpg",
+    "source": "Wikimedia Commons"
   },
   "frazer-nash": {
     "changes": "Resized or converted to PNG",
@@ -486,6 +524,15 @@
     "page": "https://www.thesportsdb.com/team/151802-kurtis-kraft",
     "source": "TheSportsDB"
   },
+  "lancia": {
+    "author": "Lancia",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Lancia Logo White.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Lancia_Logo_White.png",
+    "source": "Wikimedia Commons"
+  },
   "larrousse": {
     "author": "MiniPictures",
     "changes": "Resized or converted to PNG",
@@ -515,6 +562,16 @@
     "file": "zm1n0r1751400140.png",
     "page": "https://www.thesportsdb.com/team/151741-leyton-house-racing",
     "source": "TheSportsDB"
+  },
+  "life": {
+    "author": "Raulongo",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Life Engines Logo (from Vector).png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Life_Engines_Logo_(from_Vector).png",
+    "source": "Wikimedia Commons",
+    "kind": "historic_logo"
   },
   "ligier": {
     "changes": "Resized or converted to PNG",
@@ -784,6 +841,15 @@
     "page": "https://www.thesportsdb.com/team/151871-scarab",
     "source": "TheSportsDB"
   },
+  "scirocco": {
+    "author": "In Vitrio",
+    "changes": "Resized or converted to PNG",
+    "file": "File:Scirocco logo, Goodwood Revival 2014.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scirocco_logo,_Goodwood_Revival_2014.jpg",
+    "source": "Wikimedia Commons"
+  },
   "shadow": {
     "changes": "Resized or converted to PNG",
     "file": "File:uop-shadow.jpg",
@@ -871,6 +937,16 @@
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Talbot_brand_logo_1954.png",
     "source": "Wikimedia Commons"
+  },
+  "tec-mec": {
+    "author": "In Vitrio",
+    "changes": "Cropped, resized and converted to PNG",
+    "file": "File:Tec-Mec badge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tec-Mec_badge.jpg",
+    "source": "Wikimedia Commons",
+    "kind": "historic_badge_photo"
   },
   "tecno": {
     "changes": "Resized or converted to PNG",

@@ -1,0 +1,515 @@
+{
+ "_about": "Named corners and one well-known fact per circuit, shown in the Grand Prix cards. Each entry links the Wikipedia article it summarises.",
+ "monza": {
+  "corners": [
+   "Rettifilo (Variante del Rettifilo)",
+   "Curva Grande",
+   "Variante della Roggia",
+   "Lesmo 1 and 2",
+   "Ascari chicane",
+   "Curva Alboreto (Parabolica)"
+  ],
+  "note": "The 'Temple of Speed': the fastest lap average of any Grand Prix circuit. The banked oval was used in 1955–56 and 1960–61.",
+  "wiki": "https://en.wikipedia.org/wiki/Monza_Circuit"
+ },
+ "monaco": {
+  "corners": [
+   "Sainte-Dévote",
+   "Beau Rivage",
+   "Massenet",
+   "Casino",
+   "Mirabeau",
+   "Grand Hotel hairpin",
+   "Portier",
+   "The tunnel",
+   "Nouvelle chicane",
+   "Tabac",
+   "Swimming pool",
+   "La Rascasse",
+   "Anthony Noghès"
+  ],
+  "note": "Run through the streets of Monte Carlo; the Grand Hotel hairpin is the slowest corner in Formula One.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+ },
+ "silverstone": {
+  "corners": [
+   "Abbey",
+   "Village",
+   "The Loop",
+   "Brooklands",
+   "Luffield",
+   "Woodcote",
+   "Copse",
+   "Maggotts",
+   "Becketts",
+   "Chapel",
+   "Hangar Straight",
+   "Stowe",
+   "Vale",
+   "Club"
+  ],
+  "note": "A former RAF airfield; it hosted the first round of the World Championship on 13 May 1950.",
+  "wiki": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
+ },
+ "spa-francorchamps": {
+  "corners": [
+   "La Source",
+   "Eau Rouge",
+   "Raidillon",
+   "Kemmel Straight",
+   "Les Combes",
+   "Bruxelles",
+   "Pouhon",
+   "Campus",
+   "Stavelot",
+   "Blanchimont",
+   "Bus Stop chicane"
+  ],
+  "note": "The original road course was 14 km long; the current layout dates from 1983.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
+ },
+ "montreal": {
+  "corners": [
+   "Senna corner",
+   "L'Epingle (hairpin)",
+   "Wall of Champions"
+  ],
+  "note": "On the Île Notre-Dame, built for Expo 67; the final chicane's outer wall is known as the 'Wall of Champions'.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"
+ },
+ "interlagos": {
+  "corners": [
+   "Senna S",
+   "Curva do Sol",
+   "Reta Oposta",
+   "Descida do Lago",
+   "Ferradura",
+   "Pinheirinho",
+   "Bico de Pato",
+   "Mergulho",
+   "Junção",
+   "Subida dos Boxes"
+  ],
+  "note": "Runs anticlockwise; the original 7.9 km layout was used until 1980.",
+  "wiki": "https://en.wikipedia.org/wiki/Interlagos_Circuit"
+ },
+ "nurburgring": {
+  "corners": [
+   "Castrol-S",
+   "Mercedes Arena",
+   "Dunlop hairpin",
+   "Schumacher S",
+   "Veedol chicane"
+  ],
+  "note": "The 22.8 km Nordschleife ('Green Hell') hosted the German Grand Prix until 1976; the modern GP circuit opened in 1984.",
+  "wiki": "https://en.wikipedia.org/wiki/N%C3%BCrburgring"
+ },
+ "hungaroring": {
+  "corners": [
+   "Turn 1",
+   "Turn 4",
+   "Chicane (Turns 6–7)"
+  ],
+  "note": "The first Formula One race behind the Iron Curtain, in 1986. Twisty and dusty: overtaking is hard.",
+  "wiki": "https://en.wikipedia.org/wiki/Hungaroring"
+ },
+ "spielberg": {
+  "corners": [
+   "Niki Lauda Kurve",
+   "Remus",
+   "Schlossgold",
+   "Rindt",
+   "Würth Kurve",
+   "Red Bull Mobile"
+  ],
+  "note": "Opened as the Österreichring in 1969, shortened as the A1-Ring in 1996, and renamed Red Bull Ring in 2011.",
+  "wiki": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
+ },
+ "hockenheimring": {
+  "corners": [
+   "Nordkurve",
+   "Parabolika",
+   "Spitzkehre",
+   "Mercedes Arena",
+   "Motodrom",
+   "Sachskurve",
+   "Südkurve"
+  ],
+  "note": "Until 2001 the track ran deep into the forest on long straights; the shortened layout came in 2002.",
+  "wiki": "https://en.wikipedia.org/wiki/Hockenheimring"
+ },
+ "zandvoort": {
+  "corners": [
+   "Tarzanbocht",
+   "Gerlachbocht",
+   "Hugenholtzbocht",
+   "Scheivlak",
+   "Hans Ernst bocht",
+   "Arie Luyendykbocht"
+  ],
+  "note": "In the dunes by the North Sea; the 2021 return added banked corners at Hugenholtz and Luyendyk.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Zandvoort"
+ },
+ "suzuka": {
+  "corners": [
+   "The Esses",
+   "Dunlop curve",
+   "Degner",
+   "Hairpin",
+   "Spoon curve",
+   "130R",
+   "Casio Triangle"
+  ],
+  "note": "The only figure-of-eight circuit on the calendar, built by Honda as a test track in 1962.",
+  "wiki": "https://en.wikipedia.org/wiki/Suzuka_International_Racing_Course"
+ },
+ "catalunya": {
+  "corners": [
+   "Elf",
+   "Renault",
+   "Repsol",
+   "Seat",
+   "Campsa",
+   "La Caixa",
+   "Banc Sabadell"
+  ],
+  "note": "Opened in 1991, a year before the Barcelona Olympics; teams used it for winter testing for decades.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya"
+ },
+ "imola": {
+  "corners": [
+   "Tamburello",
+   "Villeneuve",
+   "Tosa",
+   "Piratella",
+   "Acque Minerali",
+   "Variante Alta",
+   "Rivazza"
+  ],
+  "note": "Ayrton Senna died at Tamburello in 1994; the corner became a chicane in 1995.",
+  "wiki": "https://en.wikipedia.org/wiki/Imola_Circuit"
+ },
+ "melbourne": {
+  "corners": [
+   "Lauda",
+   "Whiteford",
+   "Clark chicane"
+  ],
+  "note": "A street circuit around the lake in Albert Park; changes in 2022 removed the old chicane at Turns 9–10.",
+  "wiki": "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
+ },
+ "mexico-city": {
+  "corners": [
+   "Peraltada",
+   "Foro Sol stadium section",
+   "Esses"
+  ],
+  "note": "About 2,200 m above sea level: the thin air cuts downforce and cooling.",
+  "wiki": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"
+ },
+ "bahrain": {
+  "corners": [
+   "Turn 1",
+   "Turn 4",
+   "Turn 10"
+  ],
+  "note": "Hosted the first Formula One race in the Middle East, in 2004; it has run at night since 2014.",
+  "wiki": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
+ },
+ "watkins-glen": {
+  "corners": [
+   "The Esses",
+   "The Boot",
+   "Inner Loop"
+  ],
+  "note": "Home of the United States Grand Prix from 1961 to 1980.",
+  "wiki": "https://en.wikipedia.org/wiki/Watkins_Glen_International"
+ },
+ "kyalami": {
+  "corners": [
+   "Crowthorne",
+   "Barbecue Bend",
+   "Jukskei Sweep",
+   "Sunset",
+   "Clubhouse"
+  ],
+  "note": "Near Johannesburg; rebuilt on a shorter layout for 1992–93.",
+  "wiki": "https://en.wikipedia.org/wiki/Kyalami"
+ },
+ "buenos-aires": {
+  "corners": [
+   "Curva de Ascari",
+   "Horquilla",
+   "Ombú"
+  ],
+  "note": "Hosted the first World Championship Grand Prix outside Europe, apart from the Indianapolis 500, in 1953.",
+  "wiki": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Juan_y_Oscar_G%C3%A1lvez"
+ },
+ "shanghai": {
+  "corners": [
+   "Turns 1–2 spiral",
+   "Turn 13",
+   "Back straight hairpin"
+  ],
+  "note": "The layout traces the Chinese character 上 (shang), 'above'.",
+  "wiki": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"
+ },
+ "indianapolis": {
+  "corners": [
+   "Oval banking (Turn 1)",
+   "Infield section"
+  ],
+  "note": "The Indianapolis 500 counted for the championship from 1950 to 1960; F1 used a road course with part of the oval in 2000–07.",
+  "wiki": "https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway"
+ },
+ "paul-ricard": {
+  "corners": [
+   "Mistral Straight",
+   "Signes",
+   "Le Beausset",
+   "Virage du Pont"
+  ],
+  "note": "Known for its blue and red run-off stripes; the Mistral straight was split by a chicane on its return in 2018.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard"
+ },
+ "magny-cours": {
+  "corners": [
+   "Grande Courbe",
+   "Estoril",
+   "Golf",
+   "Adelaide hairpin",
+   "Nürburgring",
+   "Imola",
+   "Château d'Eau",
+   "Lycée"
+  ],
+  "note": "Several corners are named after other circuits: Estoril, Adelaide, Nürburgring, Imola.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours"
+ },
+ "yas-marina": {
+  "corners": [
+   "Turn 5 hairpin",
+   "Hotel section"
+  ],
+  "note": "The track runs under the Yas hotel bridge; the race starts in daylight and ends under lights.",
+  "wiki": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
+ },
+ "marina-bay": {
+  "corners": [
+   "Anderson Bridge",
+   "Singapore Sling (until 2013)",
+   "Bay grandstand"
+  ],
+  "note": "Formula One's first night race, in 2008.",
+  "wiki": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"
+ },
+ "brands-hatch": {
+  "corners": [
+   "Paddock Hill Bend",
+   "Druids",
+   "Graham Hill Bend",
+   "Hawthorn",
+   "Westfield",
+   "Dingle Dell",
+   "Stirling's",
+   "Clearways"
+  ],
+  "note": "Alternated with Silverstone as the British Grand Prix venue from 1964 to 1986.",
+  "wiki": "https://en.wikipedia.org/wiki/Brands_Hatch"
+ },
+ "austin": {
+  "corners": [
+   "Turn 1 hill",
+   "The Esses",
+   "Turn 12 hairpin",
+   "Stadium section"
+  ],
+  "note": "Purpose-built for Formula One in 2012; the steep climb to Turn 1 is its signature.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
+ },
+ "estoril": {
+  "corners": [
+   "Parabólica Ayrton Senna",
+   "Curva VIP",
+   "Orelhinha"
+  ],
+  "note": "Ayrton Senna won his first Grand Prix here, in the rain, in 1985.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuito_do_Estoril"
+ },
+ "reims": {
+  "corners": [
+   "Thillois",
+   "Muizon",
+   "Virage de la Hovette"
+  ],
+  "note": "Fast public roads between wheat fields; famous for slipstreaming battles.",
+  "wiki": "https://en.wikipedia.org/wiki/Reims-Gueux"
+ },
+ "adelaide": {
+  "corners": [
+   "Senna chicane",
+   "Brabham Straight",
+   "Malthouse"
+  ],
+  "note": "Season finale from 1985 to 1995, including the 1986 and 1994 title deciders.",
+  "wiki": "https://en.wikipedia.org/wiki/Adelaide_Street_Circuit"
+ },
+ "zolder": {
+  "corners": [
+   "Terlamenbocht",
+   "Kleine chicane",
+   "Bolderberg"
+  ],
+  "note": "Gilles Villeneuve was killed in qualifying here in 1982.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Zolder"
+ },
+ "jacarepagua": {
+  "corners": [
+   "Curva Norte",
+   "Curva Sul"
+  ],
+  "note": "Hosted the Brazilian Grand Prix in 1978 and from 1981 to 1989.",
+  "wiki": "https://en.wikipedia.org/wiki/Jacarepagu%C3%A1_Circuit"
+ },
+ "baku": {
+  "corners": [
+   "Castle section",
+   "Turn 1",
+   "Turn 16 (old town)"
+  ],
+  "note": "The narrowest point, beside the old city wall, is about 7.6 m wide; the start straight is over 2 km long.",
+  "wiki": "https://en.wikipedia.org/wiki/Baku_City_Circuit"
+ },
+ "istanbul": {
+  "corners": [
+   "Turn 8 (quadruple-apex left)",
+   "Turn 1 downhill left"
+  ],
+  "note": "Turn 8 is one of the most demanding corners of the modern era.",
+  "wiki": "https://en.wikipedia.org/wiki/Istanbul_Park"
+ },
+ "sirius": {
+  "corners": [
+   "Turn 3 (long left around the Olympic Park)"
+  ],
+  "note": "Built around the venues of the 2014 Winter Olympics in Sochi.",
+  "wiki": "https://en.wikipedia.org/wiki/Sochi_Autodrom"
+ },
+ "long-beach": {
+  "corners": [
+   "Queen's hairpin",
+   "Shoreline Drive"
+  ],
+  "note": "Street race in California; hosted the United States Grand Prix West from 1976 to 1983.",
+  "wiki": "https://en.wikipedia.org/wiki/Grand_Prix_of_Long_Beach"
+ },
+ "jerez": {
+  "corners": [
+   "Expo 92",
+   "Sito Pons",
+   "Ángel Nieto",
+   "Peluqui",
+   "Dry Sack"
+  ],
+  "note": "Scene of the 1997 title decider between Schumacher and Villeneuve.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuito_de_Jerez"
+ },
+ "miami": {
+  "corners": [
+   "Turns 14–15 chicane",
+   "Hard Rock Stadium section"
+  ],
+  "note": "Laid out around the Hard Rock Stadium car parks; first held in 2022.",
+  "wiki": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"
+ },
+ "jeddah": {
+  "corners": [
+   "Turn 13 (banked)",
+   "Corniche section"
+  ],
+  "note": "Among the fastest street circuits ever built, with average speeds above 250 km/h.",
+  "wiki": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"
+ },
+ "lusail": {
+  "corners": [
+   "Turn 1",
+   "Turns 12–14 sweepers"
+  ],
+  "note": "Built for MotoGP; first used by Formula One in 2021, under lights.",
+  "wiki": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
+ },
+ "las-vegas": {
+  "corners": [
+   "The Strip straight",
+   "Sphere section"
+  ],
+  "note": "A night race along the Las Vegas Strip, first held in 2023.",
+  "wiki": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
+ },
+ "madring": {
+  "corners": [
+   "La Monumental (banked)"
+  ],
+  "note": "A street and parkland circuit around IFEMA Madrid; it hosts the Spanish Grand Prix from 2026.",
+  "wiki": "https://en.wikipedia.org/wiki/Madring"
+ },
+ "aintree": {
+  "corners": [
+   "Waterways",
+   "Anchor Crossing",
+   "Tatts"
+  ],
+  "note": "Laid out around the Grand National horse-racing course; Stirling Moss won his first Grand Prix here in 1955.",
+  "wiki": "https://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit"
+ },
+ "mugello": {
+  "corners": [
+   "San Donato",
+   "Arrabbiata 1 and 2",
+   "Correntaio",
+   "Bucine"
+  ],
+  "note": "Ferrari-owned; its one Grand Prix, in 2020, was Ferrari's 1000th.",
+  "wiki": "https://en.wikipedia.org/wiki/Mugello_Circuit"
+ },
+ "portimao": {
+  "corners": [
+   "Turn 1 crest",
+   "Final corner"
+  ],
+  "note": "A rollercoaster of blind crests in the Algarve; used in 2020 and 2021.",
+  "wiki": "https://en.wikipedia.org/wiki/Algarve_International_Circuit"
+ },
+ "pescara": {
+  "corners": [
+   "Coastal straight"
+  ],
+  "note": "At 25.8 km, the longest circuit ever used for a World Championship Grand Prix (1957).",
+  "wiki": "https://en.wikipedia.org/wiki/Pescara_Circuit"
+ },
+ "avus": {
+  "corners": [
+   "Nordkurve (steep banking)"
+  ],
+  "note": "Two long straights on a Berlin motorway joined by a steep brick banking; used once, in 1959.",
+  "wiki": "https://en.wikipedia.org/wiki/AVUS"
+ },
+ "dijon": {
+  "corners": [
+   "Villeroy",
+   "Parabolique"
+  ],
+  "note": "The 1979 French Grand Prix saw the famous battle for second between Villeneuve and Arnoux.",
+  "wiki": "https://en.wikipedia.org/wiki/Dijon-Prenois"
+ },
+ "donington": {
+  "corners": [
+   "Craner Curves",
+   "Redgate",
+   "Old Hairpin",
+   "Melbourne hairpin"
+  ],
+  "note": "Its one Grand Prix, the 1993 European GP, is remembered for Senna's opening lap in the rain.",
+  "wiki": "https://en.wikipedia.org/wiki/Donington_Park"
+ }
+}

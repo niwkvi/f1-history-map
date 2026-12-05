@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>F1 History Map</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="stylesheet" href="assets/styles/history-map.css?v=20261205-34">
+<link rel="stylesheet" href="assets/styles/history-map.css?v=20261205-38">
 </head>
 <body>
 <script src="assets/scripts/theme.js"></script>
@@ -19,11 +19,11 @@
     <button id="v-teams" aria-pressed="true">Teams</button>
     <button id="v-drivers" aria-pressed="false">Drivers</button>
     <button id="v-seasons" aria-pressed="false">Seasons</button>
+    <button id="v-gp" aria-pressed="false">Grands Prix</button>
     <button id="v-events" aria-pressed="false">Events</button>
   </div>
   <button id="help" class="helpb" data-tip="What every mark on the map means">Legend</button>
-  <span class="qwrap"><input type="search" id="q" placeholder="Find a driver…" aria-label="Find a driver" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="qres"><div id="qres" class="qres hide" role="listbox"></div></span>
-  <span class="qwrap"><input type="search" id="tq" placeholder="Find a team…" aria-label="Find a team" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="tqres"><div id="tqres" class="qres hide" role="listbox"></div></span>
+  <span class="qwrap"><input type="search" id="q" placeholder="Find a driver or team…" aria-label="Find a driver or team" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="qres"><div id="qres" class="qres hide" role="listbox"></div></span>
   <select id="cmode" aria-label="Colours" data-cap="Colour"><option value="livery">Livery of each name</option><option value="lineage">One per team lineage</option></select>
   <span class="tv-only grp">
     <select id="lab" aria-label="What the driver roundels show" data-cap="Show"><option value="photo">Photos</option><option value="code">Driver codes</option><option value="num">Car numbers</option></select>
@@ -55,6 +55,7 @@
   <div class="sc hide" id="dv"></div>
   <div class="sc rail hide" id="ev"></div>
   <div class="sc rail hide" id="sv"></div>
+  <div class="sc hide" id="gv"></div>
   <nav id="yrail" class="hide" aria-label="Years: click or drag to move"></nav>
   <div class="sc hide" id="qv"></div>
   <div id="startup-loading" class="startup-loading" aria-hidden="true">
@@ -79,7 +80,8 @@
     <div class="skeleton-block" aria-hidden="true"></div>
   </div>
 </template>
-<script defer src="assets/data/history-map-data.js?v=20261205-34"></script>
-<script defer src="assets/scripts/history-map.js?v=20261205-34"></script>
+<script defer src="assets/data/history-map-data.js?v=20261205-38"></script>
+<script defer src="assets/data/circuit-layouts.js?v=20261205-38"></script>
+<script defer src="assets/scripts/history-map.js?v=20261205-38"></script>
 </body>
 </html>
