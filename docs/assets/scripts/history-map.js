@@ -354,7 +354,7 @@ const eraStrip = () => (F.eras || []).map((e, i) => {
 }).join('');
 // the narrow year rail shown once the map is scrolled sideways: year, World Champion, Constructors' Champion
 function gutterCompact() {
-  let s = eraStrip();
+  let s = `<defs><clipPath id="gcc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>` + eraStrip();
   for (const y of years) {
     const t = rowY(y), v = Y[y], w = v.wdc, m = w != null ? mainIn(w, y) : null;
     s += `<g class="gy" data-y="${y}"><rect class="year-bg" x="${GX}" y="${rowTop(y)}" width="${CG - GX}" height="${rowBottom(y) - rowTop(y)}" fill="transparent"/>`;
@@ -363,7 +363,7 @@ function gutterCompact() {
     if (w != null) {
       const ph = photo(w);
       s += `<g class="gw" data-d="${w}" data-y="${y}" data-l="${m ? esc(m.l.k) : ''}" style="cursor:pointer"><circle cx="${GX + 17}" cy="${t + 62}" r="13" fill="${m ? tcol(m.l, m.r[8]) : '#888'}" stroke="var(--gold)" stroke-width="2.5"/>` +
-        (ph ? `<image href="${ph}" x="${GX + 6}" y="${t + 51}" width="22" height="22" clip-path="url(#gc)"/>` : '') + `</g>`;
+        (ph ? `<image href="${ph}" x="${GX + 6}" y="${t + 51}" width="22" height="22" clip-path="url(#gcc)"/>` : '') + `</g>`;
     }
     if (v.wcc) {
       const l = LK[v.wccLin];
@@ -511,7 +511,7 @@ function drawDrivers() {
   });
   W = Math.max(W, Math.ceil(chainEnd + 16));
   $('dv').innerHTML = `${notice}<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
-   <div class="corner">${list.length} drivers · ▼ title · orange tick = team change in the season</div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
+   <div class="corner">${list.length} drivers · ▼ WDC · orange tick = team change in the season</div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
    <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>`;
 }
 
@@ -731,7 +731,7 @@ function helpPanel() {
   return {title: 'How to read this map', body: `<h3>Tabs</h3>
   ${row('▦', 'Teams', 'One column per team <b>lineage</b> (a team through all its names: Toleman → Benetton → Renault → Alpine). Rows are years, newest at the top. Each cell shows that team’s drivers in that season.')}
   ${row('☰', 'Drivers', 'One bar per driver across the years they raced, coloured by team. Most recent drivers first.')}
-  ${row('📖', 'Seasons', 'A study card per year: champions, key numbers, what changed in the rules (from Wikipedia), new and departed teams and drivers, events.')}
+  ${row('📖', 'Seasons', 'A study card per year: WDC and WCC, key numbers, what changed in the rules (from Wikipedia), new and departed teams and drivers, events.')}
   ${row('!', 'Events', 'Fatal accidents, controversies and race stories on one timeline.')}
   <h3>Marks on the Teams map</h3>
   ${row(ic[0], 'WDC · World Drivers’ Champion', 'Gold ring and ★ around the driver who won the Drivers’ title that year.')}
