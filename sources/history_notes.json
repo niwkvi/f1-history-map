@@ -493,6 +493,40 @@
           "https://www.formula1.com/en/latest/article/piastri-wins-hungarian-grand-prix-as-norris-belatedly-hands-back-lead-in.70F4mNzYrbmvNYaj8KXm18"
         ]
       ]
+    },
+    {
+      "y": 1997,
+      "t": "McLaren’s brake-steer pedal",
+      "major": true,
+      "s": "McLaren began racing an extra brake pedal in 1997. Applying the brake to one rear wheel helped the car turn. The revised system was ruled out early in 1998 after rivals questioned its legality.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/McLaren_MP4/12"
+        ],
+        [
+          "McLaren",
+          "https://www.mclaren.com/racing/latest-news/mclarenracing/article/mclaren-extra-pedal-3153421/"
+        ]
+      ]
+    },
+    {
+      "y": 2011,
+      "date": "2011-08-28",
+      "raceId": 851,
+      "t": "2011 Belgian Grand Prix",
+      "s": "Tyres blistered during qualifying at Spa. The FIA turned down a request for replacement sets after the problem was linked to car set-up. Pirelli’s review found that the blistering affected tread life, and both Red Bulls made early stops in the race.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2011_Belgian_Grand_Prix"
+        ],
+        [
+          "Pirelli",
+          "https://press.pirelli.com/vettel-continues-his-leadership-with-pirelli-in-belgium/"
+        ]
+      ],
+      "major": true
     }
   ],
   "regulations": {
@@ -527,6 +561,27 @@
         [
           "Formula 1",
           "https://www.formula1.com/en/latest/article/who-was-giuseppe-farina-f1s-first-winner-and-world-champion.2F9v3g8tSavnqiL9wUjYAx"
+        ]
+      ]
+    },
+    {
+      "y": 1950,
+      "date": "1950-05-30",
+      "raceId": 3,
+      "t": "1950 Indianapolis 500",
+      "s": "The Indianapolis 500 counted towards the World Championship from 1950 to 1960 and ran under American racing rules. Johnnie Parsons won the first of those rounds when rain stopped the race after 138 of 200 laps.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1950_Indianapolis_500"
+        ],
+        [
+          "Formula 1 results",
+          "https://www.formula1.com/en/results/1950/races/96/indianapolis/race-result"
+        ],
+        [
+          "Indianapolis Motor Speedway",
+          "https://www.imscdn.com/pdfs/500/stats/rain_postponements.pdf"
         ]
       ]
     },
@@ -832,6 +887,23 @@
       ]
     },
     {
+      "y": 1971,
+      "date": "1971-09-05",
+      "raceId": 206,
+      "t": "1971 Italian Grand Prix",
+      "s": "Peter Gethin won a slipstreaming contest at Monza by 0.01 seconds over Ronnie Peterson. The first five finishers were separated by just 0.61 seconds.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1971_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/the-italian-grand-prix-did-you-know-.12zbRsRdzLygIjM41RNBh0.html"
+        ]
+      ]
+    },
+    {
       "y": 1973,
       "date": "1973-09-23",
       "raceId": 234,
@@ -1065,6 +1137,27 @@
     },
     {
       "y": 1988,
+      "date": "1988-09-11",
+      "raceId": 464,
+      "t": "1988 Italian Grand Prix",
+      "s": "Gerhard Berger led Michele Alboreto to a Ferrari one-two in the first Italian Grand Prix after Enzo Ferrari’s death. Alain Prost retired with an engine problem and Ayrton Senna collided with Jean-Louis Schlesser while lapping him. It was the only race McLaren did not win that season.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1988_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/ferrari%2527s-divine-deliverance-remembering-an-emotional-monza-1-2-for-the.7upr6UiYRa4sEcE6AkuySi"
+        ],
+        [
+          "Formula 1 results",
+          "https://www.formula1.com/en/results/1988/races/538/italy/race-result"
+        ]
+      ]
+    },
+    {
+      "y": 1988,
       "t": "1988 Japanese Grand Prix",
       "s": "Ayrton Senna stalled on the grid at Suzuka. He got going again, recovered through the field and passed teammate Alain Prost for the win, securing his first world title.",
       "raceId": 467,
@@ -1077,6 +1170,23 @@
         [
           "Formula 1",
           "https://www.formula1.com/en/latest/article/10-moments-of-ayrton-senna-brilliance-f1.5IhUxFnCQEJEXjLTqwUUg0"
+        ]
+      ]
+    },
+    {
+      "y": 1989,
+      "date": "1989-04-23",
+      "raceId": 470,
+      "t": "1989 San Marino Grand Prix",
+      "s": "Gerhard Berger crashed at Tamburello and his Ferrari caught fire. The race was stopped while marshals extinguished the flames and rescued him. Berger later credited their quick response with his survival.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1989_San_Marino_Grand_Prix"
+        ],
+        [
+          "Gerhard Berger interview",
+          "https://www.grandprix.com/features/joe-saward/interview-gerhard-berger.html"
         ]
       ]
     },
@@ -1098,6 +1208,23 @@
         [
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
+        ]
+      ]
+    },
+    {
+      "y": 1992,
+      "date": "1992-05-31",
+      "raceId": 522,
+      "t": "1992 Monaco Grand Prix",
+      "s": "Nigel Mansell had led from pole when a suspected puncture brought him into the pits late in the race. He closed on Ayrton Senna on fresh tyres, but Senna held him off to win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1992_Monaco_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/what-makes-the-formula-1-monaco-grand-prix-special-and-why-you-should-see-it.2oXLTe7OTB8EUf0VWSi5qQ"
         ]
       ]
     },
@@ -1395,6 +1522,129 @@
         [
           "Formula 1",
           "https://www.formula1.com/en/latest/article/doing-the-double-hamiltons-route-to-the-2014-title.4DLsOZa9qZk00FoYf2aD6Z"
+        ]
+      ]
+    },
+    {
+      "y": 2016,
+      "date": "2016-05-15",
+      "raceId": 940,
+      "t": "2016 Spanish Grand Prix",
+      "s": "Mercedes teammates Lewis Hamilton and Nico Rosberg collided on the opening lap. Max Verstappen held off Kimi Räikkönen on a two-stop strategy in his first race for Red Bull, becoming Formula 1’s youngest Grand Prix winner.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2016_Spanish_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/verstappen-stuns-with-maiden-win-in-spain.5fOZ6lEa2nGeQCXgG5VD2x"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "date": "2020-09-06",
+      "raceId": 1026,
+      "t": "2020 Italian Grand Prix",
+      "s": "Lewis Hamilton received a stop-go penalty for entering a closed pit lane. The race was suspended after Charles Leclerc crashed. Pierre Gasly took the lead after the restart and held off Carlos Sainz to take his first Grand Prix win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2020_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "date": "2020-11-29",
+      "raceId": 1033,
+      "t": "2020 Bahrain Grand Prix",
+      "s": "Romain Grosjean survived a first-lap collision that sent his Haas through a guardrail and started a fire. The FIA investigation led to a programme of safety work on barriers, cockpit escape and firefighting equipment.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2020_Bahrain_Grand_Prix"
+        ],
+        [
+          "FIA investigation",
+          "https://www.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "date": "2020-12-06",
+      "raceId": 1034,
+      "t": "2020 Sakhir Grand Prix",
+      "s": "Sergio Pérez dropped to last after first-lap contact and recovered to take his first Grand Prix win. George Russell led on his Mercedes debut before a pit-stop tyre mix-up and a later puncture cost him the chance to win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2020_Sakhir_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "date": "2021-06-06",
+      "raceId": 1041,
+      "t": "2021 Azerbaijan Grand Prix",
+      "s": "A tyre failure sent race leader Max Verstappen into the wall and brought out the red flag. At the standing restart, Lewis Hamilton locked up after activating a brake setting by mistake. Sergio Pérez won, with Sebastian Vettel second for Aston Martin.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_Azerbaijan_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/perez-beats-vettel-to-baku-victory-after-verstappen-crashes-out-from-lead.aLIxuNGxwBFgZ4Z8OhuRw"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/hamilton-explains-switch-issue-that-led-to-him-dropping-from-p2-to-p15-at.4HxJPbl9KNIu4azlCXRlrG.4HxJPbl9KNIu4azlCXRlrG"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "date": "2021-09-12",
+      "raceId": 1049,
+      "t": "2021 Italian Grand Prix",
+      "s": "Daniel Ricciardo took the lead from polesitter Max Verstappen at the start. Verstappen and Lewis Hamilton later collided at the first chicane. Ricciardo went on to win ahead of Lando Norris, giving McLaren its first Grand Prix victory since 2012.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_Italian_Grand_Prix"
+        ],
+        [
+          "Formula 1",
+          "https://www.formula1.com/en/latest/article/ricciardo-leads-stunning-mclaren-1-2-at-monza-after-verstappen-and-hamilton.2BH4g9dpznux3HTK3SXj9B"
+        ]
+      ]
+    },
+    {
+      "y": 2023,
+      "date": "2023-10-08",
+      "raceId": 1096,
+      "t": "2023 Qatar Grand Prix",
+      "s": "Pirelli found signs of tyre damage linked to repeated use of the kerbs. For this race the FIA limited each set to 18 laps, which meant drivers needed at least three stops to cover the full distance.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2023_Qatar_Grand_Prix"
+        ],
+        [
+          "FIA tyre decision",
+          "https://www.fia.com/news/fia-statement-treatment-tyres-2023-fia-formula-1-qatar-grand-prix-update"
         ]
       ]
     }
