@@ -1,42 +1,48 @@
 # F1 History Map
 
-## [Open the live map ↗](https://niwkvi.github.io/f1-history-map/)
+Explore Formula 1 team lineages, driver careers and race history from **1950 to 2026**.
 
-Explore Formula 1 from 1950 to 2026. Follow team name changes and driver moves, filter drivers by country, and compare up to four careers with head-to-head results for shared Grands Prix. Browse season standings and race winners, circuit layouts by year, and historical events with source links.
+**[Open the interactive map ↗](https://niwkvi.github.io/f1-history-map/)** · [Image credits](#image-credits)
+
+[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+
+## Explore the archive
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-06.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
+      <strong>Drivers</strong><br>
+      Follow Max Verstappen’s career, filter drivers by country, or compare up to four profiles.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-06.webp" alt="The 1994 season in dark mode, showing champions, standings and regulation changes" width="100%"></a><br>
+      <strong>Seasons</strong><br>
+      Browse champions, standings, race winners and regulation changes by year.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-06.webp" alt="Belgian Grand Prix profile showing Spa’s historical layouts and named corners" width="100%"></a><br>
+      <strong>Grands Prix</strong><br>
+      Look up every edition of a Grand Prix and see how its circuit layouts changed.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-06.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
+      <strong>Events</strong><br>
+      Search race stories, controversies and fatal accidents with links to sources.
+    </td>
+  </tr>
+</table>
 
 F1 History Map is an independent fan project. The results snapshot runs through the 2026 Qatar Grand Prix on 29 November 2026.
 
-[![Teams view with team lineages, season champions and driver routes](screenshots/teams-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+## Development
 
 <details>
-<summary>Drivers and career history</summary>
+<summary>Run locally and rebuild the dataset</summary>
 
-[![Drivers timeline and the Carlos Sainz Jr. profile showing his stats, team moves and car number](screenshots/drivers-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#carlos-sainz-jr)
-
-</details>
-
-<details>
-<summary>Seasons in dark mode</summary>
-
-[![1994 season with champions, standings and regulation changes](screenshots/seasons-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#seasons)
-
-</details>
-
-<details>
-<summary>Grands Prix and circuit layouts</summary>
-
-[![Grand Prix list and Belgian Grand Prix card showing Spa layouts and named corners](screenshots/grands-prix-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#gp)
-
-</details>
-
-<details>
-<summary>Historical events and sources</summary>
-
-[![Events timeline with race stories, controversies and source links](screenshots/events-2026-12-06.webp)](https://niwkvi.github.io/f1-history-map/#events)
-
-</details>
-
-## Run locally
+### Run locally
 
 The site runs in the browser and needs no server-side application or account.
 
@@ -46,14 +52,14 @@ python3 -m http.server 8000 --directory docs
 
 Open [localhost:8000](http://localhost:8000). GitHub Pages publishes the site from the `docs/` directory on `main`.
 
-## Project structure
+### Project structure
 
-- [docs/](docs/) is the GitHub Pages site. Its [assets](docs/assets/) are grouped into `data`, `fonts`, `images`, `scripts`, and `styles`. [Driver portraits](docs/assets/images/drivers/), [team logos](docs/assets/images/team-logos/), [engine](docs/assets/images/engine-logos/) and [tyre](docs/assets/images/tyre-logos/) maker marks have their own directories. The Teams view reuses the map when changing driver highlights and renders season rows near the viewport as you scroll. Season cards render as needed, and circuit drawings load when the Grands Prix view first uses them.
+- [docs/](docs/) is the static site. The [assets](docs/assets/) include data, fonts, images, scripts and styles.
 - [scripts/](scripts/) contains the data builder and the Wikipedia fetcher.
 - [screenshots/](screenshots/) contains the current browser previews used above.
 - [sources/](sources/) contains reviewed historical notes, nickname origins, team base records, circuit notes and layout drawings, and image credits.
 
-## Rebuild the data
+### Rebuild the data
 
 The published data is checked in. To regenerate it, use Python 3.12 or later and the pinned F1DB CSV archive.
 
@@ -69,6 +75,8 @@ python scripts/build_history_map.py
 ```
 
 Wikipedia pages can change between builds. To reuse downloaded inputs, run the builder with `--data-dir /path/to/data`, where the directory contains `f1db/` and `wiki/`.
+
+</details>
 
 ## Sources and credits
 
