@@ -978,7 +978,7 @@ function raceStats(d) {
   const rr = F.RR[d] || [], tot = F.TOT[d] || [], born = D[d][4]; let n = 0, fin = 0, fsum = 0, q = 0, qsum = 0, front = 0, win1 = null;
   for (let i = 0; i < rr.length; i += 4) { n++; if (rr[i + 3]) { fin++; fsum += rr[i + 1]; } if (rr[i + 2]) { q++; qsum += rr[i + 2]; if (rr[i + 2] <= 2) front++; } if (rr[i + 1] === 1 && rr[i + 3] && win1 == null) win1 = rr[i]; }
   const t1 = (titles[d] || []).slice().sort((x, y) => x - y)[0], tdate = t1 && (Y[t1].races || []).at(-1);
-  return {finp: n ? fin / n * 100 : null, avgF: fin ? fsum / fin : null, avgQ: q ? qsum / q : null, front, frontp: n ? front / n * 100 : 0, polep: n ? (tot[0] || 0) / n * 100 : 0, ppr: n ? sum4(d) / n : 0,
+  return {finp: n ? fin / n * 100 : null, avgF: fin ? fsum / fin : null, avgQ: q ? qsum / q : null, front, frontp: n ? front / n * 100 : 0, flp: n ? (tot[1] || 0) / n * 100 : 0, polep: n ? (tot[0] || 0) / n * 100 : 0, ppr: n ? sum4(d) / n : 0,
     dotd: dyears(d).at(-1) >= 2016 ? tot[3] || 0 : null, ageDeb: rr.length ? ageAt(born, RDATE[rr[0]]) : null, ageWin: win1 ? ageAt(born, RDATE[win1]) : null, ageTitle: tdate ? ageAt(born, tdate[3]) : null};
 }
 const sum4 = d => app[d].reduce((s, p) => s + p.r[4], 0);
@@ -994,18 +994,18 @@ function h2h(a, b) {
 }
 function comparePanel() {
   const ds = st.sel, S = ds.map(careerStats); const pct = v => v.toFixed(1) + '%';
-  const rows = [['World titles', 'titles', 1], ['Seasons', 'seasons', 1], ['Starts', 'starts', 1], ['Wins', 'wins', 1], ['Win rate', 'winp', 1, pct],
-    ['Podiums', 'podiums', 1], ['Podium rate', 'podp', 1, pct], ['Pole positions', 'poles', 1], ['Pole rate', 'polep', 1, pct], ['Front-row qualifying', 'front', 1], ['Front-row rate', 'frontp', 1, pct], ['Fastest laps', 'fl', 1],
+  const rows = [['World titles', 'titles', 1], ['Seasons', 'seasons', 1], ['Starts', 'starts', 1], ['Win rate', 'winp', 1, pct, ['wins', 'wins']],
+    ['Podium rate', 'podp', 1, pct, ['podiums', 'podiums']], ['Pole rate', 'polep', 1, pct, ['poles', 'poles']], ['Front-row rate', 'frontp', 1, pct, ['front', 'front rows']], ['Fastest-lap rate', 'flp', 1, pct, ['fl', 'fastest laps']],
     ['Grand slams', 'slams', 1], ['Points', 'pts', 1], ['Points per start', 'ppr', 1, v => v.toFixed(2)], ['Finish rate', 'finp', 1, v => v == null ? '—' : pct(v)],
     ['Average qualifying', 'avgQ', -1, v => v == null ? '—' : v.toFixed(1)], ['Average finish', 'avgF', -1, v => v == null ? '—' : v.toFixed(1)], ['Driver of the Day', 'dotd', 1, v => v ?? '—'],
     ['Age at debut', 'ageDeb', 0, v => v ?? '—'], ['Age at first win', 'ageWin', -1, v => v ?? '—'], ['Age at first title', 'ageTitle', -1, v => v ?? '—'], ['Best championship', 'best', -1, v => v == null ? '—' : ord(v)], ['Teams', 'teams', 0], ['Career', 'first', 0, (v, x) => `${x.first}–${x.last}`]];
   const head = ds.map((d, i) => { const lp = app[d].at(-1), ph = photo(d);
     return `<th><div class="hd2" style="--c:${SELC[i]}">${ph ? `<img src="${ph}" alt="">` : ''}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt">${flag(D[d][2])} ${logo(lp.r[8]) ? teamLogo(lp.r[8], ' sm') : tdot(lp.l, lp.r[8])}${esc(cn(lp.r[8]))} <span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">✕ remove</button></div></th>`; }).join('');
-  const body = rows.map(([lab, k, dir, fmt]) => { const vals = S.map(x => x[k]);
+  const body = rows.map(([lab, k, dir, fmt, cnt]) => { const vals = S.map(x => x[k]);
     const ok = vals.filter(v => v != null), bestV = dir > 0 ? Math.max(...ok) : dir < 0 ? Math.min(...ok) : null;
     const bars = dir > 0 && ok.length && Math.max(...ok) > 0;  // a bar under each number, scaled to the row's best
     return `<tr><td>${lab}</td>${S.map((x, i) => { const best = dir && vals[i] === bestV && ok.length > 1 && new Set(ok).size > 1;
-      return `<td class="${best ? 'best' : ''}"><span class="v">${fmt ? fmt(vals[i], x) : vals[i]}</span>${bars ? `<i class="cb" style="--w:${(vals[i] || 0) / Math.max(...ok) * 100}%;--c:${SELC[i]}"></i>` : ''}</td>`; }).join('')}</tr>`; }).join('');
+      return `<td class="${best ? 'best' : ''}"><span class="v">${fmt ? fmt(vals[i], x) : vals[i]}</span>${cnt ? `<small class="cnt">${x[cnt[0]]} ${cnt[1]}</small>` : ''}${bars ? `<i class="cb" style="--w:${(vals[i] || 0) / Math.max(...ok) * 100}%;--c:${SELC[i]}"></i>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   let duels = '';
   for (let i = 0; i < ds.length; i++) for (let j = i + 1; j < ds.length; j++) {
     const a = ds[i], b = ds[j], h = h2h(a, b); if (!h.n) { duels += `<p class="note">${esc(D[a][1])} and ${esc(D[b][1])} never raced in the same Grand Prix.</p>`; continue; }
