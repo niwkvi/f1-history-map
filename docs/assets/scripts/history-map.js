@@ -319,11 +319,12 @@ function drawTeams() {
     }
   }
   let eras = '';
-  for (const e of F.eras || []) if (e.y0 > Y0) eras += `<path d="M0 ${rowBottom(e.y0)}H${W}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="2 4" opacity=".6"/>`;
+  for (const e of F.eras || []) if (e.y0 > Y0) eras += `<path d="M0 ${rowBottom(e.y0)}H${W}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="2 4" stroke-opacity=".6"/>`;
   box.innerHTML = `<div class="grid" style="grid-template-columns:${G}px ${W}px;grid-template-rows:${HH}px ${H}px">
     <div class="corner" aria-hidden="true"></div><div class="hd" id="thd"></div>
     <div class="gut"><svg width="${G}" height="${H}" id="tgut" class="gut-wide">${gutter()}</svg><svg width="${CG}" height="${H}" class="gut-compact">${gutterCompact()}</svg></div>
-    <div><svg id="tsvg" width="${W}" height="${H}" class="${st.sel.length ? 'focus' : ''} ${st.lines ? '' : 'nolines'} ${st.team ? 'teamfocus' : ''}"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${eras}<g data-layer="cells"></g><g>${lines}</g><g id="selected-routes"></g><g data-layer="chips"></g><g data-layer="labels"></g></svg></div></div>`;
+    <div style="position:relative"><svg id="tsvg" width="${W}" height="${H}" class="${st.sel.length ? 'focus' : ''} ${st.lines ? '' : 'nolines'} ${st.team ? 'teamfocus' : ''}"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${eras}<g data-layer="cells"></g><g>${lines}</g><g id="selected-routes"></g><g data-layer="chips"></g><g data-layer="labels"></g></svg><svg id="thov" width="${W}" height="${H}" aria-hidden="true"></svg></div></div>`;
+  hov = null;
   mapScene = {chunks, pos, paths, hidden, changedSeats, layers: [...box.querySelectorAll('#tsvg [data-layer]')], first: -1, last: -1};
   // phones start on the narrow year rail so the team columns get the screen
   box.scrollLeft = isPhone() ? Math.max(keep[0], G - CG) : keep[0];
@@ -347,7 +348,7 @@ function updateMapSelection() {
   markSelected(svg, '.chip');
   markSelected(svg, '.ln');
   $('selected-routes').innerHTML = st.sel.map((d, i) => (mapScene.paths[d] || []).map(([curve, gap]) =>
-    `<path class="sel" d="${curve}" stroke="${SELC[i]}" stroke-width="10" opacity=".25"/><path class="sel" d="${curve}" stroke="${SELC[i]}" stroke-width="3.5"${gap ? ' stroke-dasharray="7 5"' : ''}/>`
+    `<path class="sel" d="${curve}" stroke="${SELC[i]}" stroke-width="10" stroke-opacity=".25"/><path class="sel" d="${curve}" stroke="${SELC[i]}" stroke-width="3.5"${gap ? ' stroke-dasharray="7 5"' : ''}/>`
   ).join('')).join('');
 }
 function renderMapWindow() {
@@ -1643,12 +1644,21 @@ addEventListener('click', e => {
   tapping = true; const shown = hoverTip(e); tapping = false;
   tapEl = shown ? t : null;
 }, true);
+// the hovered driver is drawn again on a layer of its own above the map, so the big map is never repainted on hover
 let hov = null;
 function setHov(d) {
   if (hov === d) return;
-  document.querySelectorAll('.hov').forEach(n => n.classList.remove('hov'));
   hov = d;
-  if (d != null) document.querySelectorAll(`#tsvg [data-d="${d}"]`).forEach(n => n.classList.add('hov'));
+  const layer = $('thov'); if (!layer) return;
+  if (d == null) { layer.textContent = ''; return; }
+  const svg = $('tsvg'), lines = st.lines ? [...svg.querySelectorAll(`.ln[data-d="${d}"]`)] : [], chips = [...svg.querySelectorAll(`.chip[data-d="${d}"]`)];
+  // chips the highlighted route passes over are drawn again on top of it, as on the map itself
+  const boxes = lines.map(n => n.getBBox()), near = (cx, cy) => boxes.some(b => cx > b.x - 13 && cx < b.x + b.width + 13 && cy > b.y - 13 && cy < b.y + b.height + 13);
+  const over = lines.length ? [...svg.querySelectorAll('.chip')].filter(n => n.dataset.d != d && near(+n.firstChild.getAttribute('cx'), +n.firstChild.getAttribute('cy'))) : [];
+  layer.setAttribute('class', svg.getAttribute('class'));
+  layer.replaceChildren(...lines.map(n => { const c = n.cloneNode(false); c.classList.add('hov'); return c; }),
+    ...over.map(n => n.cloneNode(true)), ...chips.map(n => n.cloneNode(true)),
+    ...chips.map(n => { const c = n.querySelector('circle').cloneNode(false); c.setAttribute('class', 'hov-ring'); return c; }));
 }
 function toggleLineup(button = null) {
   const lane = button?.dataset.l ?? expandedCell.lane;
