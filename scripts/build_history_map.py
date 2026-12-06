@@ -16,6 +16,7 @@ import argparse
 import html
 import json
 import re
+import unicodedata
 import urllib.parse
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -30,6 +31,7 @@ SOURCES = ROOT / "sources"
 IMAGES = SITE / "assets" / "images"
 DRIVER_IMAGES = IMAGES / "drivers"
 TEAM_LOGOS = IMAGES / "team-logos"
+STAFF_IMAGES = IMAGES / "staff"
 IMAGE_CREDITS = SOURCES / "image-credits"
 CIRCUIT_LAYOUTS = SOURCES / "circuit-layouts" / "layouts.json"
 LAYOUTS_OUT = SITE / "assets" / "data" / "circuit-layouts.js"
@@ -323,6 +325,27 @@ def wiki_points():
         if out and out[-1]["pts"] == item["pts"] and out[-1]["fl"] == item["fl"]:
             continue  # same system as before: not a change
         out.append(item)
+    return out
+
+
+def team_staff(D, lineages):
+    """Team principals and technical directors per lineage: [role, name, from, to, driver index | photo slug | "", wiki title]."""
+    staff = json.loads((SOURCES / "team_staff.json").read_text(encoding="utf-8"))
+    by_name = {}
+    for i, row in enumerate(D):
+        by_name.setdefault(row[0], []).append(i)
+    not_drivers = {"Peter Collins", "Mark Smith"}  # namesakes of F1 drivers
+    out = {}
+    for k, rows in staff.items():
+        if k not in lineages:
+            continue
+        cooked = []
+        for r in sorted(rows, key=lambda r: (r["role"] != "principal", r["from"], r["to"])):
+            slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", r["name"]).encode("ascii", "ignore").decode().lower()).strip("-")
+            hits = [] if r["name"] in not_drivers else by_name.get(r["name"], [])
+            ref = hits[0] if len(hits) == 1 else slug if (STAFF_IMAGES / f"{slug}.jpg").exists() else ""
+            cooked.append([0 if r["role"] == "principal" else 1, r["name"], r["from"], r["to"], ref, r["wiki"] or ""])
+        out[k] = cooked
     return out
 
 
@@ -655,9 +678,9 @@ def main():
         for row in latest_number_rows.itertuples()
     }
     out = {
-        "D": D, "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
+        "D": D, "W": [i for i, d in enumerate(used) if drivers.loc[d].gender == "FEMALE"], "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
-        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "eras": with_era_notes((eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {})), "points": wiki_points(),
+        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "staff": team_staff(D, {l["k"] for l in L}), "eras": with_era_notes((eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {})), "points": wiki_points(),
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,

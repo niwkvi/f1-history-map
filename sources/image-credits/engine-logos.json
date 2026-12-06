@@ -264,6 +264,16 @@
     "source": "Wikimedia Commons",
     "kind": "historic_badge_photo"
   },
+  "judd": {
+    "author": "Engine Developments Ltd",
+    "changes": "Background removed, cropped and resized",
+    "file": "File:Judd logo.jpg",
+    "license": "Fair use on Wikipedia",
+    "licenseUrl": "",
+    "page": "https://en.wikipedia.org/wiki/File:Judd_logo.jpg",
+    "source": "English Wikipedia",
+    "kind": "brand_logo"
+  },
   "lamborghini": {
     "author": "Self made",
     "changes": "Rendered to PNG",

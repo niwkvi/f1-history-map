@@ -1,0 +1,3571 @@
+{
+ "alfa-romeo~early": [
+  {
+   "role": "principal",
+   "name": "Giovanni Battista Guidotti",
+   "from": 1950,
+   "to": 1951,
+   "team": "Alfa Romeo",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+   "note": "Alfa Corse team manager; works team withdrew after 1951"
+  },
+  {
+   "role": "technical",
+   "name": "Orazio Satta Puliga",
+   "from": 1950,
+   "to": 1951,
+   "team": "Alfa Romeo",
+   "wiki": "Orazio Satta Puliga",
+   "source": "https://en.wikipedia.org/wiki/Orazio_Satta_Puliga",
+   "note": "head of design; Alfetta 158/159 originally by Gioachino Colombo (1937)"
+  },
+  {
+   "role": "principal",
+   "name": "Carlo Chiti",
+   "from": 1979,
+   "to": 1983,
+   "team": "Alfa Romeo",
+   "wiki": "Carlo Chiti",
+   "source": "https://en.wikipedia.org/wiki/Carlo_Chiti",
+   "note": "Autodelta chief, ran the works return"
+  },
+  {
+   "role": "technical",
+   "name": "Carlo Chiti",
+   "from": 1979,
+   "to": 1980,
+   "team": "Alfa Romeo",
+   "wiki": "Carlo Chiti",
+   "source": "https://en.wikipedia.org/wiki/Carlo_Chiti",
+   "note": "Autodelta designer"
+  },
+  {
+   "role": "technical",
+   "name": "Gérard Ducarouge",
+   "from": 1981,
+   "to": 1983,
+   "team": "Alfa Romeo",
+   "wiki": "Gérard Ducarouge",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Ducarouge",
+   "note": "technical director; left early 1983 for Lotus"
+  },
+  {
+   "role": "principal",
+   "name": "Paolo Pavanello",
+   "from": 1983,
+   "to": 1985,
+   "team": "Alfa Romeo",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+   "note": "Euroracing ran the works team 1983-85"
+  }
+ ],
+ "maserati": [
+  {
+   "role": "principal",
+   "name": "Omer Orsi",
+   "from": 1950,
+   "to": 1957,
+   "team": "Maserati",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Maserati_in_motorsport",
+   "note": "Orsi family owned Maserati (Adolfo Orsi); son Omer ran the racing department; works team withdrew after 1957, later entries privateer"
+  },
+  {
+   "role": "technical",
+   "name": "Alberto Massimino",
+   "from": 1950,
+   "to": 1952,
+   "team": "Maserati",
+   "wiki": "Alberto Massimino",
+   "source": "https://en.wikipedia.org/wiki/Alberto_Massimino",
+   "note": "chief engineer (4CLT, A6GCM)"
+  },
+  {
+   "role": "technical",
+   "name": "Gioacchino Colombo",
+   "from": 1953,
+   "to": 1953,
+   "team": "Maserati",
+   "wiki": "Gioacchino Colombo",
+   "source": "https://en.wikipedia.org/wiki/Gioacchino_Colombo",
+   "note": "consultant; began 250F concept"
+  },
+  {
+   "role": "technical",
+   "name": "Giulio Alfieri",
+   "from": 1954,
+   "to": 1960,
+   "team": "Maserati",
+   "wiki": "Giulio Alfieri",
+   "source": "https://en.wikipedia.org/wiki/Giulio_Alfieri",
+   "note": "chief engineer, 250F development and 250F T2"
+  }
+ ],
+ "ferrari": [
+  {
+   "role": "principal",
+   "name": "Enzo Ferrari",
+   "from": 1950,
+   "to": 1988,
+   "team": "Scuderia Ferrari",
+   "wiki": "Enzo Ferrari",
+   "source": "https://en.wikipedia.org/wiki/Enzo_Ferrari",
+   "note": "founder and owner; overall head of the team until his death in 1988 (team managers below ran it day to day)"
+  },
+  {
+   "role": "principal",
+   "name": "Federico Giberti",
+   "from": 1950,
+   "to": 1951,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Nello Ugolini",
+   "from": 1952,
+   "to": 1955,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Eraldo Sculati",
+   "from": 1956,
+   "to": 1956,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Mino Amorotti",
+   "from": 1957,
+   "to": 1957,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Romolo Tavoni",
+   "from": 1958,
+   "to": 1961,
+   "team": "Scuderia Ferrari",
+   "wiki": "Romolo Tavoni",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Eugenio Dragoni",
+   "from": 1962,
+   "to": 1966,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Franco Lini",
+   "from": 1967,
+   "to": 1967,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Franco Gozzi",
+   "from": 1968,
+   "to": 1970,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Schetty",
+   "from": 1971,
+   "to": 1972,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Alessandro Colombo",
+   "from": 1973,
+   "to": 1973,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Luca Cordero di Montezemolo",
+   "from": 1974,
+   "to": 1975,
+   "team": "Scuderia Ferrari",
+   "wiki": "Luca di Montezemolo",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Daniele Audetto",
+   "from": 1976,
+   "to": 1976,
+   "team": "Scuderia Ferrari",
+   "wiki": "Daniele Audetto",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Roberto Nosetto",
+   "from": 1977,
+   "to": 1977,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Marco Piccinini",
+   "from": 1978,
+   "to": 1988,
+   "team": "Scuderia Ferrari",
+   "wiki": "Marco Piccinini",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Cesare Fiorio",
+   "from": 1989,
+   "to": 1991,
+   "team": "Scuderia Ferrari",
+   "wiki": "Cesare Fiorio",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Claudio Lombardi",
+   "from": 1991,
+   "to": 1991,
+   "team": "Scuderia Ferrari",
+   "wiki": "Claudio Lombardi",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team manager / sporting director"
+  },
+  {
+   "role": "principal",
+   "name": "Sante Ghedini",
+   "from": 1992,
+   "to": 1993,
+   "team": "Scuderia Ferrari",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Jean Todt",
+   "from": 1993,
+   "to": 2007,
+   "team": "Scuderia Ferrari",
+   "wiki": "Jean Todt",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Stefano Domenicali",
+   "from": 2008,
+   "to": 2014,
+   "team": "Scuderia Ferrari",
+   "wiki": "Stefano Domenicali",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Marco Mattiacci",
+   "from": 2014,
+   "to": 2014,
+   "team": "Scuderia Ferrari",
+   "wiki": "Marco Mattiacci",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Maurizio Arrivabene",
+   "from": 2015,
+   "to": 2018,
+   "team": "Scuderia Ferrari",
+   "wiki": "Maurizio Arrivabene",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Mattia Binotto",
+   "from": 2019,
+   "to": 2022,
+   "team": "Scuderia Ferrari",
+   "wiki": "Mattia Binotto",
+   "source": "https://en.wikipedia.org/wiki/Scuderia_Ferrari#Team_principals_/_sporting_directors",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Fred Vasseur",
+   "from": 2023,
+   "to": 2026,
+   "team": "Scuderia Ferrari",
+   "wiki": "Fred Vasseur",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "team principal; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Aurelio Lampredi",
+   "from": 1950,
+   "to": 1955,
+   "team": "Scuderia Ferrari",
+   "wiki": "Aurelio Lampredi",
+   "source": "https://en.wikipedia.org/wiki/Aurelio_Lampredi",
+   "note": "chief designer (375, 500, 625)"
+  },
+  {
+   "role": "technical",
+   "name": "Vittorio Jano",
+   "from": 1956,
+   "to": 1957,
+   "team": "Scuderia Ferrari",
+   "wiki": "Vittorio Jano",
+   "source": "https://en.wikipedia.org/wiki/Vittorio_Jano",
+   "note": "consultant, Lancia-Ferrari D50 / 801"
+  },
+  {
+   "role": "technical",
+   "name": "Carlo Chiti",
+   "from": 1957,
+   "to": 1961,
+   "team": "Scuderia Ferrari",
+   "wiki": "Carlo Chiti",
+   "source": "https://en.wikipedia.org/wiki/Carlo_Chiti",
+   "note": "chief designer (246, 156 'sharknose'); left in 1961 walkout"
+  },
+  {
+   "role": "technical",
+   "name": "Mauro Forghieri",
+   "from": 1962,
+   "to": 1984,
+   "team": "Scuderia Ferrari",
+   "wiki": "Mauro Forghieri",
+   "source": "https://en.wikipedia.org/wiki/Mauro_Forghieri",
+   "note": "technical director; sidelined 1973 (Sandro Colombo) then returned"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1981,
+   "to": 1987,
+   "team": "Scuderia Ferrari",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "chassis designer/technical director, overlapping with Forghieri until 1984"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 1987,
+   "to": 1989,
+   "team": "Scuderia Ferrari",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "technical director (640, semi-automatic gearbox)"
+  },
+  {
+   "role": "technical",
+   "name": "Steve Nichols",
+   "from": 1990,
+   "to": 1991,
+   "team": "Scuderia Ferrari",
+   "wiki": "Steve Nichols",
+   "source": "https://en.wikipedia.org/wiki/Steve_Nichols",
+   "note": "chief designer with Enrique Scalabroni (641/642); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1992,
+   "to": 1993,
+   "team": "Scuderia Ferrari",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "second spell as technical director"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 1993,
+   "to": 1996,
+   "team": "Scuderia Ferrari",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "second spell, design office in UK (FDD)"
+  },
+  {
+   "role": "technical",
+   "name": "Ross Brawn",
+   "from": 1997,
+   "to": 2006,
+   "team": "Scuderia Ferrari",
+   "wiki": "Ross Brawn",
+   "source": "https://en.wikipedia.org/wiki/Ross_Brawn",
+   "note": "technical director; Rory Byrne chief designer 1997-2004"
+  },
+  {
+   "role": "technical",
+   "name": "Rory Byrne",
+   "from": 1997,
+   "to": 2004,
+   "team": "Scuderia Ferrari",
+   "wiki": "Rory Byrne",
+   "source": "https://en.wikipedia.org/wiki/Rory_Byrne",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Aldo Costa",
+   "from": 2007,
+   "to": 2011,
+   "team": "Scuderia Ferrari",
+   "wiki": "Aldo Costa",
+   "source": "https://en.wikipedia.org/wiki/Aldo_Costa",
+   "note": "chief designer from 2005, technical director 2007-2011 (Mario Almondo technical director 2007)"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Fry",
+   "from": 2011,
+   "to": 2014,
+   "team": "Scuderia Ferrari",
+   "wiki": "Pat Fry",
+   "source": "https://en.wikipedia.org/wiki/Pat_Fry",
+   "note": "technical director / director of chassis"
+  },
+  {
+   "role": "technical",
+   "name": "James Allison",
+   "from": 2013,
+   "to": 2016,
+   "team": "Scuderia Ferrari",
+   "wiki": "James Allison (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/James_Allison_%28motorsport%29",
+   "note": "chassis technical director, then technical director; left mid-2016"
+  },
+  {
+   "role": "technical",
+   "name": "Mattia Binotto",
+   "from": 2016,
+   "to": 2018,
+   "team": "Scuderia Ferrari",
+   "wiki": "Mattia Binotto",
+   "source": "https://en.wikipedia.org/wiki/Mattia_Binotto",
+   "note": "chief technical officer"
+  },
+  {
+   "role": "technical",
+   "name": "Simone Resta",
+   "from": 2019,
+   "to": 2020,
+   "team": "Scuderia Ferrari",
+   "wiki": "Simone Resta",
+   "source": "https://en.wikipedia.org/wiki/Simone_Resta",
+   "note": "chassis technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Enrico Cardile",
+   "from": 2021,
+   "to": 2024,
+   "team": "Scuderia Ferrari",
+   "wiki": "Enrico Cardile",
+   "source": "https://en.wikipedia.org/wiki/Enrico_Cardile",
+   "note": "chassis technical director; left for Aston Martin (announced July 2024)"
+  },
+  {
+   "role": "technical",
+   "name": "Loïc Serra",
+   "from": 2024,
+   "to": 2026,
+   "team": "Scuderia Ferrari",
+   "wiki": "Loïc Serra",
+   "source": "https://www.planetf1.com/news/ferrari-performance-chief-technical-dezoteux-suppliers-2026",
+   "note": "technical director (chassis) from Oct 2024; Enrico Gualtieri TD power unit; still in role 2026"
+  }
+ ],
+ "cooper": [
+  {
+   "role": "principal",
+   "name": "John Cooper",
+   "from": 1950,
+   "to": 1965,
+   "team": "Cooper",
+   "wiki": "John Cooper (car maker)",
+   "source": "https://en.wikipedia.org/wiki/John_Cooper_%28car_maker%29",
+   "note": "co-founder with father Charles Cooper; ran the works team"
+  },
+  {
+   "role": "principal",
+   "name": "Roy Salvadori",
+   "from": 1966,
+   "to": 1968,
+   "team": "Cooper",
+   "wiki": "Roy Salvadori",
+   "source": "https://en.wikipedia.org/wiki/Roy_Salvadori",
+   "note": "team manager after Chipstead Motor Group takeover (1965); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Owen Maddock",
+   "from": 1950,
+   "to": 1963,
+   "team": "Cooper",
+   "wiki": "Owen Maddock",
+   "source": "https://en.wikipedia.org/wiki/Owen_Maddock",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Derrick White",
+   "from": 1965,
+   "to": 1967,
+   "team": "Cooper",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+   "note": "chief designer (T81 Maserati); approximate"
+  }
+ ],
+ "hwm": [
+  {
+   "role": "principal",
+   "name": "John Heath",
+   "from": 1951,
+   "to": 1955,
+   "team": "HWM",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+   "note": "co-founder (with George Abecassis), ran team"
+  },
+  {
+   "role": "technical",
+   "name": "John Heath",
+   "from": 1951,
+   "to": 1955,
+   "team": "HWM",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+   "note": "designed the cars"
+  }
+ ],
+ "brm": [
+  {
+   "role": "principal",
+   "name": "Raymond Mays",
+   "from": 1951,
+   "to": 1961,
+   "team": "BRM",
+   "wiki": "Raymond Mays",
+   "source": "https://en.wikipedia.org/wiki/Raymond_Mays",
+   "note": "founder; Owen Organisation owned BRM from 1952"
+  },
+  {
+   "role": "principal",
+   "name": "Tony Rudd",
+   "from": 1962,
+   "to": 1969,
+   "team": "BRM",
+   "wiki": "Tony Rudd",
+   "source": "https://en.wikipedia.org/wiki/Tony_Rudd",
+   "note": "team manager and chief engineer after Mays/Berthon sidelined"
+  },
+  {
+   "role": "principal",
+   "name": "Louis Stanley",
+   "from": 1970,
+   "to": 1977,
+   "team": "BRM",
+   "wiki": "Louis Stanley",
+   "source": "https://en.wikipedia.org/wiki/Louis_Stanley",
+   "note": "ran the team (Stanley-BRM from 1974)"
+  },
+  {
+   "role": "technical",
+   "name": "Peter Berthon",
+   "from": 1951,
+   "to": 1961,
+   "team": "BRM",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Tony Rudd",
+   "from": 1962,
+   "to": 1969,
+   "team": "BRM",
+   "wiki": "Tony Rudd",
+   "source": "https://en.wikipedia.org/wiki/Tony_Rudd",
+   "note": "chief engineer (P57, H16)"
+  },
+  {
+   "role": "technical",
+   "name": "Tony Southgate",
+   "from": 1970,
+   "to": 1972,
+   "team": "BRM",
+   "wiki": "Tony Southgate",
+   "source": "https://en.wikipedia.org/wiki/Tony_Southgate",
+   "note": "chief designer (P153, P160)"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Pilbeam",
+   "from": 1973,
+   "to": 1976,
+   "team": "BRM",
+   "wiki": "Mike Pilbeam",
+   "source": "https://en.wikipedia.org/wiki/Mike_Pilbeam",
+   "note": "designer (P201); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Len Terry",
+   "from": 1977,
+   "to": 1977,
+   "team": "BRM",
+   "wiki": "Len Terry",
+   "source": "https://en.wikipedia.org/wiki/Len_Terry",
+   "note": "designer (P207); approximate"
+  }
+ ],
+ "gordini": [
+  {
+   "role": "principal",
+   "name": "Amédée Gordini",
+   "from": 1952,
+   "to": 1956,
+   "team": "Gordini",
+   "wiki": "Amédée Gordini",
+   "source": "https://en.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_Gordini",
+   "note": "founder"
+  },
+  {
+   "role": "technical",
+   "name": "Amédée Gordini",
+   "from": 1952,
+   "to": 1956,
+   "team": "Gordini",
+   "wiki": "Amédée Gordini",
+   "source": "https://en.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_Gordini",
+   "note": "designed the cars"
+  }
+ ],
+ "connaught": [
+  {
+   "role": "principal",
+   "name": "Rodney Clarke",
+   "from": 1952,
+   "to": 1957,
+   "team": "Connaught",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Connaught_Engineering",
+   "note": "co-founder (with Mike Oliver), backed by Kenneth McAlpine; works team folded 1957, later entries private"
+  },
+  {
+   "role": "technical",
+   "name": "Rodney Clarke",
+   "from": 1952,
+   "to": 1957,
+   "team": "Connaught",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Connaught_Engineering",
+   "note": "designer"
+  }
+ ],
+ "vanwall": [
+  {
+   "role": "principal",
+   "name": "Tony Vandervell",
+   "from": 1954,
+   "to": 1960,
+   "team": "Vanwall",
+   "wiki": "Tony Vandervell",
+   "source": "https://en.wikipedia.org/wiki/Tony_Vandervell",
+   "note": "owner; David Yorke team manager 1956-58"
+  },
+  {
+   "role": "technical",
+   "name": "Colin Chapman",
+   "from": 1956,
+   "to": 1958,
+   "team": "Vanwall",
+   "wiki": "Colin Chapman",
+   "source": "https://en.wikipedia.org/wiki/Colin_Chapman",
+   "note": "chassis designer, with Frank Costin (aerodynamics)"
+  }
+ ],
+ "porsche": [
+  {
+   "role": "principal",
+   "name": "Fritz Huschke von Hanstein",
+   "from": 1957,
+   "to": 1964,
+   "team": "Porsche",
+   "wiki": "Fritz Huschke von Hanstein",
+   "source": "https://en.wikipedia.org/wiki/Fritz_Huschke_von_Hanstein",
+   "note": "racing manager; works F1 team 1961-62, other years F2/private entries"
+  }
+ ],
+ "lotus": [
+  {
+   "role": "principal",
+   "name": "Colin Chapman",
+   "from": 1958,
+   "to": 1982,
+   "team": "Team Lotus",
+   "wiki": "Colin Chapman",
+   "source": "https://en.wikipedia.org/wiki/Colin_Chapman",
+   "note": "founder; died Dec 1982"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Warr",
+   "from": 1983,
+   "to": 1989,
+   "team": "Team Lotus",
+   "wiki": "Peter Warr",
+   "source": "https://en.wikipedia.org/wiki/Peter_Warr",
+   "note": "team principal after Chapman; resigned mid-1989"
+  },
+  {
+   "role": "principal",
+   "name": "Tony Rudd",
+   "from": 1989,
+   "to": 1990,
+   "team": "Team Lotus",
+   "wiki": "Tony Rudd",
+   "source": "https://en.wikipedia.org/wiki/Tony_Rudd",
+   "note": "executive chairman after Warr; approximate (with Rupert Manwaring team manager)"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Collins",
+   "from": 1991,
+   "to": 1994,
+   "team": "Team Lotus",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Team_Lotus",
+   "note": "co-owner with Peter Wright from end of 1990"
+  },
+  {
+   "role": "technical",
+   "name": "Colin Chapman",
+   "from": 1958,
+   "to": 1982,
+   "team": "Team Lotus",
+   "wiki": "Colin Chapman",
+   "source": "https://en.wikipedia.org/wiki/Colin_Chapman",
+   "note": "chief designer with assistants"
+  },
+  {
+   "role": "technical",
+   "name": "Maurice Philippe",
+   "from": 1967,
+   "to": 1972,
+   "team": "Team Lotus",
+   "wiki": "Maurice Philippe",
+   "source": "https://en.wikipedia.org/wiki/Maurice_Philippe",
+   "note": "designer (49 with Chapman, 63, 72)"
+  },
+  {
+   "role": "technical",
+   "name": "Ralph Bellamy",
+   "from": 1973,
+   "to": 1975,
+   "team": "Team Lotus",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Team_Lotus",
+   "note": "designer (76); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Peter Wright",
+   "from": 1976,
+   "to": 1979,
+   "team": "Team Lotus",
+   "wiki": "Peter Wright (engineer)",
+   "source": "https://en.wikipedia.org/wiki/Peter_Wright_%28engineer%29",
+   "note": "ground-effect aerodynamics (78/79), with Tony Rudd"
+  },
+  {
+   "role": "technical",
+   "name": "Martin Ogilvie",
+   "from": 1979,
+   "to": 1982,
+   "team": "Team Lotus",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Team_Lotus",
+   "note": "chief designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Gérard Ducarouge",
+   "from": 1983,
+   "to": 1988,
+   "team": "Team Lotus",
+   "wiki": "Gérard Ducarouge",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Ducarouge",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Frank Dernie",
+   "from": 1989,
+   "to": 1990,
+   "team": "Team Lotus",
+   "wiki": "Frank Dernie",
+   "source": "https://en.wikipedia.org/wiki/Frank_Dernie",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Chris Murphy",
+   "from": 1991,
+   "to": 1993,
+   "team": "Team Lotus",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Team_Lotus",
+   "note": "chief designer (102B, 107); approximate"
+  }
+ ],
+ "lola": [
+  {
+   "role": "principal",
+   "name": "Reg Parnell",
+   "from": 1962,
+   "to": 1963,
+   "team": "Lola",
+   "wiki": "Reg Parnell",
+   "source": "https://en.wikipedia.org/wiki/Reg_Parnell",
+   "note": "team manager of Bowmaker-Yeoman Racing (Lola works entry)"
+  },
+  {
+   "role": "principal",
+   "name": "Graham Hill",
+   "from": 1974,
+   "to": 1975,
+   "team": "Lola",
+   "wiki": "Graham Hill",
+   "source": "https://en.wikipedia.org/wiki/Graham_Hill",
+   "note": "Embassy Hill ran Lola T370 chassis"
+  },
+  {
+   "role": "principal",
+   "name": "Carl Haas",
+   "from": 1985,
+   "to": 1986,
+   "team": "Lola",
+   "wiki": "Carl Haas",
+   "source": "https://en.wikipedia.org/wiki/Carl_Haas",
+   "note": "Team Haas (USA), 'Haas Lola' (cars built by FORCE, not Lola)"
+  },
+  {
+   "role": "principal",
+   "name": "Gérard Larrousse",
+   "from": 1987,
+   "to": 1991,
+   "team": "Lola",
+   "wiki": "Gérard Larrousse",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Larrousse",
+   "note": "Larrousse team ran Lola chassis"
+  },
+  {
+   "role": "principal",
+   "name": "Giuseppe Lucchini",
+   "from": 1993,
+   "to": 1993,
+   "team": "Lola",
+   "wiki": "BMS Scuderia Italia",
+   "source": "https://en.wikipedia.org/wiki/BMS_Scuderia_Italia",
+   "note": "BMS Scuderia Italia ran Lola T93/30"
+  },
+  {
+   "role": "principal",
+   "name": "Eric Broadley",
+   "from": 1997,
+   "to": 1997,
+   "team": "Lola",
+   "wiki": "Eric Broadley",
+   "source": "https://en.wikipedia.org/wiki/Eric_Broadley",
+   "note": "MasterCard Lola works team, withdrew after one race"
+  },
+  {
+   "role": "technical",
+   "name": "Eric Broadley",
+   "from": 1962,
+   "to": 1997,
+   "team": "Lola",
+   "wiki": "Eric Broadley",
+   "source": "https://en.wikipedia.org/wiki/Eric_Broadley",
+   "note": "founder and chief designer of Lola Cars"
+  }
+ ],
+ "brabham": [
+  {
+   "role": "principal",
+   "name": "Jack Brabham",
+   "from": 1962,
+   "to": 1970,
+   "team": "Brabham",
+   "wiki": "Jack Brabham",
+   "source": "https://en.wikipedia.org/wiki/Jack_Brabham",
+   "note": "co-founder (with Ron Tauranac), owner-driver"
+  },
+  {
+   "role": "principal",
+   "name": "Ron Tauranac",
+   "from": 1970,
+   "to": 1971,
+   "team": "Brabham",
+   "wiki": "Ron Tauranac",
+   "source": "https://en.wikipedia.org/wiki/Ron_Tauranac",
+   "note": "sole owner after Brabham retired; sold to Ecclestone late 1971"
+  },
+  {
+   "role": "principal",
+   "name": "Bernie Ecclestone",
+   "from": 1972,
+   "to": 1987,
+   "team": "Brabham",
+   "wiki": "Bernie Ecclestone",
+   "source": "https://en.wikipedia.org/wiki/Bernie_Ecclestone",
+   "note": "owner"
+  },
+  {
+   "role": "principal",
+   "name": "Joachim Lüthi",
+   "from": 1989,
+   "to": 1989,
+   "team": "Brabham",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Brabham",
+   "note": "owner; arrested mid-1989"
+  },
+  {
+   "role": "principal",
+   "name": "Herbie Blash",
+   "from": 1989,
+   "to": 1990,
+   "team": "Brabham",
+   "wiki": "Herbie Blash",
+   "source": "https://en.wikipedia.org/wiki/Herbie_Blash",
+   "note": "team manager; approximate"
+  },
+  {
+   "role": "principal",
+   "name": "Koji Nakauchi",
+   "from": 1990,
+   "to": 1992,
+   "team": "Brabham",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Brabham",
+   "note": "Middlebridge Group owner; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Ron Tauranac",
+   "from": 1962,
+   "to": 1971,
+   "team": "Brabham",
+   "wiki": "Ron Tauranac",
+   "source": "https://en.wikipedia.org/wiki/Ron_Tauranac",
+   "note": "designer"
+  },
+  {
+   "role": "technical",
+   "name": "Gordon Murray",
+   "from": 1972,
+   "to": 1986,
+   "team": "Brabham",
+   "wiki": "Gordon Murray",
+   "source": "https://en.wikipedia.org/wiki/Gordon_Murray",
+   "note": "chief designer / technical director"
+  },
+  {
+   "role": "technical",
+   "name": "David North",
+   "from": 1987,
+   "to": 1987,
+   "team": "Brabham",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Brabham",
+   "note": "designer (BT56) with John Baldwin; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Sergio Rinland",
+   "from": 1989,
+   "to": 1991,
+   "team": "Brabham",
+   "wiki": "Sergio Rinland",
+   "source": "https://en.wikipedia.org/wiki/Sergio_Rinland",
+   "note": "designer (BT58, BT59/60); approximate"
+  }
+ ],
+ "lds": [
+  {
+   "role": "principal",
+   "name": "Doug Serrurier",
+   "from": 1962,
+   "to": 1968,
+   "team": "LDS",
+   "wiki": "Doug Serrurier",
+   "source": "https://en.wikipedia.org/wiki/Doug_Serrurier",
+   "note": "founder (Louis Douglas Serrurier)"
+  },
+  {
+   "role": "technical",
+   "name": "Doug Serrurier",
+   "from": 1962,
+   "to": 1968,
+   "team": "LDS",
+   "wiki": "Doug Serrurier",
+   "source": "https://en.wikipedia.org/wiki/Doug_Serrurier",
+   "note": "designer/builder"
+  }
+ ],
+ "honda~early": [
+  {
+   "role": "principal",
+   "name": "Yoshio Nakamura",
+   "from": 1964,
+   "to": 1968,
+   "team": "Honda",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Honda_in_Formula_One",
+   "note": "team manager/project leader"
+  },
+  {
+   "role": "technical",
+   "name": "Yoshio Nakamura",
+   "from": 1964,
+   "to": 1968,
+   "team": "Honda",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Honda_in_Formula_One",
+   "note": "project leader; 1967-68 cars developed with John Surtees and Lola (RA300 'Hondola')"
+  }
+ ],
+ "matra": [
+  {
+   "role": "principal",
+   "name": "Jean-Luc Lagardère",
+   "from": 1966,
+   "to": 1972,
+   "team": "Matra",
+   "wiki": "Jean-Luc Lagardère",
+   "source": "https://en.wikipedia.org/wiki/Jean-Luc_Lagard%C3%A8re",
+   "note": "head of Matra; works Equipe Matra Sports"
+  },
+  {
+   "role": "principal",
+   "name": "Ken Tyrrell",
+   "from": 1968,
+   "to": 1969,
+   "team": "Matra",
+   "wiki": "Ken Tyrrell",
+   "source": "https://en.wikipedia.org/wiki/Ken_Tyrrell",
+   "note": "Matra International (Tyrrell) ran Stewart's title-winning MS80"
+  },
+  {
+   "role": "technical",
+   "name": "Bernard Boyer",
+   "from": 1966,
+   "to": 1972,
+   "team": "Matra",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Matra",
+   "note": "chief designer"
+  }
+ ],
+ "march": [
+  {
+   "role": "principal",
+   "name": "Max Mosley",
+   "from": 1970,
+   "to": 1977,
+   "team": "March",
+   "wiki": "Max Mosley",
+   "source": "https://en.wikipedia.org/wiki/Max_Mosley",
+   "note": "co-founder, commercial and team head"
+  },
+  {
+   "role": "principal",
+   "name": "John Macdonald",
+   "from": 1981,
+   "to": 1982,
+   "team": "March",
+   "wiki": "March Engineering",
+   "source": "https://en.wikipedia.org/wiki/March_Engineering",
+   "note": "RAM-run March Grand Prix team"
+  },
+  {
+   "role": "principal",
+   "name": "Cesare Gariboldi",
+   "from": 1987,
+   "to": 1988,
+   "team": "March",
+   "wiki": "March Engineering",
+   "source": "https://en.wikipedia.org/wiki/March_Engineering",
+   "note": "team manager (died Jan 1989); Akira Akagi/Leyton House owner"
+  },
+  {
+   "role": "principal",
+   "name": "Akira Akagi",
+   "from": 1989,
+   "to": 1991,
+   "team": "Leyton House Racing",
+   "wiki": "Leyton House Racing",
+   "source": "https://en.wikipedia.org/wiki/Leyton_House_Racing",
+   "note": "owner of Leyton House; arrested Sept 1991; approximate"
+  },
+  {
+   "role": "principal",
+   "name": "Henny Vollenberg",
+   "from": 1992,
+   "to": 1992,
+   "team": "March",
+   "wiki": "March Engineering",
+   "source": "https://en.wikipedia.org/wiki/March_Engineering",
+   "note": "led 1992 March F1 revival; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Robin Herd",
+   "from": 1970,
+   "to": 1981,
+   "team": "March",
+   "wiki": "Robin Herd",
+   "source": "https://en.wikipedia.org/wiki/Robin_Herd",
+   "note": "co-founder and chief designer (also 1981 811); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Adrian Newey",
+   "from": 1987,
+   "to": 1990,
+   "team": "March / Leyton House",
+   "wiki": "Adrian Newey",
+   "source": "https://en.wikipedia.org/wiki/Adrian_Newey",
+   "note": "chief designer / technical director; dismissed mid-1990"
+  },
+  {
+   "role": "technical",
+   "name": "Gustav Brunner",
+   "from": 1990,
+   "to": 1991,
+   "team": "Leyton House Racing",
+   "wiki": "Gustav Brunner",
+   "source": "https://en.wikipedia.org/wiki/Gustav_Brunner",
+   "note": "technical director with Chris Murphy; approximate"
+  }
+ ],
+ "surtees": [
+  {
+   "role": "principal",
+   "name": "John Surtees",
+   "from": 1970,
+   "to": 1978,
+   "team": "Surtees",
+   "wiki": "John Surtees",
+   "source": "https://en.wikipedia.org/wiki/John_Surtees",
+   "note": "founder"
+  },
+  {
+   "role": "technical",
+   "name": "John Surtees",
+   "from": 1970,
+   "to": 1978,
+   "team": "Surtees",
+   "wiki": "John Surtees",
+   "source": "https://en.wikipedia.org/wiki/John_Surtees",
+   "note": "led design (with Peter Connew, Ken Sears); approximate"
+  }
+ ],
+ "mercedes": [
+  {
+   "role": "principal",
+   "name": "Ken Tyrrell",
+   "from": 1970,
+   "to": 1997,
+   "team": "Tyrrell",
+   "wiki": "Ken Tyrrell",
+   "source": "https://en.wikipedia.org/wiki/Ken_Tyrrell",
+   "note": "founder; team sold to British American Tobacco for 1998"
+  },
+  {
+   "role": "principal",
+   "name": "Craig Pollock",
+   "from": 1998,
+   "to": 2001,
+   "team": "Tyrrell / BAR",
+   "wiki": "Craig Pollock",
+   "source": "https://en.wikipedia.org/wiki/Craig_Pollock",
+   "note": "ran Tyrrell 1998 after BAT purchase, then BAR"
+  },
+  {
+   "role": "principal",
+   "name": "David Richards",
+   "from": 2002,
+   "to": 2004,
+   "team": "BAR",
+   "wiki": "David Richards (motorsport executive)",
+   "source": "https://en.wikipedia.org/wiki/David_Richards_%28motorsport_executive%29",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Nick Fry",
+   "from": 2005,
+   "to": 2007,
+   "team": "BAR / Honda",
+   "wiki": "Nick Fry",
+   "source": "https://en.wikipedia.org/wiki/Nick_Fry",
+   "note": "CEO/team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Ross Brawn",
+   "from": 2008,
+   "to": 2013,
+   "team": "Honda / Brawn / Mercedes",
+   "wiki": "Ross Brawn",
+   "source": "https://en.wikipedia.org/wiki/Ross_Brawn",
+   "note": "team principal; bought team as Brawn GP 2009; Mercedes TP 2010-13"
+  },
+  {
+   "role": "principal",
+   "name": "Toto Wolff",
+   "from": 2013,
+   "to": 2026,
+   "team": "Mercedes",
+   "wiki": "Toto Wolff",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "executive director 2013, team principal and CEO 2014-; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Derek Gardner",
+   "from": 1970,
+   "to": 1977,
+   "team": "Tyrrell",
+   "wiki": "Derek Gardner (designer)",
+   "source": "https://en.wikipedia.org/wiki/Derek_Gardner_%28designer%29",
+   "note": "designer (001-008, P34)"
+  },
+  {
+   "role": "technical",
+   "name": "Maurice Philippe",
+   "from": 1978,
+   "to": 1981,
+   "team": "Tyrrell",
+   "wiki": "Maurice Philippe",
+   "source": "https://en.wikipedia.org/wiki/Maurice_Philippe",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Brian Lisles",
+   "from": 1982,
+   "to": 1987,
+   "team": "Tyrrell",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+   "note": "chief designer/engineer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1988,
+   "to": 1990,
+   "team": "Tyrrell",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "technical director (019)"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1994,
+   "to": 1998,
+   "team": "Tyrrell",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "technical director, second spell"
+  },
+  {
+   "role": "technical",
+   "name": "Malcolm Oastler",
+   "from": 1999,
+   "to": 2001,
+   "team": "BAR",
+   "wiki": "Malcolm Oastler",
+   "source": "https://en.wikipedia.org/wiki/Malcolm_Oastler",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Geoff Willis",
+   "from": 2002,
+   "to": 2006,
+   "team": "BAR / Honda",
+   "wiki": "Geoff Willis",
+   "source": "https://en.wikipedia.org/wiki/Geoff_Willis",
+   "note": "technical director; left mid-2006"
+  },
+  {
+   "role": "technical",
+   "name": "Shuhei Nakamoto",
+   "from": 2006,
+   "to": 2007,
+   "team": "Honda",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+   "note": "senior technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Ross Brawn",
+   "from": 2008,
+   "to": 2009,
+   "team": "Honda / Brawn",
+   "wiki": "Ross Brawn",
+   "source": "https://en.wikipedia.org/wiki/Ross_Brawn",
+   "note": "team principal with overall technical lead; Jörg Zander deputy TD"
+  },
+  {
+   "role": "technical",
+   "name": "Bob Bell",
+   "from": 2011,
+   "to": 2013,
+   "team": "Mercedes",
+   "wiki": "Bob Bell (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Bob_Bell_%28motorsport%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Paddy Lowe",
+   "from": 2013,
+   "to": 2016,
+   "team": "Mercedes",
+   "wiki": "Paddy Lowe",
+   "source": "https://en.wikipedia.org/wiki/Paddy_Lowe",
+   "note": "executive director (technical)"
+  },
+  {
+   "role": "technical",
+   "name": "James Allison",
+   "from": 2017,
+   "to": 2021,
+   "team": "Mercedes",
+   "wiki": "James Allison (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/James_Allison_%28motorsport%29",
+   "note": "technical director, then CTO 2021"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Elliott",
+   "from": 2021,
+   "to": 2023,
+   "team": "Mercedes",
+   "wiki": "Mike Elliott (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Mike_Elliott_%28Formula_One%29",
+   "note": "technical director, swapped back with Allison April 2023"
+  },
+  {
+   "role": "technical",
+   "name": "James Allison",
+   "from": 2023,
+   "to": 2026,
+   "team": "Mercedes",
+   "wiki": "James Allison (motorsport)",
+   "source": "https://www.formula1.com/en/latest/article/james-allison-commits-future-to-mercedes-as-he-signs-long-term-contract.4PMh31ee6b2yeFtGnkMn1Z",
+   "note": "technical director; long-term extension Jan 2024; no change found in 2026"
+  }
+ ],
+ "wolf": [
+  {
+   "role": "principal",
+   "name": "Frank Williams",
+   "from": 1972,
+   "to": 1976,
+   "team": "Politoys / Iso-Marlboro / Williams / Wolf-Williams",
+   "wiki": "Frank Williams (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Frank_Williams_%28Formula_One%29",
+   "note": "Frank Williams Racing Cars; team manager under Walter Wolf 1976"
+  },
+  {
+   "role": "principal",
+   "name": "Walter Wolf",
+   "from": 1976,
+   "to": 1979,
+   "team": "Wolf-Williams / Wolf",
+   "wiki": "Walter Wolf",
+   "source": "https://en.wikipedia.org/wiki/Walter_Wolf",
+   "note": "owner"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Warr",
+   "from": 1977,
+   "to": 1979,
+   "team": "Wolf",
+   "wiki": "Peter Warr",
+   "source": "https://en.wikipedia.org/wiki/Peter_Warr",
+   "note": "team manager"
+  },
+  {
+   "role": "technical",
+   "name": "Len Bailey",
+   "from": 1972,
+   "to": 1972,
+   "team": "Politoys",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing",
+   "note": "designer (FX3); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "John Clarke",
+   "from": 1973,
+   "to": 1974,
+   "team": "Iso-Marlboro",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing",
+   "note": "designer (IR); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1976,
+   "to": 1979,
+   "team": "Wolf-Williams / Wolf",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "chief designer (WR1)"
+  }
+ ],
+ "shadow": [
+  {
+   "role": "principal",
+   "name": "Don Nichols",
+   "from": 1973,
+   "to": 1980,
+   "team": "Shadow",
+   "wiki": "Don Nichols",
+   "source": "https://en.wikipedia.org/wiki/Don_Nichols",
+   "note": "founder; sold to Teddy Yip during 1980"
+  },
+  {
+   "role": "principal",
+   "name": "Alan Rees",
+   "from": 1973,
+   "to": 1977,
+   "team": "Shadow",
+   "wiki": "Alan Rees (racing driver)",
+   "source": "https://en.wikipedia.org/wiki/Alan_Rees_%28racing_driver%29",
+   "note": "team manager; left to co-found Arrows"
+  },
+  {
+   "role": "technical",
+   "name": "Tony Southgate",
+   "from": 1973,
+   "to": 1977,
+   "team": "Shadow",
+   "wiki": "Tony Southgate",
+   "source": "https://en.wikipedia.org/wiki/Tony_Southgate",
+   "note": "chief designer (left for Lotus in 1976, returned 1977)"
+  }
+ ],
+ "ensign": [
+  {
+   "role": "principal",
+   "name": "Mo Nunn",
+   "from": 1973,
+   "to": 1982,
+   "team": "Ensign",
+   "wiki": "Mo Nunn",
+   "source": "https://en.wikipedia.org/wiki/Mo_Nunn",
+   "note": "founder"
+  },
+  {
+   "role": "technical",
+   "name": "Mo Nunn",
+   "from": 1973,
+   "to": 1982,
+   "team": "Ensign",
+   "wiki": "Mo Nunn",
+   "source": "https://en.wikipedia.org/wiki/Mo_Nunn",
+   "note": "designer; others contributed (Dave Baldwin, Ralph Bellamy)"
+  }
+ ],
+ "hesketh": [
+  {
+   "role": "principal",
+   "name": "Alexander Hesketh",
+   "from": 1974,
+   "to": 1975,
+   "team": "Hesketh",
+   "wiki": "Alexander Fermor-Hesketh, 3rd Baron Hesketh",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Fermor-Hesketh%2C_3rd_Baron_Hesketh",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Anthony Horsley",
+   "from": 1976,
+   "to": 1978,
+   "team": "Hesketh",
+   "wiki": "Hesketh Racing",
+   "source": "https://en.wikipedia.org/wiki/Hesketh_Racing",
+   "note": "team manager ('Bubbles' Horsley) after Lord Hesketh stopped funding"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1974,
+   "to": 1975,
+   "team": "Hesketh",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "designer (308)"
+  }
+ ],
+ "fittipaldi": [
+  {
+   "role": "principal",
+   "name": "Wilson Fittipaldi",
+   "from": 1975,
+   "to": 1982,
+   "team": "Fittipaldi",
+   "wiki": "Wilson Fittipaldi Júnior",
+   "source": "https://en.wikipedia.org/wiki/Wilson_Fittipaldi_J%C3%BAnior",
+   "note": "founder with brother Emerson"
+  },
+  {
+   "role": "technical",
+   "name": "Richard Divila",
+   "from": 1975,
+   "to": 1979,
+   "team": "Fittipaldi",
+   "wiki": "Richard Divila",
+   "source": "https://en.wikipedia.org/wiki/Richard_Divila",
+   "note": "designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Harvey Postlethwaite",
+   "from": 1980,
+   "to": 1980,
+   "team": "Fittipaldi",
+   "wiki": "Harvey Postlethwaite",
+   "source": "https://en.wikipedia.org/wiki/Harvey_Postlethwaite",
+   "note": "after Wolf assets merged"
+  }
+ ],
+ "prost": [
+  {
+   "role": "principal",
+   "name": "Guy Ligier",
+   "from": 1976,
+   "to": 1992,
+   "team": "Ligier",
+   "wiki": "Guy Ligier",
+   "source": "https://en.wikipedia.org/wiki/Guy_Ligier",
+   "note": "founder; sold to Cyril de Rouvre end of 1992"
+  },
+  {
+   "role": "principal",
+   "name": "Cyril de Rouvre",
+   "from": 1993,
+   "to": 1993,
+   "team": "Ligier",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Ligier",
+   "note": "owner; approximate"
+  },
+  {
+   "role": "principal",
+   "name": "Flavio Briatore",
+   "from": 1994,
+   "to": 1996,
+   "team": "Ligier",
+   "wiki": "Flavio Briatore",
+   "source": "https://en.wikipedia.org/wiki/Flavio_Briatore",
+   "note": "owner; Tom Walkinshaw ran team 1995"
+  },
+  {
+   "role": "principal",
+   "name": "Alain Prost",
+   "from": 1997,
+   "to": 2001,
+   "team": "Prost",
+   "wiki": "Alain Prost",
+   "source": "https://en.wikipedia.org/wiki/Alain_Prost",
+   "note": "bought Ligier, renamed Prost Grand Prix"
+  },
+  {
+   "role": "technical",
+   "name": "Gérard Ducarouge",
+   "from": 1976,
+   "to": 1981,
+   "team": "Ligier",
+   "wiki": "Gérard Ducarouge",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Ducarouge",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Michel Têtu",
+   "from": 1984,
+   "to": 1987,
+   "team": "Ligier",
+   "wiki": "Michel Têtu",
+   "source": "https://en.wikipedia.org/wiki/Michel_T%C3%AAtu",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Frank Dernie",
+   "from": 1993,
+   "to": 1994,
+   "team": "Ligier",
+   "wiki": "Frank Dernie",
+   "source": "https://en.wikipedia.org/wiki/Frank_Dernie",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Loic Bigois",
+   "from": 1995,
+   "to": 1998,
+   "team": "Ligier / Prost",
+   "wiki": "Loïc Bigois",
+   "source": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Bigois",
+   "note": "chief designer/technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Alan Jenkins",
+   "from": 1998,
+   "to": 1999,
+   "team": "Prost",
+   "wiki": "Alan Jenkins (engineer)",
+   "source": "https://en.wikipedia.org/wiki/Alan_Jenkins_%28engineer%29",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 2000,
+   "to": 2000,
+   "team": "Prost",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "technical consultant (B3 Technologies); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Henri Durand",
+   "from": 2001,
+   "to": 2001,
+   "team": "Prost",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Ligier",
+   "note": "technical director; approximate"
+  }
+ ],
+ "renault~early": [
+  {
+   "role": "principal",
+   "name": "Gérard Larrousse",
+   "from": 1977,
+   "to": 1984,
+   "team": "Renault",
+   "wiki": "Gérard Larrousse",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_Larrousse",
+   "note": "head of Renault Sport"
+  },
+  {
+   "role": "principal",
+   "name": "Gérard Toth",
+   "from": 1985,
+   "to": 1985,
+   "team": "Renault",
+   "wiki": "Renault in Formula One",
+   "source": "https://en.wikipedia.org/wiki/Renault_in_Formula_One",
+   "note": "Renault Sport head 1985; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "André de Cortanze",
+   "from": 1977,
+   "to": 1979,
+   "team": "Renault",
+   "wiki": "André de Cortanze",
+   "source": "https://en.wikipedia.org/wiki/Andr%C3%A9_de_Cortanze",
+   "note": "chassis designer"
+  },
+  {
+   "role": "technical",
+   "name": "Michel Têtu",
+   "from": 1979,
+   "to": 1985,
+   "team": "Renault",
+   "wiki": "Michel Têtu",
+   "source": "https://en.wikipedia.org/wiki/Michel_T%C3%AAtu",
+   "note": "chief designer; approximate end"
+  }
+ ],
+ "ats-wheels": [
+  {
+   "role": "principal",
+   "name": "Günter Schmid",
+   "from": 1978,
+   "to": 1984,
+   "team": "ATS",
+   "wiki": "Günter Schmid",
+   "source": "https://en.wikipedia.org/wiki/G%C3%BCnter_Schmid",
+   "note": "owner"
+  },
+  {
+   "role": "technical",
+   "name": "Gustav Brunner",
+   "from": 1981,
+   "to": 1984,
+   "team": "ATS",
+   "wiki": "Gustav Brunner",
+   "source": "https://en.wikipedia.org/wiki/Gustav_Brunner",
+   "note": "designer (D6/D7); approximate"
+  }
+ ],
+ "williams": [
+  {
+   "role": "principal",
+   "name": "Frank Williams",
+   "from": 1978,
+   "to": 2020,
+   "team": "Williams",
+   "wiki": "Frank Williams (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Frank_Williams_%28Formula_One%29",
+   "note": "founder and team principal; day-to-day passed to Claire Williams from 2013"
+  },
+  {
+   "role": "principal",
+   "name": "Claire Williams",
+   "from": 2013,
+   "to": 2020,
+   "team": "Williams",
+   "wiki": "Claire Williams",
+   "source": "https://en.wikipedia.org/wiki/Claire_Williams",
+   "note": "deputy team principal (de facto head); left after Dorilton takeover Sept 2020"
+  },
+  {
+   "role": "principal",
+   "name": "Simon Roberts",
+   "from": 2020,
+   "to": 2020,
+   "team": "Williams",
+   "wiki": "Simon Roberts (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Simon_Roberts_%28Formula_One%29",
+   "note": "acting team principal end of 2020"
+  },
+  {
+   "role": "principal",
+   "name": "Jost Capito",
+   "from": 2021,
+   "to": 2022,
+   "team": "Williams",
+   "wiki": "Jost Capito",
+   "source": "https://en.wikipedia.org/wiki/Jost_Capito",
+   "note": "CEO, also team principal from 2022"
+  },
+  {
+   "role": "principal",
+   "name": "James Vowles",
+   "from": 2023,
+   "to": 2026,
+   "team": "Williams",
+   "wiki": "James Vowles",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "team principal; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Patrick Head",
+   "from": 1978,
+   "to": 2004,
+   "team": "Williams",
+   "wiki": "Patrick Head",
+   "source": "https://en.wikipedia.org/wiki/Patrick_Head",
+   "note": "co-founder and technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Sam Michael",
+   "from": 2004,
+   "to": 2011,
+   "team": "Williams",
+   "wiki": "Sam Michael",
+   "source": "https://en.wikipedia.org/wiki/Sam_Michael",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Coughlan",
+   "from": 2011,
+   "to": 2013,
+   "team": "Williams",
+   "wiki": "Mike Coughlan",
+   "source": "https://en.wikipedia.org/wiki/Mike_Coughlan",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Symonds",
+   "from": 2013,
+   "to": 2016,
+   "team": "Williams",
+   "wiki": "Pat Symonds",
+   "source": "https://en.wikipedia.org/wiki/Pat_Symonds",
+   "note": "chief technical officer"
+  },
+  {
+   "role": "technical",
+   "name": "Paddy Lowe",
+   "from": 2017,
+   "to": 2019,
+   "team": "Williams",
+   "wiki": "Paddy Lowe",
+   "source": "https://en.wikipedia.org/wiki/Paddy_Lowe",
+   "note": "chief technical officer; left March 2019"
+  },
+  {
+   "role": "technical",
+   "name": "François-Xavier Demaison",
+   "from": 2021,
+   "to": 2023,
+   "team": "Williams",
+   "wiki": null,
+   "source": "https://www.formula1.com/en/latest/article.breaking-williams-appoint-volkswagens-demaison-as-new-technical-director.1gIWQq6DZkwFVtLHPZpwyB.html",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Fry",
+   "from": 2023,
+   "to": 2026,
+   "team": "Williams",
+   "wiki": "Pat Fry",
+   "source": "https://motorsport.com/all/news/ex-mercedes-engineer-milner-joins-williams/10811702/",
+   "note": "chief technical officer from Nov 2023; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Matt Harman",
+   "from": 2026,
+   "to": 2026,
+   "team": "Williams",
+   "wiki": null,
+   "source": "https://motorsport.com/all/news/ex-mercedes-engineer-milner-joins-williams/10811702/",
+   "note": "joined 2024 as design director; titled technical director by April 2026 (under CTO Fry)"
+  }
+ ],
+ "arrows": [
+  {
+   "role": "principal",
+   "name": "Jackie Oliver",
+   "from": 1978,
+   "to": 1998,
+   "team": "Arrows / Footwork",
+   "wiki": "Jackie Oliver",
+   "source": "https://en.wikipedia.org/wiki/Jackie_Oliver",
+   "note": "co-founder and team principal (Footwork ownership by Wataru Ohashi 1990-93)"
+  },
+  {
+   "role": "principal",
+   "name": "Tom Walkinshaw",
+   "from": 1996,
+   "to": 2002,
+   "team": "Arrows",
+   "wiki": "Tom Walkinshaw",
+   "source": "https://en.wikipedia.org/wiki/Tom_Walkinshaw",
+   "note": "bought controlling stake in 1996; team collapsed 2002"
+  },
+  {
+   "role": "technical",
+   "name": "Tony Southgate",
+   "from": 1978,
+   "to": 1979,
+   "team": "Arrows",
+   "wiki": "Tony Southgate",
+   "source": "https://en.wikipedia.org/wiki/Tony_Southgate",
+   "note": "designer (FA1, A1)"
+  },
+  {
+   "role": "technical",
+   "name": "Dave Wass",
+   "from": 1980,
+   "to": 1984,
+   "team": "Arrows",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International",
+   "note": "chief designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Ross Brawn",
+   "from": 1985,
+   "to": 1989,
+   "team": "Arrows",
+   "wiki": "Ross Brawn",
+   "source": "https://en.wikipedia.org/wiki/Ross_Brawn",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Alan Jenkins",
+   "from": 1989,
+   "to": 1995,
+   "team": "Arrows / Footwork",
+   "wiki": "Alan Jenkins (engineer)",
+   "source": "https://en.wikipedia.org/wiki/Alan_Jenkins_%28engineer%29",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Frank Dernie",
+   "from": 1996,
+   "to": 1996,
+   "team": "Arrows",
+   "wiki": "Frank Dernie",
+   "source": "https://en.wikipedia.org/wiki/Frank_Dernie",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 1997,
+   "to": 1998,
+   "team": "Arrows",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Coughlan",
+   "from": 1999,
+   "to": 2002,
+   "team": "Arrows",
+   "wiki": "Mike Coughlan",
+   "source": "https://en.wikipedia.org/wiki/Mike_Coughlan",
+   "note": "technical director (with Eghbal Hamidy); approximate"
+  }
+ ],
+ "fondmetal": [
+  {
+   "role": "principal",
+   "name": "Enzo Osella",
+   "from": 1980,
+   "to": 1990,
+   "team": "Osella",
+   "wiki": "Enzo Osella",
+   "source": "https://en.wikipedia.org/wiki/Enzo_Osella",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Gabriele Rumi",
+   "from": 1991,
+   "to": 1992,
+   "team": "Fondmetal",
+   "wiki": "Gabriele Rumi",
+   "source": "https://en.wikipedia.org/wiki/Gabriele_Rumi",
+   "note": "owner of Fondmetal, took over Osella"
+  },
+  {
+   "role": "technical",
+   "name": "Giorgio Stirano",
+   "from": 1980,
+   "to": 1982,
+   "team": "Osella",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Osella",
+   "note": "designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Sergio Rinland",
+   "from": 1992,
+   "to": 1992,
+   "team": "Fondmetal",
+   "wiki": "Sergio Rinland",
+   "source": "https://en.wikipedia.org/wiki/Sergio_Rinland",
+   "note": "designer (GR02)"
+  }
+ ],
+ "alpine": [
+  {
+   "role": "principal",
+   "name": "Alex Hawkridge",
+   "from": 1981,
+   "to": 1985,
+   "team": "Toleman",
+   "wiki": "Toleman",
+   "source": "https://en.wikipedia.org/wiki/Toleman",
+   "note": "managing director; Ted Toleman owner"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Collins",
+   "from": 1986,
+   "to": 1988,
+   "team": "Benetton",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+   "note": "team manager"
+  },
+  {
+   "role": "principal",
+   "name": "Flavio Briatore",
+   "from": 1989,
+   "to": 1997,
+   "team": "Benetton",
+   "wiki": "Flavio Briatore",
+   "source": "https://en.wikipedia.org/wiki/Flavio_Briatore",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "David Richards",
+   "from": 1998,
+   "to": 1998,
+   "team": "Benetton",
+   "wiki": "David Richards (motorsport executive)",
+   "source": "https://en.wikipedia.org/wiki/David_Richards_%28motorsport_executive%29",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Rocco Benetton",
+   "from": 1998,
+   "to": 2000,
+   "team": "Benetton",
+   "wiki": "Rocco Benetton",
+   "source": "https://en.wikipedia.org/wiki/Rocco_Benetton",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Flavio Briatore",
+   "from": 2000,
+   "to": 2009,
+   "team": "Benetton / Renault",
+   "wiki": "Flavio Briatore",
+   "source": "https://en.wikipedia.org/wiki/Flavio_Briatore",
+   "note": "team principal; left Sept 2009 (Crashgate)"
+  },
+  {
+   "role": "principal",
+   "name": "Bob Bell",
+   "from": 2009,
+   "to": 2009,
+   "team": "Renault",
+   "wiki": "Bob Bell (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Bob_Bell_%28motorsport%29",
+   "note": "acting team principal end of 2009"
+  },
+  {
+   "role": "principal",
+   "name": "Eric Boullier",
+   "from": 2010,
+   "to": 2013,
+   "team": "Renault / Lotus",
+   "wiki": "Éric Boullier",
+   "source": "https://en.wikipedia.org/wiki/%C3%89ric_Boullier",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Gerard Lopez",
+   "from": 2014,
+   "to": 2015,
+   "team": "Lotus",
+   "wiki": "Gérard López",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A9rard_L%C3%B3pez",
+   "note": "owner and team principal (Federico Gastaldi deputy)"
+  },
+  {
+   "role": "principal",
+   "name": "Fred Vasseur",
+   "from": 2016,
+   "to": 2016,
+   "team": "Renault",
+   "wiki": "Fred Vasseur",
+   "source": "https://en.wikipedia.org/wiki/Fred_Vasseur",
+   "note": "team principal; Cyril Abiteboul managing director"
+  },
+  {
+   "role": "principal",
+   "name": "Cyril Abiteboul",
+   "from": 2016,
+   "to": 2020,
+   "team": "Renault",
+   "wiki": "Cyril Abiteboul",
+   "source": "https://en.wikipedia.org/wiki/Cyril_Abiteboul",
+   "note": "managing director / team principal 2017-2020"
+  },
+  {
+   "role": "principal",
+   "name": "Davide Brivio",
+   "from": 2021,
+   "to": 2021,
+   "team": "Alpine",
+   "wiki": "Davide Brivio (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Davide_Brivio_(motorsport)",
+   "note": "racing director (Laurent Rossi CEO)"
+  },
+  {
+   "role": "principal",
+   "name": "Otmar Szafnauer",
+   "from": 2022,
+   "to": 2023,
+   "team": "Alpine",
+   "wiki": "Otmar Szafnauer",
+   "source": "https://en.wikipedia.org/wiki/Otmar_Szafnauer",
+   "note": "team principal; left July 2023"
+  },
+  {
+   "role": "principal",
+   "name": "Bruno Famin",
+   "from": 2023,
+   "to": 2024,
+   "team": "Alpine",
+   "wiki": "Bruno Famin",
+   "source": "https://en.wikipedia.org/wiki/Bruno_Famin",
+   "note": "interim, then team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Oliver Oakes",
+   "from": 2024,
+   "to": 2025,
+   "team": "Alpine",
+   "wiki": "Oliver Oakes",
+   "source": "https://en.wikipedia.org/wiki/Oliver_Oakes",
+   "note": "team principal; resigned May 2025"
+  },
+  {
+   "role": "principal",
+   "name": "Flavio Briatore",
+   "from": 2025,
+   "to": 2026,
+   "team": "Alpine",
+   "wiki": "Flavio Briatore",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "executive advisor acting as team principal (Steve Nielsen managing director); still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Rory Byrne",
+   "from": 1981,
+   "to": 1991,
+   "team": "Toleman / Benetton",
+   "wiki": "Rory Byrne",
+   "source": "https://en.wikipedia.org/wiki/Rory_Byrne",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 1989,
+   "to": 1991,
+   "team": "Benetton",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Ross Brawn",
+   "from": 1991,
+   "to": 1996,
+   "team": "Benetton",
+   "wiki": "Ross Brawn",
+   "source": "https://en.wikipedia.org/wiki/Ross_Brawn",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Symonds",
+   "from": 1997,
+   "to": 2000,
+   "team": "Benetton",
+   "wiki": "Pat Symonds",
+   "source": "https://en.wikipedia.org/wiki/Pat_Symonds",
+   "note": "technical director (Nick Wirth chief designer 1997-98); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Gascoyne",
+   "from": 2001,
+   "to": 2003,
+   "team": "Benetton / Renault",
+   "wiki": "Mike Gascoyne",
+   "source": "https://en.wikipedia.org/wiki/Mike_Gascoyne",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Bob Bell",
+   "from": 2003,
+   "to": 2009,
+   "team": "Renault",
+   "wiki": "Bob Bell (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Bob_Bell_%28motorsport%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "James Allison",
+   "from": 2009,
+   "to": 2013,
+   "team": "Renault / Lotus",
+   "wiki": "James Allison (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/James_Allison_%28motorsport%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Nick Chester",
+   "from": 2013,
+   "to": 2018,
+   "team": "Lotus / Renault",
+   "wiki": "Nick Chester",
+   "source": "https://en.wikipedia.org/wiki/Nick_Chester",
+   "note": "technical director (chassis)"
+  },
+  {
+   "role": "technical",
+   "name": "Bob Bell",
+   "from": 2016,
+   "to": 2017,
+   "team": "Renault",
+   "wiki": "Bob Bell (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Bob_Bell_%28motorsport%29",
+   "note": "chief technical officer"
+  },
+  {
+   "role": "technical",
+   "name": "Marcin Budkowski",
+   "from": 2018,
+   "to": 2021,
+   "team": "Renault / Alpine",
+   "wiki": "Marcin Budkowski",
+   "source": "https://en.wikipedia.org/wiki/Marcin_Budkowski",
+   "note": "executive director"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Fry",
+   "from": 2020,
+   "to": 2023,
+   "team": "Renault / Alpine",
+   "wiki": "Pat Fry",
+   "source": "https://en.wikipedia.org/wiki/Pat_Fry",
+   "note": "chief technical officer"
+  },
+  {
+   "role": "technical",
+   "name": "Matt Harman",
+   "from": 2023,
+   "to": 2024,
+   "team": "Alpine",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+   "note": "technical director; resigned July 2024"
+  },
+  {
+   "role": "technical",
+   "name": "David Sanchez",
+   "from": 2025,
+   "to": 2026,
+   "team": "Alpine",
+   "wiki": null,
+   "source": "https://au.motorsport.com/f1/news/sanchez-joins-alpine-as-f1-technical-director-after-mclaren-exit/10605597/",
+   "note": "executive technical director; still in role 2026, reporting to new CTO"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Elliott",
+   "from": 2026,
+   "to": 2026,
+   "team": "Alpine",
+   "wiki": "Mike Elliott (Formula One)",
+   "source": "https://racer.com/2026/09/17/former-mercedes-technical-director-elliott-joins-alpine-as-cto",
+   "note": "chief technical officer, announced 17 Sept 2026 (new role)"
+  }
+ ],
+ "racing-bulls": [
+  {
+   "role": "principal",
+   "name": "Giancarlo Minardi",
+   "from": 1985,
+   "to": 2000,
+   "team": "Minardi",
+   "wiki": "Giancarlo Minardi",
+   "source": "https://en.wikipedia.org/wiki/Giancarlo_Minardi",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Paul Stoddart",
+   "from": 2001,
+   "to": 2005,
+   "team": "Minardi",
+   "wiki": "Paul Stoddart",
+   "source": "https://en.wikipedia.org/wiki/Paul_Stoddart",
+   "note": "owner and team principal; sold to Red Bull"
+  },
+  {
+   "role": "principal",
+   "name": "Franz Tost",
+   "from": 2006,
+   "to": 2023,
+   "team": "Toro Rosso / AlphaTauri",
+   "wiki": "Franz Tost",
+   "source": "https://en.wikipedia.org/wiki/Franz_Tost",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Laurent Mekies",
+   "from": 2024,
+   "to": 2025,
+   "team": "RB / Racing Bulls",
+   "wiki": "Laurent Mekies",
+   "source": "https://en.wikipedia.org/wiki/Laurent_Mekies",
+   "note": "team principal; moved to Red Bull Racing July 2025"
+  },
+  {
+   "role": "principal",
+   "name": "Alan Permane",
+   "from": 2025,
+   "to": 2026,
+   "team": "Racing Bulls",
+   "wiki": "Alan Permane",
+   "source": "https://racer.com/2026/11/06/permane-to-stay-as-racing-bulls-team-principal-through-2031",
+   "note": "team principal from July 2025; contract extended to 2031 (Nov 2026)"
+  },
+  {
+   "role": "technical",
+   "name": "Giacomo Caliri",
+   "from": 1985,
+   "to": 1988,
+   "team": "Minardi",
+   "wiki": "Giacomo Caliri",
+   "source": "https://en.wikipedia.org/wiki/Giacomo_Caliri",
+   "note": "technical director (Studio Fly)"
+  },
+  {
+   "role": "technical",
+   "name": "Aldo Costa",
+   "from": 1989,
+   "to": 1995,
+   "team": "Minardi",
+   "wiki": "Aldo Costa",
+   "source": "https://en.wikipedia.org/wiki/Aldo_Costa",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Gabriele Tredozi",
+   "from": 1996,
+   "to": 1998,
+   "team": "Minardi",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Minardi#Heads_of_Minardi_F1",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Gustav Brunner",
+   "from": 1999,
+   "to": 2000,
+   "team": "Minardi",
+   "wiki": "Gustav Brunner",
+   "source": "https://en.wikipedia.org/wiki/Minardi#Heads_of_Minardi_F1",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Gabriele Tredozi",
+   "from": 2001,
+   "to": 2005,
+   "team": "Minardi",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Minardi#Heads_of_Minardi_F1",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Giorgio Ascanelli",
+   "from": 2007,
+   "to": 2012,
+   "team": "Toro Rosso",
+   "wiki": "Giorgio Ascanelli",
+   "source": "https://en.wikipedia.org/wiki/Giorgio_Ascanelli",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2012,
+   "to": 2018,
+   "team": "Toro Rosso",
+   "wiki": "James Key (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/James_Key_%28Formula_One%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Jody Egginton",
+   "from": 2019,
+   "to": 2025,
+   "team": "Toro Rosso / AlphaTauri / RB",
+   "wiki": "Jody Egginton",
+   "source": "https://www.formula1.com/en/latest/article/racing-bulls-announce-technical-team-changes-ahead-of-2025-f1-season.3pIvvHQdsaQkiwDAANe8il",
+   "note": "technical director; left end of March 2025"
+  },
+  {
+   "role": "technical",
+   "name": "Tim Goss",
+   "from": 2025,
+   "to": 2026,
+   "team": "Racing Bulls",
+   "wiki": "Tim Goss",
+   "source": "https://www.formula1.com/en/latest/article/racing-bulls-announce-technical-team-changes-ahead-of-2025-f1-season.3pIvvHQdsaQkiwDAANe8il",
+   "note": "chief technical officer; took over Egginton's duties 2025"
+  },
+  {
+   "role": "technical",
+   "name": "Dan Fallows",
+   "from": 2026,
+   "to": 2026,
+   "team": "Racing Bulls",
+   "wiki": "Dan Fallows",
+   "source": "https://www.grandprix247.com/formula-1-news/dan-fallows-joins-visa-cash-app-racing-bulls-formula-1-team-as-technical-director",
+   "note": "technical director from April 2026 (announced 23 Jan 2026)"
+  }
+ ],
+ "zakspeed": [
+  {
+   "role": "principal",
+   "name": "Erich Zakowski",
+   "from": 1985,
+   "to": 1989,
+   "team": "Zakspeed",
+   "wiki": "Erich Zakowski",
+   "source": "https://en.wikipedia.org/wiki/Erich_Zakowski",
+   "note": "founder"
+  },
+  {
+   "role": "technical",
+   "name": "Paul Brown",
+   "from": 1985,
+   "to": 1987,
+   "team": "Zakspeed",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Zakspeed",
+   "note": "chief designer; approximate"
+  }
+ ],
+ "ags": [
+  {
+   "role": "principal",
+   "name": "Henri Julien",
+   "from": 1986,
+   "to": 1988,
+   "team": "AGS",
+   "wiki": "Henri Julien (motor sports)",
+   "source": "https://en.wikipedia.org/wiki/Henri_Julien_%28motor_sports%29",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Cyril de Rouvre",
+   "from": 1989,
+   "to": 1990,
+   "team": "AGS",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives",
+   "note": "owner; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Christian Vanderpleyn",
+   "from": 1986,
+   "to": 1990,
+   "team": "AGS",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives",
+   "note": "chief designer; approximate"
+  }
+ ],
+ "andrea-moda": [
+  {
+   "role": "principal",
+   "name": "Enzo Coloni",
+   "from": 1987,
+   "to": 1991,
+   "team": "Coloni",
+   "wiki": "Enzo Coloni",
+   "source": "https://en.wikipedia.org/wiki/Enzo_Coloni",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Andrea Sassetti",
+   "from": 1992,
+   "to": 1992,
+   "team": "Andrea Moda",
+   "wiki": "Andrea Moda Formula",
+   "source": "https://en.wikipedia.org/wiki/Andrea_Moda_Formula",
+   "note": "owner"
+  },
+  {
+   "role": "technical",
+   "name": "Nick Wirth",
+   "from": 1992,
+   "to": 1992,
+   "team": "Andrea Moda",
+   "wiki": "Nick Wirth",
+   "source": "https://en.wikipedia.org/wiki/Nick_Wirth",
+   "note": "S921 based on Simtek design"
+  }
+ ],
+ "dallara": [
+  {
+   "role": "principal",
+   "name": "Giuseppe Lucchini",
+   "from": 1988,
+   "to": 1992,
+   "team": "Dallara",
+   "wiki": "BMS Scuderia Italia",
+   "source": "https://en.wikipedia.org/wiki/BMS_Scuderia_Italia",
+   "note": "owner of BMS Scuderia Italia, which ran the Dallara chassis"
+  },
+  {
+   "role": "technical",
+   "name": "Giampaolo Dallara",
+   "from": 1988,
+   "to": 1992,
+   "team": "Dallara",
+   "wiki": "Giampaolo Dallara",
+   "source": "https://en.wikipedia.org/wiki/Giampaolo_Dallara",
+   "note": "founder of Dallara, designer"
+  }
+ ],
+ "aston-martin": [
+  {
+   "role": "principal",
+   "name": "Eddie Jordan",
+   "from": 1991,
+   "to": 2004,
+   "team": "Jordan",
+   "wiki": "Eddie Jordan",
+   "source": "https://en.wikipedia.org/wiki/Eddie_Jordan",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Colin Kolles",
+   "from": 2005,
+   "to": 2008,
+   "team": "Jordan / Midland / Spyker / Force India",
+   "wiki": "Colin Kolles",
+   "source": "https://en.wikipedia.org/wiki/Colin_Kolles",
+   "note": "team principal under Midland, Spyker and early Force India"
+  },
+  {
+   "role": "principal",
+   "name": "Vijay Mallya",
+   "from": 2008,
+   "to": 2018,
+   "team": "Force India",
+   "wiki": "Vijay Mallya",
+   "source": "https://en.wikipedia.org/wiki/Vijay_Mallya",
+   "note": "owner/team principal (Bob Fernley deputy)"
+  },
+  {
+   "role": "principal",
+   "name": "Otmar Szafnauer",
+   "from": 2018,
+   "to": 2021,
+   "team": "Racing Point / Aston Martin",
+   "wiki": "Otmar Szafnauer",
+   "source": "https://en.wikipedia.org/wiki/Otmar_Szafnauer",
+   "note": "team principal after mid-2018 administration"
+  },
+  {
+   "role": "principal",
+   "name": "Mike Krack",
+   "from": 2022,
+   "to": 2024,
+   "team": "Aston Martin",
+   "wiki": "Mike Krack",
+   "source": "https://en.wikipedia.org/wiki/Mike_Krack",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Andy Cowell",
+   "from": 2025,
+   "to": 2025,
+   "team": "Aston Martin",
+   "wiki": "Andy Cowell",
+   "source": "https://en.wikipedia.org/wiki/Andy_Cowell",
+   "note": "CEO and team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Adrian Newey",
+   "from": 2026,
+   "to": 2026,
+   "team": "Aston Martin",
+   "wiki": "Adrian Newey",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "team principal and managing technical partner for 2026; Jonathan Wheatley widely reported to take over for 2027 (not confirmed)"
+  },
+  {
+   "role": "technical",
+   "name": "Gary Anderson",
+   "from": 1991,
+   "to": 1998,
+   "team": "Jordan",
+   "wiki": "Gary Anderson (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Gary_Anderson_(motorsport)",
+   "note": "chief designer / technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Gascoyne",
+   "from": 1998,
+   "to": 2000,
+   "team": "Jordan",
+   "wiki": "Mike Gascoyne",
+   "source": "https://en.wikipedia.org/wiki/Mike_Gascoyne",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Eghbal Hamidy",
+   "from": 2001,
+   "to": 2002,
+   "team": "Jordan",
+   "wiki": "Eghbal Hamidy",
+   "source": "https://en.wikipedia.org/wiki/Eghbal_Hamidy",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Gary Anderson",
+   "from": 2003,
+   "to": 2004,
+   "team": "Jordan",
+   "wiki": "Gary Anderson (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Gary_Anderson_(motorsport)",
+   "note": "technical director, second spell; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2005,
+   "to": 2010,
+   "team": "Jordan / Midland / Spyker / Force India",
+   "wiki": "James Key (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/James_Key_%28Formula_One%29",
+   "note": "technical director (Mike Gascoyne CTO 2007-08)"
+  },
+  {
+   "role": "technical",
+   "name": "Andrew Green",
+   "from": 2010,
+   "to": 2021,
+   "team": "Force India / Racing Point / Aston Martin",
+   "wiki": "Andrew Green (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Andrew_Green_%28Formula_One%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Dan Fallows",
+   "from": 2022,
+   "to": 2024,
+   "team": "Aston Martin",
+   "wiki": "Dan Fallows",
+   "source": "https://en.wikipedia.org/wiki/Dan_Fallows",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Enrico Cardile",
+   "from": 2025,
+   "to": 2026,
+   "team": "Aston Martin",
+   "wiki": "Enrico Cardile",
+   "source": "https://www.formula1.com/en/latest/article/enrico-cardile-on-aston-martins-2026-ambitions-and-working-with-adrian-newey.4ivnzRgRiU2YZYXVLeJ9Xx",
+   "note": "chief technical officer, started Aug 2025 after Ferrari gardening leave"
+  },
+  {
+   "role": "technical",
+   "name": "Adrian Newey",
+   "from": 2025,
+   "to": 2026,
+   "team": "Aston Martin",
+   "wiki": "Adrian Newey",
+   "source": "https://www.formula1.com/en/latest/article/newey-embarks-on-his-first-official-day-at-aston-martin.2Y669PtuTnEZ5jg0nlIRsz",
+   "note": "managing technical partner from March 2025"
+  }
+ ],
+ "audi": [
+  {
+   "role": "principal",
+   "name": "Peter Sauber",
+   "from": 1993,
+   "to": 2005,
+   "team": "Sauber",
+   "wiki": "Peter Sauber",
+   "source": "https://en.wikipedia.org/wiki/Peter_Sauber",
+   "note": "founder"
+  },
+  {
+   "role": "principal",
+   "name": "Mario Theissen",
+   "from": 2006,
+   "to": 2009,
+   "team": "BMW Sauber",
+   "wiki": "Mario Theissen",
+   "source": "https://en.wikipedia.org/wiki/Mario_Theissen",
+   "note": "BMW Motorsport director"
+  },
+  {
+   "role": "principal",
+   "name": "Peter Sauber",
+   "from": 2010,
+   "to": 2012,
+   "team": "Sauber",
+   "wiki": "Peter Sauber",
+   "source": "https://en.wikipedia.org/wiki/Peter_Sauber",
+   "note": "bought team back from BMW"
+  },
+  {
+   "role": "principal",
+   "name": "Monisha Kaltenborn",
+   "from": 2012,
+   "to": 2017,
+   "team": "Sauber",
+   "wiki": "Monisha Kaltenborn",
+   "source": "https://en.wikipedia.org/wiki/Monisha_Kaltenborn",
+   "note": "team principal; left June 2017"
+  },
+  {
+   "role": "principal",
+   "name": "Fred Vasseur",
+   "from": 2017,
+   "to": 2022,
+   "team": "Sauber / Alfa Romeo",
+   "wiki": "Fred Vasseur",
+   "source": "https://en.wikipedia.org/wiki/Fred_Vasseur",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Alessandro Alunni Bravi",
+   "from": 2023,
+   "to": 2024,
+   "team": "Alfa Romeo / Kick Sauber",
+   "wiki": "Alessandro Alunni Bravi",
+   "source": "https://en.wikipedia.org/wiki/Alessandro_Alunni_Bravi",
+   "note": "team representative (Andreas Seidl CEO)"
+  },
+  {
+   "role": "principal",
+   "name": "Mattia Binotto",
+   "from": 2024,
+   "to": 2025,
+   "team": "Kick Sauber",
+   "wiki": "Mattia Binotto",
+   "source": "https://en.wikipedia.org/wiki/Mattia_Binotto",
+   "note": "head of Audi F1 project, from Aug 2024"
+  },
+  {
+   "role": "principal",
+   "name": "Jonathan Wheatley",
+   "from": 2025,
+   "to": 2026,
+   "team": "Kick Sauber / Audi",
+   "wiki": "Jonathan Wheatley",
+   "source": "https://www.audi.com/en/media-releases/new-management-structure-for-the-audi-f1-project-17076",
+   "note": "team principal from April 2025; left March 2026"
+  },
+  {
+   "role": "principal",
+   "name": "Mattia Binotto",
+   "from": 2026,
+   "to": 2026,
+   "team": "Audi",
+   "wiki": "Mattia Binotto",
+   "source": "https://www.audi.com/en/media-releases/new-management-structure-for-the-audi-f1-project-17076",
+   "note": "head of Audi F1 project, also team principal since March 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Leo Ress",
+   "from": 1993,
+   "to": 1999,
+   "team": "Sauber",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Sauber_Motorsport",
+   "note": "chief designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Willy Rampf",
+   "from": 2000,
+   "to": 2010,
+   "team": "Sauber / BMW Sauber",
+   "wiki": "Willy Rampf",
+   "source": "https://en.wikipedia.org/wiki/Willy_Rampf",
+   "note": "technical director; approximate start"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2010,
+   "to": 2012,
+   "team": "Sauber",
+   "wiki": "James Key (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/James_Key_%28Formula_One%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Matt Morris",
+   "from": 2012,
+   "to": 2013,
+   "team": "Sauber",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Sauber_Motorsport",
+   "note": "chief designer/technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Mark Smith",
+   "from": 2014,
+   "to": 2016,
+   "team": "Sauber",
+   "wiki": "Mark Smith (racing engineer)",
+   "source": "https://en.wikipedia.org/wiki/Mark_Smith_%28racing_engineer%29",
+   "note": "technical director; uncertain"
+  },
+  {
+   "role": "technical",
+   "name": "Jörg Zander",
+   "from": 2017,
+   "to": 2018,
+   "team": "Sauber",
+   "wiki": "Jörg Zander",
+   "source": "https://en.wikipedia.org/wiki/J%C3%B6rg_Zander",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Simone Resta",
+   "from": 2018,
+   "to": 2019,
+   "team": "Sauber / Alfa Romeo",
+   "wiki": "Simone Resta",
+   "source": "https://en.wikipedia.org/wiki/Simone_Resta",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Jan Monchaux",
+   "from": 2019,
+   "to": 2023,
+   "team": "Alfa Romeo",
+   "wiki": "Jan Monchaux",
+   "source": "https://en.wikipedia.org/wiki/Jan_Monchaux",
+   "note": "technical director; left mid-2023"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2023,
+   "to": 2026,
+   "team": "Kick Sauber / Audi",
+   "wiki": "James Key (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/James_Key_%28Formula_One%29",
+   "note": "technical director from Sept 2023; still in role 2026 (assumed, no departure found)"
+  }
+ ],
+ "red-bull": [
+  {
+   "role": "principal",
+   "name": "Jackie Stewart",
+   "from": 1997,
+   "to": 1999,
+   "team": "Stewart",
+   "wiki": "Jackie Stewart",
+   "source": "https://en.wikipedia.org/wiki/Jackie_Stewart",
+   "note": "co-founder with son Paul Stewart"
+  },
+  {
+   "role": "principal",
+   "name": "Neil Ressler",
+   "from": 2000,
+   "to": 2000,
+   "team": "Jaguar",
+   "wiki": "Jaguar Racing (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/Jaguar_Racing_%28Formula_One%29",
+   "note": "Ford Premier Performance Division head; approximate"
+  },
+  {
+   "role": "principal",
+   "name": "Bobby Rahal",
+   "from": 2001,
+   "to": 2001,
+   "team": "Jaguar",
+   "wiki": "Bobby Rahal",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Rahal",
+   "note": "team principal; ousted mid-2001"
+  },
+  {
+   "role": "principal",
+   "name": "Niki Lauda",
+   "from": 2001,
+   "to": 2002,
+   "team": "Jaguar",
+   "wiki": "Niki Lauda",
+   "source": "https://en.wikipedia.org/wiki/Niki_Lauda",
+   "note": "head of Ford PPD and team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Tony Purnell",
+   "from": 2003,
+   "to": 2004,
+   "team": "Jaguar",
+   "wiki": "Tony Purnell",
+   "source": "https://en.wikipedia.org/wiki/Tony_Purnell",
+   "note": "team principal (David Pitchforth MD)"
+  },
+  {
+   "role": "principal",
+   "name": "Christian Horner",
+   "from": 2005,
+   "to": 2025,
+   "team": "Red Bull",
+   "wiki": "Christian Horner",
+   "source": "https://en.wikipedia.org/wiki/Christian_Horner",
+   "note": "team principal; dismissed July 2025"
+  },
+  {
+   "role": "principal",
+   "name": "Laurent Mekies",
+   "from": 2025,
+   "to": 2026,
+   "team": "Red Bull",
+   "wiki": "Laurent Mekies",
+   "source": "https://racer.com/2025/07/09/permane-replaces-mekies-as-racing-bulls-team-principal",
+   "note": "CEO and team principal from July 2025"
+  },
+  {
+   "role": "technical",
+   "name": "Alan Jenkins",
+   "from": 1997,
+   "to": 1998,
+   "team": "Stewart",
+   "wiki": "Alan Jenkins (engineer)",
+   "source": "https://en.wikipedia.org/wiki/Alan_Jenkins_%28engineer%29",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Gary Anderson",
+   "from": 1999,
+   "to": 2000,
+   "team": "Stewart / Jaguar",
+   "wiki": "Gary Anderson (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Gary_Anderson_(motorsport)",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Steve Nichols",
+   "from": 2001,
+   "to": 2001,
+   "team": "Jaguar",
+   "wiki": "Steve Nichols",
+   "source": "https://en.wikipedia.org/wiki/Steve_Nichols",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Mark Smith",
+   "from": 2002,
+   "to": 2006,
+   "team": "Jaguar / Red Bull",
+   "wiki": "Mark Smith (racing engineer)",
+   "source": "https://en.wikipedia.org/wiki/Mark_Smith_%28racing_engineer%29",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Adrian Newey",
+   "from": 2006,
+   "to": 2024,
+   "team": "Red Bull",
+   "wiki": "Adrian Newey",
+   "source": "https://en.wikipedia.org/wiki/Adrian_Newey",
+   "note": "chief technical officer; left Q1 2025"
+  },
+  {
+   "role": "technical",
+   "name": "Geoff Willis",
+   "from": 2007,
+   "to": 2007,
+   "team": "Red Bull",
+   "wiki": "Geoff Willis",
+   "source": "https://en.wikipedia.org/wiki/Geoff_Willis",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Pierre Waché",
+   "from": 2018,
+   "to": 2026,
+   "team": "Red Bull",
+   "wiki": "Pierre Waché",
+   "source": "https://www.redbullracing.com/int-en/team/pierre-wache",
+   "note": "technical director; still in role 2026"
+  }
+ ],
+ "toyota": [
+  {
+   "role": "principal",
+   "name": "Ove Andersson",
+   "from": 2002,
+   "to": 2003,
+   "team": "Toyota",
+   "wiki": "Ove Andersson",
+   "source": "https://en.wikipedia.org/wiki/Ove_Andersson",
+   "note": "TMG president/team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Tsutomu Tomita",
+   "from": 2003,
+   "to": 2008,
+   "team": "Toyota",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Toyota_in_Formula_One",
+   "note": "chairman/team principal (John Howett TMG president)"
+  },
+  {
+   "role": "principal",
+   "name": "Tadashi Yamashina",
+   "from": 2008,
+   "to": 2009,
+   "team": "Toyota",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Toyota_in_Formula_One",
+   "note": "team principal; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Gustav Brunner",
+   "from": 2002,
+   "to": 2003,
+   "team": "Toyota",
+   "wiki": "Gustav Brunner",
+   "source": "https://en.wikipedia.org/wiki/Gustav_Brunner",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Gascoyne",
+   "from": 2004,
+   "to": 2006,
+   "team": "Toyota",
+   "wiki": "Mike Gascoyne",
+   "source": "https://en.wikipedia.org/wiki/Mike_Gascoyne",
+   "note": "technical director (chassis); dismissed 2006"
+  },
+  {
+   "role": "technical",
+   "name": "Pascal Vasselon",
+   "from": 2006,
+   "to": 2009,
+   "team": "Toyota",
+   "wiki": "Pascal Vasselon",
+   "source": "https://en.wikipedia.org/wiki/Pascal_Vasselon",
+   "note": "senior general manager chassis"
+  }
+ ],
+ "caterham": [
+  {
+   "role": "principal",
+   "name": "Tony Fernandes",
+   "from": 2010,
+   "to": 2012,
+   "team": "Lotus Racing / Caterham",
+   "wiki": "Tony Fernandes",
+   "source": "https://en.wikipedia.org/wiki/Tony_Fernandes",
+   "note": "owner and team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Cyril Abiteboul",
+   "from": 2012,
+   "to": 2014,
+   "team": "Caterham",
+   "wiki": "Cyril Abiteboul",
+   "source": "https://en.wikipedia.org/wiki/Cyril_Abiteboul",
+   "note": "team principal from Nov 2012; left mid-2014"
+  },
+  {
+   "role": "principal",
+   "name": "Christijan Albers",
+   "from": 2014,
+   "to": 2014,
+   "team": "Caterham",
+   "wiki": "Christijan Albers",
+   "source": "https://en.wikipedia.org/wiki/Christijan_Albers",
+   "note": "team principal under new owners (Colin Kolles advisor); then administrators"
+  },
+  {
+   "role": "technical",
+   "name": "Mike Gascoyne",
+   "from": 2010,
+   "to": 2012,
+   "team": "Lotus Racing / Caterham",
+   "wiki": "Mike Gascoyne",
+   "source": "https://en.wikipedia.org/wiki/Mike_Gascoyne",
+   "note": "chief technical officer"
+  },
+  {
+   "role": "technical",
+   "name": "Mark Smith",
+   "from": 2011,
+   "to": 2014,
+   "team": "Caterham",
+   "wiki": "Mark Smith (racing engineer)",
+   "source": "https://en.wikipedia.org/wiki/Mark_Smith_%28racing_engineer%29",
+   "note": "technical director; approximate"
+  }
+ ],
+ "manor": [
+  {
+   "role": "principal",
+   "name": "John Booth",
+   "from": 2010,
+   "to": 2015,
+   "team": "Virgin / Marussia / Manor",
+   "wiki": "John Booth (motor racing)",
+   "source": "https://en.wikipedia.org/wiki/John_Booth_%28motor_racing%29",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Dave Ryan",
+   "from": 2016,
+   "to": 2016,
+   "team": "Manor",
+   "wiki": "Dave Ryan (motorsport)",
+   "source": "https://en.wikipedia.org/wiki/Dave_Ryan_%28motorsport%29",
+   "note": "racing director (no formal TP); approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Nick Wirth",
+   "from": 2010,
+   "to": 2011,
+   "team": "Virgin",
+   "wiki": "Nick Wirth",
+   "source": "https://en.wikipedia.org/wiki/Nick_Wirth",
+   "note": "technical director (Wirth Research)"
+  },
+  {
+   "role": "technical",
+   "name": "John McQuilliam",
+   "from": 2012,
+   "to": 2015,
+   "team": "Marussia / Manor",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Manor_Motorsport",
+   "note": "technical director; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Pat Fry",
+   "from": 2016,
+   "to": 2016,
+   "team": "Manor",
+   "wiki": "Pat Fry",
+   "source": "https://en.wikipedia.org/wiki/Pat_Fry",
+   "note": "engineering consultant; approximate"
+  }
+ ],
+ "haas": [
+  {
+   "role": "principal",
+   "name": "Guenther Steiner",
+   "from": 2016,
+   "to": 2023,
+   "team": "Haas",
+   "wiki": "Guenther Steiner",
+   "source": "https://en.wikipedia.org/wiki/Guenther_Steiner",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Ayao Komatsu",
+   "from": 2024,
+   "to": 2026,
+   "team": "Haas",
+   "wiki": "Ayao Komatsu",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "team principal; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Rob Taylor",
+   "from": 2016,
+   "to": 2020,
+   "team": "Haas",
+   "wiki": null,
+   "source": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+   "note": "chief designer; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "Simone Resta",
+   "from": 2021,
+   "to": 2023,
+   "team": "Haas",
+   "wiki": "Simone Resta",
+   "source": "https://en.wikipedia.org/wiki/Simone_Resta",
+   "note": "technical director; left early 2024"
+  },
+  {
+   "role": "technical",
+   "name": "Andrea De Zordo",
+   "from": 2024,
+   "to": 2026,
+   "team": "Haas",
+   "wiki": "Andrea De Zordo",
+   "source": "https://haasf1team.com/news/vf-26-launch-andrea-de-zordo-qa",
+   "note": "technical director from March 2024; still in role 2026"
+  }
+ ],
+ "mclaren": [
+  {
+   "role": "principal",
+   "name": "Bruce McLaren",
+   "from": 1966,
+   "to": 1970,
+   "team": "McLaren",
+   "wiki": "Bruce McLaren",
+   "source": "https://en.wikipedia.org/wiki/Bruce_McLaren",
+   "note": "founder; killed June 1970"
+  },
+  {
+   "role": "principal",
+   "name": "Teddy Mayer",
+   "from": 1970,
+   "to": 1982,
+   "team": "McLaren",
+   "wiki": "Teddy Mayer",
+   "source": "https://en.wikipedia.org/wiki/Teddy_Mayer",
+   "note": "team principal; co-led with Ron Dennis 1981-82"
+  },
+  {
+   "role": "principal",
+   "name": "Ron Dennis",
+   "from": 1981,
+   "to": 2008,
+   "team": "McLaren",
+   "wiki": "Ron Dennis",
+   "source": "https://en.wikipedia.org/wiki/Ron_Dennis",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Martin Whitmarsh",
+   "from": 2009,
+   "to": 2013,
+   "team": "McLaren",
+   "wiki": "Martin Whitmarsh",
+   "source": "https://en.wikipedia.org/wiki/Martin_Whitmarsh",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Eric Boullier",
+   "from": 2014,
+   "to": 2018,
+   "team": "McLaren",
+   "wiki": "Éric Boullier",
+   "source": "https://en.wikipedia.org/wiki/%C3%89ric_Boullier",
+   "note": "racing director (de facto TP); left July 2018"
+  },
+  {
+   "role": "principal",
+   "name": "Zak Brown",
+   "from": 2018,
+   "to": 2018,
+   "team": "McLaren",
+   "wiki": "Zak Brown",
+   "source": "https://en.wikipedia.org/wiki/Zak_Brown",
+   "note": "CEO, led team before Seidl"
+  },
+  {
+   "role": "principal",
+   "name": "Andreas Seidl",
+   "from": 2019,
+   "to": 2022,
+   "team": "McLaren",
+   "wiki": "Andreas Seidl",
+   "source": "https://en.wikipedia.org/wiki/Andreas_Seidl",
+   "note": "team principal"
+  },
+  {
+   "role": "principal",
+   "name": "Andrea Stella",
+   "from": 2023,
+   "to": 2026,
+   "team": "McLaren",
+   "wiki": "Andrea Stella",
+   "source": "https://www.formula1.com/en/latest/article/who-are-the-2026-team-principals.2Jrw5LEJbEoX2gM5OtFL8K",
+   "note": "team principal; still in role 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Robin Herd",
+   "from": 1966,
+   "to": 1968,
+   "team": "McLaren",
+   "wiki": "Robin Herd",
+   "source": "https://en.wikipedia.org/wiki/Robin_Herd",
+   "note": "designer"
+  },
+  {
+   "role": "technical",
+   "name": "Gordon Coppuck",
+   "from": 1969,
+   "to": 1980,
+   "team": "McLaren",
+   "wiki": "Gordon Coppuck",
+   "source": "https://en.wikipedia.org/wiki/Gordon_Coppuck",
+   "note": "chief designer (M23)"
+  },
+  {
+   "role": "technical",
+   "name": "John Barnard",
+   "from": 1981,
+   "to": 1986,
+   "team": "McLaren",
+   "wiki": "John Barnard",
+   "source": "https://en.wikipedia.org/wiki/John_Barnard",
+   "note": "technical director (MP4/1 carbon chassis)"
+  },
+  {
+   "role": "technical",
+   "name": "Steve Nichols",
+   "from": 1987,
+   "to": 1989,
+   "team": "McLaren",
+   "wiki": "Steve Nichols",
+   "source": "https://en.wikipedia.org/wiki/Steve_Nichols",
+   "note": "chief designer (Gordon Murray technical director)"
+  },
+  {
+   "role": "technical",
+   "name": "Gordon Murray",
+   "from": 1987,
+   "to": 1989,
+   "team": "McLaren",
+   "wiki": "Gordon Murray",
+   "source": "https://en.wikipedia.org/wiki/Gordon_Murray",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Neil Oatley",
+   "from": 1990,
+   "to": 1996,
+   "team": "McLaren",
+   "wiki": "Neil Oatley",
+   "source": "https://en.wikipedia.org/wiki/Neil_Oatley",
+   "note": "chief designer"
+  },
+  {
+   "role": "technical",
+   "name": "Adrian Newey",
+   "from": 1997,
+   "to": 2005,
+   "team": "McLaren",
+   "wiki": "Adrian Newey",
+   "source": "https://en.wikipedia.org/wiki/Adrian_Newey",
+   "note": "technical director"
+  },
+  {
+   "role": "technical",
+   "name": "Paddy Lowe",
+   "from": 2005,
+   "to": 2013,
+   "team": "McLaren",
+   "wiki": "Paddy Lowe",
+   "source": "https://en.wikipedia.org/wiki/Paddy_Lowe",
+   "note": "engineering director, technical director 2011-13"
+  },
+  {
+   "role": "technical",
+   "name": "Tim Goss",
+   "from": 2014,
+   "to": 2017,
+   "team": "McLaren",
+   "wiki": "Tim Goss",
+   "source": "https://en.wikipedia.org/wiki/Tim_Goss",
+   "note": "director of engineering/chief technical officer; left May 2018; approximate"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2019,
+   "to": 2023,
+   "team": "McLaren",
+   "wiki": "James Key (Formula One)",
+   "source": "https://en.wikipedia.org/wiki/James_Key_%28Formula_One%29",
+   "note": "technical director; left March 2023"
+  },
+  {
+   "role": "technical",
+   "name": "David Sanchez",
+   "from": 2023,
+   "to": 2023,
+   "team": "McLaren",
+   "wiki": null,
+   "source": "https://www.motorsport.com/f1/news/mclaren-reshuffles-f1-technical-team-sanchez-leaves/10594006/",
+   "note": "technical director car concept; left Jan 2024"
+  },
+  {
+   "role": "technical",
+   "name": "Rob Marshall",
+   "from": 2024,
+   "to": 2026,
+   "team": "McLaren",
+   "wiki": "Rob Marshall (motorsport)",
+   "source": "https://www.mclaren.com/racing/team/neil-houldey/",
+   "note": "chief designer / technical director engineering & design (McLaren uses several TDs: Peter Prodromou aero, Neil Houldey, Mark Temple, Mark Ingham)"
+  }
+ ],
+ "cadillac": [
+  {
+   "role": "principal",
+   "name": "Graeme Lowdon",
+   "from": 2026,
+   "to": 2026,
+   "team": "Cadillac",
+   "wiki": "Graeme Lowdon",
+   "source": "https://www.formula1.com/en/latest/article/cadillac-announce-former-alpine-executive-director-marcin-budkowski-as-new-team-principal.1ND2UAvC4XAHuztr8zVq2o",
+   "note": "team principal until 12 August 2026"
+  },
+  {
+   "role": "principal",
+   "name": "Marcin Budkowski",
+   "from": 2026,
+   "to": 2026,
+   "team": "Cadillac",
+   "wiki": "Marcin Budkowski",
+   "source": "https://www.formula1.com/en/latest/article/cadillac-announce-former-alpine-executive-director-marcin-budkowski-as-new-team-principal.1ND2UAvC4XAHuztr8zVq2o",
+   "note": "team principal from 12 August 2026"
+  },
+  {
+   "role": "technical",
+   "name": "Nick Chester",
+   "from": 2026,
+   "to": 2026,
+   "team": "Cadillac",
+   "wiki": "Nick Chester",
+   "source": "https://www.formula1.com/en/latest/article/cadillac-announce-former-alpine-executive-director-marcin-budkowski-as-new-team-principal.1ND2UAvC4XAHuztr8zVq2o"
+  }
+ ],
+ "sauber~late": [
+  {
+   "role": "principal",
+   "name": "Peter Sauber",
+   "from": 2010,
+   "to": 2010,
+   "team": "Sauber",
+   "wiki": "Peter Sauber",
+   "source": "https://en.wikipedia.org/wiki/Peter_Sauber"
+  },
+  {
+   "role": "technical",
+   "name": "James Key",
+   "from": 2010,
+   "to": 2010,
+   "team": "Sauber",
+   "wiki": "James Key",
+   "source": "https://en.wikipedia.org/wiki/James_Key"
+  }
+ ]
+}

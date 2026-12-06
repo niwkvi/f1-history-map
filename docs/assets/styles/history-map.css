@@ -33,22 +33,38 @@
   font-display: swap;
   src: url(../fonts/titillium-web-900.woff2) format('woff2');
 }
-/* numbers set large (years, decades, stat figures): Saira Condensed, only digits and Latin */
+/* display face for large type (site title, card titles, years, stat figures): Saira Condensed, Latin and Latin Extended */
 @font-face{
   font-family: 'Saira Condensed';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  unicode-range: U+0000-00FF, U+2013-2014, U+2019, U+00D7;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   src: url(../fonts/saira-condensed-600.woff2) format('woff2');
+}
+@font-face{
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  src: url(../fonts/saira-condensed-600-ext.woff2) format('woff2');
 }
 @font-face{
   font-family: 'Saira Condensed';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  unicode-range: U+0000-00FF, U+2013-2014, U+2019, U+00D7;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   src: url(../fonts/saira-condensed-700.woff2) format('woff2');
+}
+@font-face{
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  src: url(../fonts/saira-condensed-700-ext.woff2) format('woff2');
 }
 /* VOICE: pit-wall timing screen, precise and dense; nothing on screen that is not data.
    IDEA: the paddock family tree: one column per team lineage, newest season on top, drivers as roundels in their seats.
@@ -62,6 +78,8 @@
 *{box-sizing:border-box;min-width:0;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--mut) 45%,transparent) transparent}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--ui-font);display:flex;flex-direction:column;overflow:hidden}
+/* bold is one weight: a <b> inside semibold text would otherwise jump to 900, which is hard to read */
+b,strong{font-weight:700}
 header.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;min-height:58px;box-sizing:border-box;padding:10px 16px;border-bottom:3px solid var(--red)}
 h1{margin:0;font-size:clamp(22px,3vw,30px);line-height:1;font-weight:700;letter-spacing:0}
 .sub{color:var(--mut);font-size:13px;line-height:1;padding-top:3px}
@@ -146,7 +164,7 @@ aside table tr.ch td{background:color-mix(in srgb,var(--gold) 16%,transparent)}
 .h2-chart{margin:12px 0 0}
 .drivers-empty{margin:12px 16px}
 .drivers-empty p{margin:0}
-.drivers-empty h2{margin:4px 0 0;font-size:16px}
+.drivers-foot{position:sticky;left:16px;margin:12px 16px;max-width:min(60ch,calc(100vw - 32px))}
 .h2y{display:flex;gap:3px;margin-bottom:5px}
 .h2y>div{flex:1;max-width:26px;text-align:center;cursor:help}
 .h2y .stack{display:flex;flex-direction:column;height:56px;overflow:hidden;border-radius:3px}
@@ -726,6 +744,10 @@ a[target="_blank"]:not(:has(img))::after{content:"";display:inline-block;width:.
 /* supplier rows: logo capped, name and flag wrap together beside it */
 .trk-n .ico.lg{max-width:44px;flex:none}
 .trk-nm{min-width:0;overflow-wrap:anywhere}
+.trk-av{flex:none;width:26px;height:26px;border-radius:50%;object-fit:cover;background:var(--line);display:inline-grid;place-items:center;font-size:10px;font-weight:700;color:var(--mut);line-height:1}
+.sea-staff{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center;gap:8px;margin-top:8px;font-size:14px}
+.sea-staff-n{display:flex;flex-wrap:wrap;gap:6px 16px}
+.sea-p{display:inline-flex;align-items:center;gap:7px}
 @media(max-width:520px){.trk{--trk-n:128px}}
 @media(max-width:599px){.trk .wd{display:none}}
 .panel-heading #pmin{margin-left:auto}
@@ -737,6 +759,9 @@ a[target="_blank"]:not(:has(img))::after{content:"";display:inline-block;width:.
 .pick .ic{width:14px;height:14px;vertical-align:-2px}
 .rmb .ic{width:12px;height:12px;vertical-align:-1px}
 
-/* large figures in the condensed numeral face */
-.display-num,:is(.sn h2,.dec,.evc .yr,.kv b,#tip .tt-k b,.svh>b){font-family:var(--num);font-weight:700;letter-spacing:.01em}
+/* large type in the condensed display face */
+.display-num,:is(h1,.panel-heading h2,.sn h2,.dec,.evc .yr,.kv b,#tip .tt-k b,.svh>b){font-family:var(--num);font-weight:700;letter-spacing:.01em}
+/* titles lean like a car number */
+:is(h1,.panel-heading h2){font-style:italic;letter-spacing:.005em}
+.car-number{font-family:var(--num);font-weight:700;letter-spacing:.01em}
 .sn h2 small{font-family:var(--body-font);letter-spacing:0}

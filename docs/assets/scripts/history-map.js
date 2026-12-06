@@ -115,7 +115,7 @@ const icoHTML = (l, cid = l.last, big = false) => { if (logo(cid)) return teamLo
   const own = cid !== l.last, bg = own ? tcol(l, cid) : l.main; return `<span class="ico${big ? ' big' : ''}" style="background:${bg};color:${txtOn(bg)}">${esc(own ? mono(cn(cid)) : l.ico)}</span>`; };
 
 /* ---------- state ---------- */
-const st = {view: 'teams', sel: [], lab: 'photo', lines: true, small: false, from: 2000, country: '', sort: 'recent', tsort: 'span', champs: false, cmode: 'livery'};
+const st = {view: 'teams', sel: [], lab: 'photo', lines: true, small: false, from: 2000, country: '', sort: 'recent', tsort: 'span', champs: false, women: false, cmode: 'livery'};
 try { Object.assign(st, JSON.parse(localStorage.getItem('f1map2') || '{}'), {sel: [], team: null}); } catch (e) {}
 if (st.lab === 'flag') st.lab = 'photo';
 try { if (!localStorage.getItem('f1lab2')) { st.lab = 'photo'; localStorage.setItem('f1lab2', '1'); } } catch (e) {}  // photo became the default
@@ -382,6 +382,8 @@ const eraEdge = y => Y[y - 1] && Y[y + 1] && ek(y) !== ek(y - 1) && ek(y) === ek
 
 // rail marks: an 18px pill sized to its label; a red ring marks a major controversy
 const railPillW = label => 18 + Math.max(0, [...label].length - 1) * 7;
+// width of SVG text in the page face, so a mark can sit right after a name
+const textW = (() => { const c = document.createElement('canvas').getContext('2d'); return (t, font) => { c.font = font; return c.measureText(t).width; }; })();
 // a small Latin cross drawn as lines, centred on (x, y)
 const crossSVG = (x, y, h, color) => `<path d="M${x} ${y - h / 2}V${y + h / 2}M${x - h * .3} ${y - h * .18}H${x + h * .3}" stroke="${color}" stroke-width="1.8" stroke-linecap="round" fill="none"/>`;
 const railPill = (x, y, label, fill, ink, ring) => { const w = railPillW(label), cross = label.startsWith('✝'), rest = cross ? label.slice(1) : label;
@@ -430,9 +432,14 @@ function gutter() {
       const cc = m ? tcol(m.l, m.r[8]) : '#888', ph = photo(w, y);
       s += `<g class="gw" data-d="${w}" data-y="${y}" data-l="${m ? esc(m.l.k) : ''}"><rect x="${X0 + 84}" y="${t + 6}" width="${G - X0 - 84 - 30}" height="27" fill="transparent"/>`;
       s += `<circle cx="${X0 + 98}" cy="${t + 20}" r="11" fill="${cc}" stroke="var(--gold)" stroke-width="2.5"/>` + (ph ? `<image href="${ph}" x="${X0 + 88.5}" y="${t + 10.5}" width="19" height="19" clip-path="url(#gc)"/>` : '');
-      s += `<text x="${X0 + 115}" y="${t + 25}" font-size="13.5" font-weight="700" fill="var(--ink)">${esc(last(D[w][0]))} ${flagT(D[w][2])}</text></g>`;
+      s += `<text x="${X0 + 115}" y="${t + 25}" font-size="13.5" font-weight="700" fill="var(--ink)">${esc(last(D[w][0]))} ${flagT(D[w][2])}</text>`;
+      // the champion's own team, right after the name, when it fits left of the event pills
+      const pills = (ev.c.length ? railPillW('!' + (ev.c.length > 1 ? ev.c.length : '')) + 5 : 0) + (ev.k.length ? railPillW('✝' + (ev.k.length > 1 ? ev.k.length : '')) + 5 : 0) + (ptsStart.has(y) ? railPillW('pts') + 5 : 0);
+      const lx = X0 + 115 + textW(last(D[w][0]) + ' ', '700 13.5px "Titillium Web"') + 22;
+      if (m && logo(m.r[8]) && lx + 22 <= G - 5 - pills) s += logoSVG(m.r[8], lx, t + 14, 22, 13);
+      s += `</g>`;
     }
-    if (v.wcc) s += `<g class="gc" data-l="${esc(v.wccLin || '')}" data-y="${y}"><rect x="${X0 + 84}" y="${t + 34}" width="${G - X0 - 84 - 30}" height="16" fill="transparent"/>${logo(v.wcc) ? logoSVG(v.wcc, X0 + 87, t + 36, 22, 13) : ''}<text x="${X0 + (logo(v.wcc) ? 115 : 88)}" y="${t + 46}" font-size="11.5" fill="var(--mut)">${esc(cutTo(cn(v.wcc) + (v.wccEng && v.wccEng !== v.wcc ? '-' + en(v.wccEng) : ''), logo(v.wcc) ? 108 : 130, 5.6))} ${flagT(cfl(v.wcc))}</text></g>`;
+    if (v.wcc) s += `<g class="gc" data-l="${esc(v.wccLin || '')}" data-y="${y}"><rect x="${X0 + 84}" y="${t + 34}" width="${G - X0 - 84 - 30}" height="16" fill="transparent"/>${trophySVG(X0 + 86, t + 36.5, .8)}${logo(v.wcc) ? logoSVG(v.wcc, X0 + 100, t + 36, 22, 13) : ''}<text x="${X0 + (logo(v.wcc) ? 127 : 101)}" y="${t + 46}" font-size="11.5" fill="var(--mut)">${esc(cutTo(cn(v.wcc) + (v.wccEng && v.wccEng !== v.wcc ? '-' + en(v.wccEng) : ''), logo(v.wcc) ? 96 : 118, 5.6))} ${flagT(cfl(v.wcc))}</text></g>`;
     if (v.done < v.total) s += `<text x="${X0 + 88}" y="${t + 60}" font-size="10" fill="var(--red-text)">after ${v.done} of ${v.total} rounds</text>`;
     let ex = G - 5;
     // one pill shape for every mark: controversies (! and how many), fatal accidents (✝), a new points system (pts)
@@ -457,7 +464,7 @@ function header() {
     let yy = Math.min(l.y1, Math.max(l.y0, topY));
     while (!l.c[yy] && yy > l.y0) yy--;
     const cid = l.c[yy].s.at(-1)[0];
-    const span = `${l.y0}–${l.y1 === Y1 ? 'now' : l.y1}`;
+    const span = yearSpan(l.y0, l.y1, l.y1 === Y1);
     const sub = cn(cid) !== l.t ? `${yy}: ${esc(cn(cid))} ${flag(cfl(cid))} · ${esc(span)}` : `${flag(cfl(cid))} ${esc(span)}`;
     return `<div class="hcol" data-l="${esc(l.k)}" data-season="${yy}" style="left:${c.x}px;width:${c.w}px;--c:${l.main}">${icoHTML(l, cid)}<b>${esc(l.t)}</b><small>${sub}</small></div>`;
   }).join('');
@@ -483,20 +490,18 @@ addEventListener('resize', scheduleMapWindow);
 
 /* ---------- DRIVERS VIEW ---------- */
 const DRH = 28, YW = 26;
+const WOMEN = new Set(F.W || []);  // F1DB marks gender: the five women who entered a World Championship race
 let NW = 270, drvKey = '';  // name column; narrower on phones, where first names and numbers are dropped
 function drawDrivers() {
   const phone = isPhone(); NW = phone ? 180 : 270;
   const allSeasons = Object.keys(app).map(Number).filter(d =>
-    (!st.country || D[d][2] === st.country) && (!st.champs || titles[d])
+    (!st.country || D[d][2] === st.country) && (!st.champs || titles[d]) && (!st.women || WOMEN.has(d))
   );
   const currentPeriod = allSeasons.filter(d => dyears(d).at(-1) >= st.from);
   const fallback = !currentPeriod.length && allSeasons.length > 0;
   const list = fallback ? allSeasons : currentPeriod;
-  const notice = currentPeriod.length ? '' : `<div class="drivers-empty" role="status"><p class="note">No drivers match these filters.</p>${
-    fallback ? `<h2>${st.country ? esc(cname(st.country)) + ' · ' : ''}All seasons</h2>` : ''
-  }</div>`;
   if (!list.length) {
-    $('dv').innerHTML = notice;
+    $('dv').innerHTML = '<div class="drivers-empty" role="status"><p class="note">No drivers match these filters.</p></div>';
     return;
   }
   const ys = d => dyears(d), starts = d => app[d].reduce((s, a) => s + a.r[1], 0);
@@ -523,14 +528,14 @@ function drawDrivers() {
     names += `<g class="drow" data-d="${d}"><rect x="0" y="${t}" width="${NW}" height="${DRH}" fill="${driverRowFill(d)}"/>` +
       (tt ? `<rect x="6" y="${t + 6}" width="20" height="16" rx="3" fill="var(--gold)"/><text x="16" y="${t + 18}" text-anchor="middle" font-size="12" font-weight="900" fill="#000">${tt}</text>` : '') +
       `<circle cx="42" cy="${t + 14}" r="11" fill="${cc}"/>` + (ph ? `<image href="${ph}" x="32" y="${t + 4}" width="20" height="20" clip-path="url(#dc)"/>` : `<text x="42" y="${t + 17.5}" text-anchor="middle" font-size="8.5" font-weight="700" fill="${txtOn(cc)}">${esc(D[d][1])}</text>`) +
-      `<text x="60" y="${t + 19}" font-size="13.5" fill="var(--ink)">${phone ? '' : esc(nm.join(' '))} <tspan font-weight="900">${esc((phone ? last(D[d][0]) : sur).toUpperCase())}</tspan> ${flagT(D[d][2])}</text>` +
+      `<text x="60" y="${t + 19}" font-size="13.5" fill="var(--ink)">${phone ? '' : esc(nm.join(' '))} <tspan font-weight="700">${esc(phone ? last(D[d][0]) : sur)}</tspan> ${flagT(D[d][2])}</text>` +
       (phone ? '' : `<text x="${NW - 8}" y="${t + 19}" text-anchor="end" font-size="13" font-weight="700" font-style="italic" fill="${cc}">${esc(num)}</text>`) + '</g>';
     const byY = {}; for (const p of a) (byY[p.y] ||= []).push(p);
     let endX = 0;
     for (const [yy, ps] of Object.entries(byY)) {
       const tot = ps.reduce((s, p) => s + p.r[1], 0); let xx = X(+yy) + 1;
       ps.forEach((p, j) => {
-        const w = (YW - 2) * p.r[1] / tot;
+        const w = (YW - 2) * (tot ? p.r[1] / tot : 1 / ps.length);  // entered but never started (Magnussen 2015, Zonta 2005): an even share
         bars += `<rect class="bar" data-d="${d}" data-y="${yy}" data-l="${esc(p.l.k)}" x="${xx}" y="${t + 6}" width="${Math.max(w, 2)}" height="${DRH - 12}" fill="${tcol(p.l, p.r[8])}" rx="2"/>`;
         if (j) bars += `<path d="M${xx} ${t + 3}V${t + DRH - 3}" stroke="var(--swap)" stroke-width="2"/>`;
         xx += w;
@@ -554,12 +559,15 @@ function drawDrivers() {
     if (i % 2) grid += `<rect x="0" y="${t}" width="100%" height="${DRH}" fill="var(--ink)" opacity=".035"/>`;
   });
   W = Math.max(W, Math.ceil(chainEnd + 16));
-  $('dv').innerHTML = `${notice}<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
-   <div class="corner"><span>${list.length} drivers${phone ? '' : ` · ${WDC} · orange tick = team change in the season`}</span></div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
-   <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>`;
+  $('dv').innerHTML = `<div class="grid" style="grid-template-columns:${NW}px ${W}px;grid-template-rows:44px ${H}px">
+   <div class="corner"><span>${list.length} drivers${fallback ? ', all seasons' : ''}${phone ? '' : ` · ${WDC} · orange tick = team change in the season`}</span></div><div class="hd"><svg width="${W}" height="44">${axis}</svg></div>
+   <div class="gut"><svg width="${NW}" height="${H}"><defs><clipPath id="dc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${names}</svg></div><div><svg width="${W}" height="${H}">${grid}${bars}</svg></div></div>${st.women ? `<p class="note drivers-foot">Susie Wolff is not here: she drove Friday practice for Williams in 2014 but never entered a Grand Prix.</p>` : ''}`;
   // a new list opens on the latest seasons, where most of its drivers raced, with their team chains in view
-  const key = [st.from, st.country, st.champs, st.sort].join('|');
-  if (key !== drvKey) requestAnimationFrame(() => { const box = $('dv'); if (!box.clientWidth) return; drvKey = key; box.scrollLeft = Math.max(0, X(Y1 + 1) - (box.clientWidth - NW) * (phone ? .35 : .3)); });  // last seasons, with room for the team chain
+  const key = [st.from, st.country, st.champs, st.women, st.sort].join('|');
+  if (key !== drvKey) requestAnimationFrame(() => { const box = $('dv'); if (!box.clientWidth) return; drvKey = key; const panel = $('panel'), covered = panel.classList.contains('open') && !phone ? panel.offsetWidth : 0;
+    const lastX = X(Math.max(...list.map(d => ys(d).at(-1))) + 1), seen = box.clientWidth - NW - covered;
+    // a short span fits whole; a long one opens on its last seasons, with room for the team chain
+    box.scrollLeft = lastX <= seen ? 0 : Math.max(0, lastX - seen * (phone ? .35 : .3)); });
 }
 
 /* ---------- EVENTS VIEW ---------- */
@@ -685,7 +693,7 @@ function seasonCard(y) {
     <p><button data-year="${y}">Poles, fastest laps and engines</button></p></div>
   <div>${intro ? `<h4>The season in brief</h4><p>${esc(intro.s)} <a href="${esc(intro.u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
     ${regs ? `<h4>Regulation changes</h4>${regs.items.map(it => `<div class="reg"><b>${esc(it.h)}</b><p>${esc(it.s)}</p>${it.sources ? `<p class="note">${historyLinks(it)}</p>` : ''}</div>`).join('')}${regs.u ? `<p class="note"><a href="${esc(regs.u)}" target="_blank" rel="noopener">Wikipedia: ${y} regulation changes</a></p>` : ''}` : ''}
-    ${era && era.y0 === y ? `<h4>New era begins</h4><p><b>${esc(era.t)}</b> (${era.y0}–${era.y1}). ${esc(era.s)} <a href="${esc(era.u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
+    ${era && era.y0 === y ? `<h4>New era begins</h4><p><b>${esc(era.t)}</b> (${yearSpan(era.y0, era.y1)}). ${esc(era.s)} <a href="${esc(era.u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
     ${ch.born.length || ch.gone.length || ch.renamed.length ? `<h4>Teams</h4><div class="tags">${ch.born.map(l => { const c = l.c[y].s[0][0]; return `<span class="tag">${tMark(c, y, l)}<span class="lk" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(c))}</span> ${flag(cfl(c))}<span class="tag-n">enters</span></span>`; }).join('')}${ch.renamed.map(([l, a, b]) => `<span class="tag">${esc(cn(a))}${stepArrow}${tMark(b, y, l)}<span class="lk" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(b))}</span> ${flag(cfl(b))}<span class="tag-n">renamed</span></span>`).join('')}${ch.gone.map(l => { const c = l.c[y - 1].s.at(-1)[0]; return `<span class="tag gone">${tMark(c, y - 1, l)}${esc(cn(c))}<span class="tag-n">last raced ${y - 1}</span></span>`; }).join('')}</div>` : ''}
     ${debut.length ? `<h4>Debuts <span class="h3n">${debut.length}</span></h4>${pChips(debut)}` : ''}
     ${lastS.length ? `<h4>Final season for <span class="h3n">${lastS.length}</span></h4>${pChips(lastS)}` : ''}
@@ -1061,7 +1069,7 @@ function driverPanel(d) {
   return {title: `${esc(dd[0])}${number != null ? ` ${carNumber(number, color)}` : ''}`, body: `<div class="who who-d">${face(d, {alt: dd[0], c: color, lazy: false})}<div class="who-b">${nickHTML(NK.d[dd[8]])}
   <div class="who-nat"><span class="who-cap">${ys.at(-1) === Y1 ? 'Represents' : 'Represented'}</span><span>${nat.map(x => `<span class="hv" data-cty="${esc(x)}">${flag(x)} ${esc(cname(x))}</span>`).join(' / ')}</span></div>
   ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] || dd[10] ? ` in ${[dd[7] ? esc(dd[7]) : '', dd[10] ? `<span class="nw hv" data-cty="${esc(dd[10])}">${flag(dd[10])} ${esc(cname(dd[10]))}</span>` : ''].filter(Boolean).join(', ')}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
-  <div class="who-born">In F1 ${ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`}</div>
+  <div class="who-born">In F1 ${yearSpan(ys[0], ys.at(-1))}</div>
   <div class="who-team"><span class="team-pill">${mark(lp.r[8], lp.l)}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
   </div></div>
   ${statTiles([
@@ -1187,10 +1195,18 @@ function supplyTrack(rows, y0, y1) {
   const step = n > 40 ? 10 : 5, ticks = [];
   for (let t = Math.ceil((y0 + 1) / step) * step; t < y1; t += step) if (pos(t) > 12 && pos(t) < 86) ticks.push([t, t % (step * 2) || pos(t) <= 22 || pos(t) >= 80 ? ' wd' : '']);
   const grid = ticks.map(([t, w]) => `<b class="${w}" style="left:${pos(t)}%"></b>`).join('');
-  return `<div class="trk"><div class="trk-axis"><span>${y0}</span>${ticks.map(([t, w]) => `<span class="tk${w}" style="left:${pos(t)}%">${t}</span>`).join('')}<span>${y1 === Y1 ? 'now' : y1}</span></div>${rows.map(({name, color, fl, ys, mark}) => {
+  return `<div class="trk"><div class="trk-axis"><span>${y0}</span>${ticks.map(([t, w]) => `<span class="tk${w}" style="left:${pos(t)}%">${t}</span>`).join('')}<span>${y1 === Y1 ? 'now' : y1}</span></div>${rows.map(({name, label, color, fl, ys, mark}) => {
     const runs = []; for (const y of ys) { const r = runs.at(-1); if (r && r[1] === y - 1) r[1] = y; else runs.push([y, y]); }
-    return `<div class="trk-r"><span class="trk-n">${mark || `<span class="dot" style="background:${color}"></span>`}<span class="trk-nm">${esc(name)} ${flag(fl)}</span></span><span class="trk-bar">${grid}${runs.map(([a, b]) =>
+    return `<div class="trk-r"><span class="trk-n">${mark || `<span class="dot" style="background:${color}"></span>`}<span class="trk-nm">${label || `${esc(name)} ${flag(fl)}`}</span></span><span class="trk-bar">${grid}${runs.map(([a, b]) =>
       `<i style="left:${pos(a)}%;width:${pos(b + 1) - pos(a)}%;background:${color}"></i>`).join('')}</span><span class="trk-y">${yearsShort(ys)}</span></div>`; }).join('')}</div>`;
+}
+// team principals and technical directors: [role, name, from, to, driver index | photo slug | '', wiki title]
+const staffOf = (k, role, y) => (F.staff?.[k] || []).filter(r => r[0] === role && (y == null || (r[2] <= y && y <= r[3])));
+const staffFace = r => typeof r[4] === 'number' ? face(r[4], {cls: 'trk-av', empty: 'trk-av ph'}) : r[4] ? `<img class="trk-av" src="assets/images/staff/${r[4]}.jpg" alt="" loading="lazy">` : `<span class="trk-av ph">${esc(r[1].split(/\s+/).map(w => w[0]).filter(ch => /\p{Lu}/u.test(ch)).slice(0, 2).join(''))}</span>`;
+const staffName = r => typeof r[4] === 'number' ? dLink(r[4]) : r[5] ? `<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(r[5].replace(/ /g, '_'))}" target="_blank" rel="noopener noreferrer">${esc(r[1])}</a>` : esc(r[1]);
+function staffTrack(l, role) {
+  const rows = staffOf(l.k, role).map(r => ({label: staffName(r), mark: staffFace(r), color: l.main, ys: Object.keys(l.c).map(Number).filter(y => y >= r[2] && y <= r[3]).sort((a, b) => a - b)})).filter(r => r.ys.length);
+  return rows.length ? `<h3>${role ? 'Technical directors' : 'Team principals'}</h3>${supplyTrack(rows, l.y0, l.y1)}` : '';
 }
 const personRow = (d, side) => `<div class="prow">${face(d, {empty: 'prow-ph'})}<span class="prow-n">${dLink(d)}</span>${side}</div>`;
 function teamPanel(k, y) {
@@ -1209,9 +1225,10 @@ function teamPanel(k, y) {
     <div class="lineup">${cell.seats.map(seat => seat.map(([d], j) => { const r = cell.row[d], ps = P[d] && P[d][y], pos = ps ? standingLabel(ps[0]) : '';
       const sub = [r[6] != null ? `car ${esc(r[6])}` : '', swaps && cell.rounds[d] ? `rounds ${esc(cell.rounds[d])}` : ''].filter(Boolean).join(' · ');
       return `<div class="lu${j ? ' swap' : ''}">${j ? stepArrow : ''}${face(d, {empty: 'lu-ph', c: tcol(l, r[8])})}<span class="lu-n"><span>${dLink(d)}</span>${sub ? `<span class="note">${sub}</span>` : ''}</span><span class="lu-s"><span><b>${r[4]}</b> pts</span><span class="note">${[pos, r[2] ? `${r[2]} win${r[2] > 1 ? 's' : ''}` : '', `${r[1]} start${r[1] === 1 ? '' : 's'}`].filter(Boolean).join(' · ')}</span></span></div>`; }).join('')).join('')}</div>
+    ${[[0, 'Team principal'], [1, 'Technical director']].map(([role, t]) => { const ps = staffOf(k, role, y); return ps.length ? `<div class="sea-staff"><span class="note">${t}${ps.length > 1 ? 's' : ''}</span><span class="sea-staff-n">${ps.map(r => `<span class="sea-p">${staffFace(r)}${staffName(r)}</span>`).join('')}</span></div>` : ''; }).join('')}
     ${swaps ? '<p class="note">Indented drivers took over the same car later in the season (F1DB entry lists).</p>' : ''}`;
   }
-  return {title: esc(C[l.last]?.[2] || l.t), body: `<div class="who">${icoHTML(l, l.last, true)}<div>${nickHTML([...new Set(nameHist(l).map(x => x.cid))].flatMap(c => NK.c[c] || []).filter((x, i, a) => a.findIndex(y => y[0].toLowerCase() === x[0].toLowerCase()) === i))}<div class="note">${l.y0}–${l.y1 === Y1 ? 'now' : l.y1} · ${l.n} car starts · ${l.wins} wins</div><div class="note">Licence ${flag(cfl(l.last))} <b>${esc(cname(cfl(l.last)))}</b> (anthem)${C[l.last] && C[l.last][5] ? ` · base <b>${esc(C[l.last][5])}</b>` : ''}</div></div></div>
+  return {title: esc(C[l.last]?.[2] || l.t), body: `<div class="who">${icoHTML(l, l.last, true)}<div>${nickHTML([...new Set(nameHist(l).map(x => x.cid))].flatMap(c => NK.c[c] || []).filter((x, i, a) => a.findIndex(y => y[0].toLowerCase() === x[0].toLowerCase()) === i))}<div class="note">${yearSpan(l.y0, l.y1, l.y1 === Y1)} · ${l.n} car start${l.n === 1 ? '' : 's'} · ${l.wins} win${l.wins === 1 ? '' : 's'}</div><div class="note">Licence ${flag(cfl(l.last))} <b>${esc(cname(cfl(l.last)))}</b> (anthem)${C[l.last] && C[l.last][5] ? ` · base <b>${esc(C[l.last][5])}</b>` : ''}</div></div></div>
   ${statTiles([[l.wcc.length, `${WCC} titles`], [l.wdc.length, `${WDC} titles`], [Object.keys(ds).length, 'drivers']])}
   ${yhtml}
   ${archive ? `<h3>From the archive</h3><figure class="archive-photo"><img src="assets/images/team-archive/${esc(archive.image)}" alt="${esc(archive.caption)}" width="${archive.width}" height="${archive.height}" loading="lazy"><figcaption>${esc(archive.caption)}<br><span class="note">${esc(archive.author)} · <a href="${esc(archive.page)}" target="_blank" rel="noopener noreferrer">Original photo</a> · <a href="${esc(archive.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(archive.license)}</a></span></figcaption></figure>` : ''}
@@ -1222,6 +1239,7 @@ function teamPanel(k, y) {
     const tyres = Object.entries(tyY).sort((a, b) => a[1][0] - b[1][0]).map(([t, ys]) => ({name: tyn(t), color: tyc(t), mark: T[t] && T[t][3] ? tyLogo(t) : '', fl: T[t] && T[t][1], ys: [...new Set(ys)].sort((a, b) => a - b)}));
     return tyres.length ? `<h3>Tyres</h3>${supplyTrack(tyres, l.y0, l.y1)}` : ''; })()}
   <h3>Engines</h3>${supplyTrack(Object.entries(engY).sort((a, b) => a[1][0] - b[1][0]).map(([e, ys]) => ({name: en(e), color: ecol(e), mark: engLogo(e), fl: E[e] && E[e][1], ys: [...new Set(ys)].sort((a, b) => a - b)})), l.y0, l.y1)}
+  ${staffTrack(l, 0)}${staffTrack(l, 1)}${F.staff?.[k] ? '<p class="note">Team principals and technical directors (or chief designers, in the years before the title existed) from Wikipedia and team announcements. Early years are approximate.</p>' : ''}
   ${l.wcc.length ? `<h3>${WCC} titles <span class="h3n">${l.wcc.length}</span></h3>${yearChips(l.wcc.slice().sort((a, b) => a - b), ' gold')}` : ''}
   ${l.wdc.length ? `<h3>${WDC} titles with this team <span class="h3n">${l.wdc.length}</span></h3><div class="plist">${(() => { const by = new Map(); for (const yy of l.wdc.slice().sort((a, b) => a - b)) { const d = Y[yy].wdc; by.has(d) ? by.get(d).push(yy) : by.set(d, [yy]); }
     return [...by].map(([d, ys]) => personRow(d, yearChips(ys, ' gold'))).join(''); })()}</div>` : ''}
@@ -1490,7 +1508,7 @@ function countryTip(c) {
   const rows = ds.map(d => [d, dyears(d)]).sort((a, b) => b[1].at(-1) - a[1].at(-1) || b[1].length - a[1].length);
   const limit = 12;
   return tipHeading(`${flag(c)} ${esc(cname(c))}`, [`${ds.length} driver${ds.length === 1 ? '' : 's'}`, wdc ? `${wdc} ${WDC} title${wdc === 1 ? '' : 's'}` : '', wins ? `${wins} win${wins === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ')) +
-    tipTable(rows.slice(0, limit).map(([d, ys]) => tipRow(ys[0] === ys.at(-1) ? ys[0] : `${ys[0]}–${ys.at(-1)}`, tipPerson(d, titles[d] ? ` <span class="m">${starHTML} ${titles[d].length}</span>` : ''))).join('')) +
+    tipTable(rows.slice(0, limit).map(([d, ys]) => tipRow(yearSpan(ys[0], ys.at(-1)), tipPerson(d, titles[d] ? ` <span class="m">${starHTML} ${titles[d].length}</span>` : ''))).join('')) +
     (() => { const gps = Object.keys(gpRaces).filter(id => GPS[id] && GPS[id][2] === c).sort((x, y) => gpRaces[y].length - gpRaces[x].length);
       return gps.length ? tipTable(tipRow('Grands Prix', gps.map(id => `${esc(gpName(id))} <span class="m">${gpRaces[id].length}</span>`).join(', '))) : ''; })() +
     tipFooter(`${rows.length > limit ? `and ${rows.length - limit} more · ` : ''}Click to see all drivers from ${esc(cname(c))}`);
@@ -1536,7 +1554,7 @@ function eraCard(x) {
   const times = n => n > 1 ? ` <span class="m">×${n}</span>` : '';
   const wdc = tally(ys.map(y => Y[y].wdc)), wcc = tally(ys.map(y => Y[y].wcc)), specs = [...new Set(ys.map(y => Y[y].spec).filter(Boolean))];
   const races = ys.reduce((n, y) => n + (Y[y].races || []).length, 0);
-  return `<div class="tt-wide">${tipHeading(esc(x.t), `<span class="tt-season">${x.y0}–${x.y1}</span>`)}${x.s ? `<p class="tt-p">${esc(x.s)}</p>` : ''}` +
+  return `<div class="tt-wide">${tipHeading(esc(x.t), `<span class="tt-season">${yearSpan(x.y0, x.y1)}</span>`)}${x.s ? `<p class="tt-p">${esc(x.s)}</p>` : ''}` +
     tipTable((wdc.length ? tipRow('Champions', `<div class="tt-teams">${wdc.map(([d, n]) => tipFace(d) + times(n)).join('')}</div>`) : '') +
       (wcc.length ? tipRow('Constructors', `<div class="tt-teams">${wcc.map(([c, n]) => teamNm(c, null, false) + times(n)).join('')}</div>`) : '') +
       (specs.length ? tipRow('Engines', esc(specs.slice(0, 3).join(' · ') + (specs.length > 3 ? ' …' : ''))) : '') +
@@ -1810,7 +1828,7 @@ for (const d of Object.keys(app).map(Number)) {
   SIDX.push({t: 'd', id: d, name: D[d][0], keys: [D[d][0], D[d][1] || '', ...nk].map(fold), nk, w: careerStats(d).starts + (titles[d] ? 1000 * titles[d].length : 0), sub: `${flag(D[d][2])} ${ys[0]}–${ys.at(-1)}${titles[d] ? ` · ${titles[d].length}× champion` : ''}`});
 }
 for (const l of L) { if (l.k === 'indy') continue; const names = [...new Set(nameHist(l).map(x => x.cid))];
-  SIDX.push({t: 't', id: l.k, name: l.t, keys: [l.t, ...names.map(cn), ...names.flatMap(c => (NK.c[c] || []).map(x => x[0]))].map(fold), w: l.n, sub: `team · ${l.y0}–${l.y1 === Y1 ? 'now' : l.y1}${names.length > 1 ? ' · ' + names.map(cn).join(', ') : ''}`, l}); }
+  SIDX.push({t: 't', id: l.k, name: l.t, keys: [l.t, ...names.map(cn), ...names.flatMap(c => (NK.c[c] || []).map(x => x[0]))].map(fold), w: l.n, sub: `team · ${yearSpan(l.y0, l.y1, l.y1 === Y1)}${names.length > 1 ? ' · ' + names.map(cn).join(', ') : ''}`, l}); }
 for (const it of SIDX) it.lo = [...new Set(it.keys.flatMap(k => k.split(/[\s\-()]+/)).filter(Boolean).flatMap(t => [loose(t), loose(t, 1), loose(t, 2)]).filter(Boolean))];
 for (const it of SIDX) it.sk = [...new Set(it.keys.flatMap(k => k.split(/[\s\-()]+/)).filter(Boolean).flatMap(t => [skel(t), skel(t, 1), skel(t, 2)]).filter(Boolean))];
 function goTeam(k) {
@@ -1909,7 +1927,7 @@ for (const country of driverCountries) {
 }
 if (!driverCountries.includes(st.country)) st.country = '';
 const bind = (id, key) => { const el = $(id); if (el.type === 'checkbox') el.checked = st[key]; else el.value = st[key]; el.addEventListener('change', () => { st[key] = el.type === 'checkbox' ? el.checked : (typeof st[key] === 'number' ? +el.value : el.value); save(); redraw(); }); };
-['lab', 'lines', 'small', 'tsort', 'from', 'country', 'sort', 'champs', 'cmode'].forEach(k => bind(k, k));
+['lab', 'lines', 'small', 'tsort', 'from', 'country', 'sort', 'champs', 'women', 'cmode'].forEach(k => bind(k, k));
 $('country').addEventListener('change', () => { $('dv').scrollTop = 0; });
 document.addEventListener('click', e => {
   const cty = e.target.closest('[data-cty]'); if (!cty) return;
@@ -1917,7 +1935,7 @@ document.addEventListener('click', e => {
   hideTip();
   // a country link means its whole history: every season, every driver
   const from = $('from'); if (from.value !== String(Y0)) { from.value = String(Y0); from.dispatchEvent(new Event('change')); }
-  if ($('champs').checked) { $('champs').checked = false; $('champs').dispatchEvent(new Event('change')); }
+  for (const id of ['champs', 'women']) if ($(id).checked) { $(id).checked = false; $(id).dispatchEvent(new Event('change')); }
   sel.value = cty.dataset.cty; sel.dispatchEvent(new Event('change')); setView('drivers'); $('panel').classList.remove('open');
 });
 // the browser's own select menu opens on top of the field (macOS); a menu that drops below it instead
@@ -2025,6 +2043,8 @@ $('sv').addEventListener('scroll', syncRail, {passive: true});
 $('ev').addEventListener('scroll', syncRail, {passive: true});
 // the drivers map drops first names and numbers on phones: redraw it when the window crosses that width, nothing else depends on it
 PHONE.addEventListener('change', () => { drvKey = ''; if (st.view === 'drivers') redraw(); });
+// the year rail measures names in the page face: if it was still loading at the first draw, draw the map once more when it arrives
+if (!document.fonts.check('700 13.5px "Titillium Web"')) document.fonts.load('700 13.5px "Titillium Web"').then(() => { if (st.view === 'teams') redraw(); });
 function redraw() { hideTip(); hov = null; ({teams: drawTeams, drivers: drawDrivers, events: drawEvents, seasons: drawSeasons, gp: drawGP, quiz: drawQuiz})[st.view](); }
 // decade jump buttons
 const decs = []; for (let d = Math.floor(Y0 / 10) * 10; d <= Y1; d += 10) decs.push(d);

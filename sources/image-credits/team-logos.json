@@ -68,6 +68,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Andrea_Moda.png",
     "source": "Wikimedia Commons"
   },
+  "apollon": {
+    "author": "Apollon",
+    "changes": "Converted to PNG",
+    "file": "File:Apollon logo.gif",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollon_logo.gif",
+    "source": "Wikimedia Commons"
+  },
   "arrows": {
     "article": "Arrows Grand Prix International",
     "author": "Arrows Grand Prix International",
@@ -677,6 +686,12 @@
     "page": "https://www.formula1.com/en/teams",
     "source": "formula1.com",
     "white": true
+  },
+  "merzario": {
+    "changes": "Car cut from the Merzario Team emblem, background removed, resized",
+    "file": "Merzario Team emblem",
+    "page": "",
+    "source": "Supplied by the site author; original publication not recorded"
   },
   "midland": {
     "article": "Midland F1 Racing",
