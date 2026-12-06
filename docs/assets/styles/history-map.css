@@ -541,6 +541,16 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 .grid.compact .gut,.grid.compact .corner{width:104px}
 .grid.compact .gut-wide{display:none}
 .grid.compact .gut-compact{display:block}
+.railbtn{position:absolute;top:50%;right:8px;transform:translateY(-50%);display:grid;place-items:center;width:32px;height:32px;min-height:0;padding:0;border:0;border-radius:8px;color:var(--mut);background:transparent}
+.railbtn::before{content:"";position:absolute;inset:-6px}
+.railbtn:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.lk:focus-visible,.hcol:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:3px}
+.hcol:focus-visible{outline-offset:-2px}
+/* touch: small icon buttons get a 44px hit area without growing */
+@media(pointer:coarse){:is(.themeb,.panel-heading .x,.pick [data-x],.ychip){position:relative}.themeb::after,.panel-heading .x::after{content:"";position:absolute;inset:-5px}.pick [data-x]::after{content:"";position:absolute;inset:-10px}.ychip::after{content:"";position:absolute;inset:-10px -2px}}
+.railbtn .ic{width:18px;height:18px;transition:transform .18s}
+@media(prefers-reduced-motion:reduce){.railbtn .ic{transition:none}}
+.grid.compact .railbtn .ic{transform:rotate(180deg)}
 .trophy{width:1.05em;height:1em;vertical-align:-.12em;flex:none}
 /* driver card header: portrait beside nickname, origin and current team */
 .who.who-d{gap:22px;align-items:center}

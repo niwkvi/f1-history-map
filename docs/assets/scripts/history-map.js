@@ -134,6 +134,7 @@ const trophyHTML = `<svg class="trophy" viewBox="0 0 14 13" aria-hidden="true">$
 const starSVG = (cx, cy, r, fill) => `<path d="${Array.from({length: 10}, (_, i) => { const a = Math.PI / 5 * i - Math.PI / 2, q = i % 2 ? r * .45 : r; return `${i ? 'L' : 'M'}${(cx + q * Math.cos(a)).toFixed(1)} ${(cy + q * Math.sin(a)).toFixed(1)}`; }).join('')}Z" fill="${fill}"/>`;
 /* one set of line icons (24px grid, 2px stroke, current text colour) instead of mixed glyphs and emoji */
 const ICONS = {
+  chev: '<path d="M15 6l-6 6 6 6"/>',
   grid: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
   bars: '<path d="M3 6h12M3 12h18M3 18h8"/>',
   book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
@@ -320,14 +321,14 @@ function drawTeams() {
   }
   let eras = '';
   for (const e of F.eras || []) if (e.y0 > Y0) eras += `<path d="M0 ${rowBottom(e.y0)}H${W}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="2 4" stroke-opacity=".6"/>`;
-  box.innerHTML = `<div class="grid" style="grid-template-columns:${G}px ${W}px;grid-template-rows:${HH}px ${H}px">
-    <div class="corner" aria-hidden="true"></div><div class="hd" id="thd"></div>
-    <div class="gut"><svg width="${G}" height="${H}" id="tgut" class="gut-wide">${gutter()}</svg><svg width="${CG}" height="${H}" class="gut-compact">${gutterCompact()}</svg></div>
+  box.innerHTML = `<div class="grid" style="grid-template-columns:${railMode() === 'c' ? CG : G}px ${W}px;grid-template-rows:${HH}px ${H}px">
+    <div class="corner"><button type="button" id="railbtn" class="railbtn" aria-controls="tgutcol">${icon('chev')}</button></div><div class="hd" id="thd"></div>
+    <div class="gut" id="tgutcol"><svg width="${G}" height="${H}" id="tgut" class="gut-wide">${gutter()}</svg><svg width="${CG}" height="${H}" class="gut-compact">${gutterCompact()}</svg></div>
     <div style="position:relative"><svg id="tsvg" width="${W}" height="${H}" class="${st.sel.length ? 'focus' : ''} ${st.lines ? '' : 'nolines'} ${st.team ? 'teamfocus' : ''}"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs>${eras}<g data-layer="cells"></g><g>${lines}</g><g id="selected-routes"></g><g data-layer="chips"></g><g data-layer="labels"></g></svg><svg id="thov" width="${W}" height="${H}" aria-hidden="true"></svg></div></div>`;
   hov = null;
   mapScene = {chunks, pos, paths, hidden, changedSeats, layers: [...box.querySelectorAll('#tsvg [data-layer]')], first: -1, last: -1};
   // phones start on the narrow year rail so the team columns get the screen
-  box.scrollLeft = isPhone() ? Math.max(keep[0], G - CG) : keep[0];
+  box.scrollLeft = keep[0];
   compactRail();
   box.scrollTop = anchor ? keep[1] + rowY(anchor) - previous.rows[anchor] : keep[1];
   renderMapWindow();
@@ -467,14 +468,26 @@ function header() {
     const cid = l.c[yy].s.at(-1)[0];
     const span = yearSpan(l.y0, l.y1, l.y1 === Y1);
     const sub = cn(cid) !== l.t ? `${yy}: ${esc(cn(cid))} ${flag(cfl(cid))} · ${esc(span)}` : `${flag(cfl(cid))} ${esc(span)}`;
-    return `<div class="hcol" data-l="${esc(l.k)}" data-season="${yy}" style="left:${c.x}px;width:${c.w}px;--c:${l.main}">${icoHTML(l, cid)}<b>${esc(l.t)}</b><small>${sub}</small></div>`;
+    return `<div class="hcol" tabindex="0" role="button" data-l="${esc(l.k)}" data-season="${yy}" style="left:${c.x}px;width:${c.w}px;--c:${l.main}">${icoHTML(l, cid)}<b>${esc(l.t)}</b><small>${sub}</small></div>`;
   }).join('');
 }
-// the year rail narrows exactly when the first team column reaches it, so nothing jumps
+// year rail: 'c' narrow, 'w' wide, '' narrows exactly when the first team column reaches it (desktop default); phones default to narrow
+const railMode = () => st.rail || (isPhone() ? 'c' : '');
 function compactRail() {
-  const box = $('tv'), grid = box.querySelector('.grid');
-  if (grid) grid.classList.toggle('compact', box.scrollLeft >= G - CG);
+  const box = $('tv'), grid = box.querySelector('.grid'); if (!grid) return;
+  const mode = railMode(), narrow = mode === 'c' || (!mode && box.scrollLeft >= G - CG);
+  grid.classList.toggle('compact', narrow);
+  const b = $('railbtn'); if (!b) return;
+  const t = narrow ? 'Show the full year column' : 'Narrow the year column';
+  b.setAttribute('aria-label', t); b.dataset.tip = t; b.setAttribute('aria-expanded', String(!narrow));
 }
+$('tv').addEventListener('click', e => {
+  if (!e.target.closest('#railbtn')) return;
+  const box = $('tv'), grid = box.querySelector('.grid'), narrow = grid.classList.contains('compact');
+  st.rail = narrow ? 'w' : 'c'; save();
+  grid.style.gridTemplateColumns = `${st.rail === 'c' ? CG : G}px ${grid.style.gridTemplateColumns.split(' ')[1]}`;
+  compactRail(); hideTip();
+}, true);
 let mapFrame = 0;
 function scheduleMapWindow() {
   if (mapFrame) return;
@@ -611,7 +624,7 @@ function evList() {
     if (e.k !== 'k') h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd ${e.k}">${e.k === 's' ? 'race story' : 'controversy'}</span>${evMark(e.t)}</h4><p>${evMark(e.s)}</p><p class="note">${e.date ? esc(e.date) + ' · ' : ''}${historyLinks(e)}</p></div></div>`;
     else {
       const kind = {'non-championship': 'non-championship', test: 'testing'}[e.kind];  // championship events carry no tag
-      h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd k">${icon('cross')} fatal</span>${kind ? `<span class="bd s">${kind}</span>` : ''}${e.d != null ? `<span class="lk" data-d="${e.d}">${evMark(e.name)}</span>` : evMark(e.name)}${e.role ? ` <span class="note">· ${evMark(e.role)}</span>` : e.age ? ', aged ' + esc(e.age) : ''}</h4>
+      h += `<div class="evc" data-y="${e.y}"><div class="yr">${e.y}</div><div><h4><span class="bd k">${icon('cross')} fatal</span>${kind ? `<span class="bd s">${kind}</span>` : ''}${e.d != null ? `<span class="lk" tabindex="0" role="link" data-d="${e.d}">${evMark(e.name)}</span>` : evMark(e.name)}${e.role ? ` <span class="note">· ${evMark(e.role)}</span>` : e.age ? ', aged ' + esc(e.age) : ''}</h4>
        ${e.what || e.summary ? `<p>${evMark(e.what || e.summary)}</p>` : ''}<p class="note">${esc(e.date)} · ${evMark(e.event)}${e.circuit ? ' · ' + evMark(e.circuit) : ''}${e.car ? ' · ' + evMark(e.car) : ''}${e.session ? ' · ' + evMark(e.session) : ''}</p>${e.summary ? `<p class="note">${historyLinks(e)}</p>` : ''}${e.du || e.eu ? `<p class="note">${[e.du && `<a href="${esc(e.du)}" target="_blank" rel="noopener">${esc(e.name)} on Wikipedia</a>`, e.eu && `<a href="${esc(e.eu)}" target="_blank" rel="noopener">${esc(e.event)}</a>`].filter(Boolean).join(' · ')}</p>` : ''}</div></div>`;
     }
   }
@@ -695,7 +708,7 @@ function seasonCard(y) {
   <div>${intro ? `<h4>The season in brief</h4><p>${esc(intro.s)} <a href="${esc(intro.u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
     ${regs ? `<h4>Regulation changes</h4>${regs.items.map(it => `<div class="reg"><b>${esc(it.h)}</b><p>${esc(it.s)}</p>${it.sources ? `<p class="note">${historyLinks(it)}</p>` : ''}</div>`).join('')}${regs.u ? `<p class="note"><a href="${esc(regs.u)}" target="_blank" rel="noopener">Wikipedia: ${y} regulation changes</a></p>` : ''}` : ''}
     ${era && era.y0 === y ? `<h4>New era begins</h4><p><b>${esc(era.t)}</b> (${yearSpan(era.y0, era.y1)}). ${esc(era.s)} <a href="${esc(era.u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
-    ${ch.born.length || ch.gone.length || ch.renamed.length ? `<h4>Teams</h4><div class="tags">${ch.born.map(l => { const c = l.c[y].s[0][0]; return `<span class="tag">${tMark(c, y, l)}<span class="lk" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(c))}</span> ${flag(cfl(c))}<span class="tag-n">enters</span></span>`; }).join('')}${ch.renamed.map(([l, a, b]) => `<span class="tag">${esc(cn(a))}${stepArrow}${tMark(b, y, l)}<span class="lk" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(b))}</span> ${flag(cfl(b))}<span class="tag-n">renamed</span></span>`).join('')}${ch.gone.map(l => { const c = l.c[y - 1].s.at(-1)[0]; return `<span class="tag gone">${tMark(c, y - 1, l)}${esc(cn(c))}<span class="tag-n">last raced ${y - 1}</span></span>`; }).join('')}</div>` : ''}
+    ${ch.born.length || ch.gone.length || ch.renamed.length ? `<h4>Teams</h4><div class="tags">${ch.born.map(l => { const c = l.c[y].s[0][0]; return `<span class="tag">${tMark(c, y, l)}<span class="lk" tabindex="0" role="link" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(c))}</span> ${flag(cfl(c))}<span class="tag-n">enters</span></span>`; }).join('')}${ch.renamed.map(([l, a, b]) => `<span class="tag">${esc(cn(a))}${stepArrow}${tMark(b, y, l)}<span class="lk" tabindex="0" role="link" data-l="${esc(l.k)}" data-y="${y}">${esc(cn(b))}</span> ${flag(cfl(b))}<span class="tag-n">renamed</span></span>`).join('')}${ch.gone.map(l => { const c = l.c[y - 1].s.at(-1)[0]; return `<span class="tag gone">${tMark(c, y - 1, l)}${esc(cn(c))}<span class="tag-n">last raced ${y - 1}</span></span>`; }).join('')}</div>` : ''}
     ${debut.length ? `<h4>Debuts <span class="h3n">${debut.length}</span></h4>${pChips(debut)}` : ''}
     ${lastS.length ? `<h4>Final season for <span class="h3n">${lastS.length}</span></h4>${pChips(lastS)}` : ''}
     ${seasonStories(y, 'h4')}
@@ -811,7 +824,7 @@ function loadCircuitLayouts() {
   document.head.append(script);
 }
 const gpName = id => GPS[id] ? GPS[id][0] : id;
-const gpLink = (id, label = gpName(id)) => `<span class="lk" data-gp="${esc(id)}">${esc(label)}</span>`;
+const gpLink = (id, label = gpName(id)) => `<span class="lk" tabindex="0" role="link" data-gp="${esc(id)}">${esc(label)}</span>`;
 function gpWins(rs) {
   const dw = {}, tw = {};
   for (const {y, r} of rs) if (r[9]) {
@@ -1038,11 +1051,11 @@ const carNumber = (n, color) => `<span class="car-number" style="--number-color:
 
 // list rows: lead (position, round, year), media (portrait or team mark), name link with a sub-line, numbers on the right
 const av = (d, c) => face(d, {cls: 'av', c});
-const fxD = d => `<span class="fx-d">${av(d)}<span class="lk" data-d="${d}">${esc(last(D[d][0]))}</span></span>`;
-const dLink = (d, fl = true) => `<span class="lk" data-d="${d}">${esc(D[d][0])}</span>${fl ? ' ' + flag(D[d][2]) : ''}`;
-const dCode = d => `<span class="mini">${av(d)}<span class="lk" data-d="${d}" data-tip="${esc(D[d][0])}">${esc(D[d][1])}</span></span>`;
+const fxD = d => `<span class="fx-d">${av(d)}<span class="lk" tabindex="0" role="link" data-d="${d}">${esc(last(D[d][0]))}</span></span>`;
+const dLink = (d, fl = true) => `<span class="lk" tabindex="0" role="link" data-d="${d}">${esc(D[d][0])}</span>${fl ? ' ' + flag(D[d][2]) : ''}`;
+const dCode = d => `<span class="mini">${av(d)}<span class="lk" tabindex="0" role="link" data-d="${d}" data-tip="${esc(D[d][0])}">${esc(D[d][1])}</span></span>`;
 const linOf = (c, y) => L.find(l => l.c[y] && l.c[y].s.some(s => s[0] === c));
-const tName = (c, y, lin = linOf(c, y)) => lin ? `<span class="lk" data-l="${esc(lin.k)}" data-y="${y}">${esc(cn(c))}</span>` : esc(cn(c));
+const tName = (c, y, lin = linOf(c, y)) => lin ? `<span class="lk" tabindex="0" role="link" data-l="${esc(lin.k)}" data-y="${y}">${esc(cn(c))}</span>` : esc(cn(c));
 const tMark = (c, y, lin = linOf(c, y)) => mark(c, lin);
 const tLink = (c, y, lin = linOf(c, y)) => `<span class="tn">${tMark(c, y, lin)}${tName(c, y, lin)}</span>`;
 const tMedia = (c, y, lin = linOf(c, y)) => `<span class="av tm">${mark(c, lin, '')}</span>`;
@@ -1071,7 +1084,7 @@ function driverPanel(d) {
   <div class="who-nat"><span class="who-cap">${ys.at(-1) === Y1 ? 'Represents' : 'Represented'}</span><span>${nat.map(x => `<span class="hv" data-cty="${esc(x)}">${flag(x)} ${esc(cname(x))}</span>`).join(' / ')}</span></div>
   ${dd[4] ? `<div class="who-born">Born ${esc(fmtDate(dd[4]))}${dd[7] || dd[10] ? ` in ${[dd[7] ? esc(dd[7]) : '', dd[10] ? `<span class="nw hv" data-cty="${esc(dd[10])}">${flag(dd[10])} ${esc(cname(dd[10]))}</span>` : ''].filter(Boolean).join(', ')}` : ''}${dd[5] ? `<br>Died ${esc(fmtDate(dd[5]))}` : ''}</div>` : ''}
   <div class="who-born">In F1 ${yearSpan(ys[0], ys.at(-1))}</div>
-  <div class="who-team"><span class="team-pill">${mark(lp.r[8], lp.l)}<span class="lk" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
+  <div class="who-team"><span class="team-pill">${mark(lp.r[8], lp.l)}<span class="lk" tabindex="0" role="link" data-l="${esc(lp.l.k)}" data-y="${lp.y}">${esc(cn(lp.r[8]))}</span><span class="m">${lp.y < Y1 ? `until ${lp.y}` : `since ${stints.at(-1).y0}`}</span></span></div>
   </div></div>
   ${statTiles([
     [titles[d]?.length || 0, WDC], [tot(2), 'wins'], [(F.TOT[d] || [0])[0], 'poles'], [tot(3), 'podiums'],
@@ -1091,7 +1104,7 @@ function driverPanel(d) {
     const champ = Y[p.y].wdc === d, pos = ps ? standingLabel(ps[0]) : '';
     return pRow({cls: champ ? 'ch' : '', lead: `<button type="button" class="ychip" data-goseason="${p.y}" data-tip="${esc(`Open the ${p.y} season${part ? ' · ' + part : ''}`)}">${p.y}</button>`,
       media: `<span class="av tm">${mark(p.r[8], p.l, '')}</span>`,
-      title: `<span class="lk" data-l="${esc(p.l.k)}" data-y="${p.y}">${esc(cn(p.r[8]))}</span>${eng && en(eng[0]) !== cn(p.r[8]) ? ` <span class="m">· <span class="hv" data-te="${esc(eng[0])}">${esc(en(eng[0]))}</span></span>` : ''}`,
+      title: `<span class="lk" tabindex="0" role="link" data-l="${esc(p.l.k)}" data-y="${p.y}">${esc(cn(p.r[8]))}</span>${eng && en(eng[0]) !== cn(p.r[8]) ? ` <span class="m">· <span class="hv" data-te="${esc(eng[0])}">${esc(en(eng[0]))}</span></span>` : ''}`,
       sub: [p.r[6] != null ? `car <span class="hv" data-tn="${esc(p.r[6])}">${esc(p.r[6])}</span>` : '', `${p.r[1]} start${p.r[1] === 1 ? '' : 's'}`, p.r[2] ? `${p.r[2]} win${p.r[2] > 1 ? 's' : ''}` : '', p.r[3] ? `${p.r[3]} podium${p.r[3] > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · '),
       side: `<span><b>${p.r[4]}</b> pts</span>${pos ? `<span class="pr-s">${champ ? WDC : pos}</span>` : ''}`}); }).join(''), 'yr')}<p class="note">Click a year to open that season; hover it for the rounds driven.</p>
   <p class="note">Data: F1DB. Points include sprints and are counted per team. Pos = final championship position.${dd[11] ? ` Portrait: formula1.com (${dd[11]}).` : ''}${dd[12] ? ` Photo · <a href="${esc(dd[12][1])}" target="_blank" rel="noopener noreferrer">${esc(dd[12][0])}</a>.` : typeof dd[9] === 'string' ? ` Photo · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(dd[9].replace(/^File:/i, ''))}" target="_blank" rel="noopener">Wikimedia Commons</a>.` : ''}</p>`};
@@ -1139,7 +1152,7 @@ function comparePanel() {
     ['Average qualifying', 'avgQ', -1, v => v == null ? '—' : v.toFixed(1)], ['Average finish', 'avgF', -1, v => v == null ? '—' : v.toFixed(1)], ['Driver of the Day', 'dotd', 1, v => v ?? '—'],
     ['Age at debut', 'ageDeb', 0, v => v ?? '—'], ['Age at first win', 'ageWin', -1, v => v ?? '—'], ['Age at first title', 'ageTitle', -1, v => v ?? '—'], ['Best championship', 'best', -1, v => v == null ? '—' : ord(v)], ['Teams', 'teams', 0], ['Career', 'first', 0, (v, x) => `${x.first}–${x.last}`]];
   const head = ds.map((d, i) => { const lp = app[d].at(-1);
-    return `<th scope="col"><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt"><span class="cmpt-marks">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}</span><span>${esc(cn(lp.r[8]))}</span><span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
+    return `<th scope="col"><div class="hd2" style="--c:${SELC[i]}">${face(d, {lazy: false})}<span class="lk" tabindex="0" role="link" data-d="${d}">${esc(D[d][0])}</span><span class="cmpt"><span class="cmpt-marks">${flag(D[d][2])} ${mark(lp.r[8], lp.l)}</span><span>${esc(cn(lp.r[8]))}</span><span class="m">${lp.y}</span></span><button class="rmb" data-rm="${d}" aria-label="Remove ${esc(D[d][0])}">${icon('close')} remove</button></div></th>`; }).join('');
   const body = rows.map(([lab, k, dir, fmt, cnt]) => { const vals = S.map(x => x[k]);
     const ok = vals.filter(v => v != null), bestV = dir > 0 ? Math.max(...ok) : dir < 0 ? Math.min(...ok) : null;
     const bars = dir > 0 && ok.length && Math.max(...ok) > 0;  // a bar under each number, scaled to the row's best
@@ -1264,7 +1277,7 @@ function yearPanel(y) {
   ${v.tyres ? `<h3>Tyres${war(y) ? ' (tyre war)' : ''}</h3><div class="tags">${v.tyres.map(([k, n]) => `<span class="tag">${tyLogo(k)}${esc(tyn(k))} ${flag(T[k] && T[k][1])}<span class="tag-n">${n} team${n > 1 ? 's' : ''}</span></span>`).join('')}</div>` : ''}
   <h3>Engines on the grid</h3><div class="tags">${(v.specs || []).map(([sp, n]) => `<span class="tag">${esc(sp)}<span class="tag-n">${n} entr${n > 1 ? 'ies' : 'y'}</span></span>`).join('')}</div><p class="note">Engine specifications by number of entries (F1DB).</p>
   ${seasonStories(y)}
-  ${ev.k.length ? `<h3 id="ys-fatal">Fatal accidents</h3>${ev.k.map(f => `<p>${icon('cross')} <b>${f.d != null ? `<span class="lk" data-d="${f.d}">${esc(f.name)}</span>` : esc(f.name)}</b>: ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}${fatalDetails(f)}</p>`).join('')}` : ''}
+  ${ev.k.length ? `<h3 id="ys-fatal">Fatal accidents</h3>${ev.k.map(f => `<p>${icon('cross')} <b>${f.d != null ? `<span class="lk" tabindex="0" role="link" data-d="${f.d}">${esc(f.name)}</span>` : esc(f.name)}</b>: ${esc(f.date)}, ${esc(f.event)}, ${esc(f.circuit)}${fatalDetails(f)}</p>`).join('')}` : ''}
   ${ev.c.length ? `<h3 id="ys-contro">Controversies</h3>${ev.c.map(e => `<p><b>${esc(e.t)}</b><br>${esc(e.s)} ${historyLinks(e)}</p>`).join('')}` : ''}`};
 }
 $('pc').addEventListener('click', e => {
@@ -1775,6 +1788,8 @@ $('pmin').addEventListener('click', collapseSelectionPanel);
 $('dv').addEventListener('mousemove', e => { myTip = false; const b = e.target.closest('.bar'); if (b) showTip(e, chipTip(+b.dataset.d, +b.dataset.y, b.dataset.l)); else hideTip(); });
 $('dv').addEventListener('mouseleave', hideTip);
 $('dv').addEventListener('click', e => { const r = e.target.closest('.drow,.bar'); if (r) select(+r.dataset.d, e.shiftKey || e.metaKey); });
+// text links to drivers, teams and Grands Prix, and the team column headers, open with Enter or Space like real links and buttons
+addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.lk, .hcol')) { e.preventDefault(); e.target.click(); } });
 addEventListener('keydown', e => { if (e.key === 'Escape') {
   const zoom = $('zoom');
   if (!zoom.classList.contains('hide')) { zoom.classList.add('hide'); return; }
@@ -2052,7 +2067,7 @@ RAIL.addEventListener('pointerup', () => { railDrag = false; });
 $('sv').addEventListener('scroll', syncRail, {passive: true});
 $('ev').addEventListener('scroll', syncRail, {passive: true});
 // the drivers map drops first names and numbers on phones: redraw it when the window crosses that width, nothing else depends on it
-PHONE.addEventListener('change', () => { drvKey = ''; if (st.view === 'drivers') redraw(); });
+PHONE.addEventListener('change', () => { drvKey = ''; if (st.view === 'drivers' || (st.view === 'teams' && !st.rail)) redraw(); });
 // the year rail measures names in the page face: if it was still loading at the first draw, draw the map once more when it arrives
 if (!document.fonts.check('700 13.5px "Titillium Web"')) document.fonts.load('700 13.5px "Titillium Web"').then(() => { if (st.view === 'teams') redraw(); });
 function redraw() { hideTip(); hov = null; ({teams: drawTeams, drivers: drawDrivers, events: drawEvents, seasons: drawSeasons, gp: drawGP, quiz: drawQuiz})[st.view](); }
