@@ -4,31 +4,31 @@ Explore Formula 1 team lineages, driver careers and race history from **1950 to 
 
 **[Open the interactive map ↗](https://niwkvi.github.io/f1-history-map/)** · [Image credits](#image-credits)
 
-[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-06b.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-06c.webp)](https://niwkvi.github.io/f1-history-map/#teams)
 
 ## Explore the archive
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-06b.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-06c.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
       <strong>Drivers</strong><br>
       Follow Max Verstappen’s career, filter drivers by country, or compare up to four profiles.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-06b.webp" alt="The 1994 season in dark mode, showing champions, standings and regulation changes" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-06c.webp" alt="The 1994 season, showing champions, standings and regulation changes" width="100%"></a><br>
       <strong>Seasons</strong><br>
       Browse champions, standings, race winners and regulation changes by year.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-06b.webp" alt="Belgian Grand Prix profile showing Spa’s historical layouts and named corners" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-06c.webp" alt="Belgian Grand Prix profile showing Spa’s historical layouts and named corners" width="100%"></a><br>
       <strong>Grands Prix</strong><br>
       Look up every edition of a Grand Prix and see how its circuit layouts changed.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-06b.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-06c.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
       <strong>Events</strong><br>
       Search race stories, controversies and fatal accidents with links to sources.
     </td>
