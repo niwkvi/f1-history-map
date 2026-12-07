@@ -1268,7 +1268,7 @@ function yearPanel(y) {
   return {title: `<span class="display-num">${y}</span> season`, body: `<p><button data-goseason="${y}">Open the full ${y} season card</button></p><div class="note">${v.done < v.total ? `in progress: ${v.done} of ${v.total} rounds run` : `${v.total} rounds`}</div>
   <h3>${WDC} standings${v.done < v.total && v.wdc != null ? ' (title already decided)' : ''}</h3>${pRows(s.map(([d, p, pts]) => { const m = mainIn(d, y); return pRow({cls: v.wdc === d ? 'ch' : '', lead: posB(p), media: av(d, m ? tcol(m.l, m.r[8]) : ''), title: dLink(d), sub: m ? tLink(m.r[8], y, m.l) : '', side: `<span><b>${pts}</b> pts</span>`}); }).join(''))}
   ${v.cs ? `<h3>${WCC} standings${v.done < v.total && v.wcc ? ' (title already decided)' : ''}</h3>${pRows(v.cs.map(([c, e, p, pts]) => { const lin = linOf(c, y); return pRow({cls: v.wcc === c ? 'ch' : '', lead: posB(p), media: tMedia(c, y, lin), title: `${tName(c, y, lin)} ${flag(cfl(c))}`, sub: `<span class="hv" data-te="${esc(e)}">${esc(en(e))}</span> ${flag(E[e] && E[e][1])} engine`, side: `<span><b>${pts}</b> pts</span>`}); }).join(''))}` : '<p class="note">The Constructors’ Championship started in 1958.</p>'}
-  ${v.races ? `<h3>Races</h3>${pRows(v.races.map(([rd, gpn, ca, date, circ, ws, wc, pl, fl, ran, gid]) => pRow({cls: ran ? '' : 'nr', lead: rd,
+  ${v.races ? `<h3>Races</h3>${pRows(v.races.map(([rd, gpn, ca, date, circ, ws, wc, pl, fl, ran, gid]) => pRow({cls: ran ? 'pr-race-result' : 'pr-race-result nr', lead: rd,
     media: ran && ws[0] != null ? av(ws[0]) : '<span class="av"></span>',
     title: `<span data-tip="${esc(circ)} · ${esc(date)}">${flag(ca)} ${gpLink(gid, gpn)}</span>`,
     sub: ran ? `${ws.map(w => dLink(w, false)).join(' / ')}${wc.length ? ' · ' + wc.map(c => tLink(c, y)).join(' / ') : ''}` : `${esc(date)} · not run yet`,
@@ -1648,6 +1648,8 @@ let lastPT = '', tapping = false, tapEl = null;
 addEventListener('pointerdown', e => { lastPT = e.pointerType; }, true);
 addEventListener('click', e => {
   if (lastPT !== 'touch') return;
+  // Season links sit inside a circuit/date tooltip; the link, not the wrapper, owns the tap.
+  if (e.target.closest?.('[data-gp]')) { tapEl = null; return; }
   const t = e.target.closest && e.target.closest('.hv, [data-tw], [data-cty], [data-tip], [data-nk], [data-tn], [data-te], .ico.lg, .who>img');
   if (!t || t.closest('#tip')) { tapEl = null; return; }
   // things whose tap is a plain action (open a card, a season, a Grand Prix) just act

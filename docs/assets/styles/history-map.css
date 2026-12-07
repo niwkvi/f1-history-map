@@ -521,6 +521,8 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 .pr-v .ico.lg.sm{margin:0 0 0 4px}
 .tn{display:inline-flex;align-items:center;gap:0;white-space:nowrap}
 .tn .ico.lg.sm{margin-right:5px}
+/* Inline team text shares the winner’s baseline instead of the logo’s flex baseline. */
+.pr-race-result .pr-s .tn{display:inline}
 .prs.sm{grid-template-columns:24px 26px minmax(0,1fr) auto;column-gap:8px;font-size:13.5px}
 .prs.sm .av{width:26px;height:26px}
 .prs.sm .av.tm .ico.lg{width:26px;height:18px}
