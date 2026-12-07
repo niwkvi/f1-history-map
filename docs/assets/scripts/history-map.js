@@ -518,7 +518,7 @@ function drawDrivers() {
     $('dv').innerHTML = '<div class="drivers-empty" role="status"><p class="note">No drivers match these filters.</p></div>';
     return;
   }
-  const ys = d => dyears(d), starts = d => app[d].reduce((s, a) => s + a.r[1], 0);
+  const ys = d => dyears(d), starts = driverStarts;  // a shared drive counts once, as on the driver card
   const sorters = {
     recent: (a, b) => ys(b).at(-1) - ys(a).at(-1) || ys(b)[0] - ys(a)[0] || starts(b) - starts(a),
     debut: (a, b) => ys(b)[0] - ys(a)[0] || app[b][0].r[7].localeCompare(app[a][0].r[7]),
@@ -892,7 +892,7 @@ function gpPanel(id) {
     title: ran ? ws.map(x => dLink(x)).join(' / ') : '<span class="m">not run yet</span>',
     // team on one line; date, round, circuit and laps on the next, in view rather than in a tooltip
     sub: `${ran ? `<span class="pr-tm">${wc.map(c => tLink(c, y)).join(' / ')}</span>` : ''}<span class="pr-m">${[fmtDate(date).replace(/ \d{4}$/, ''), `round ${rd}`, cName, laps ? `${laps} laps` : ''].filter(Boolean).map(esc).join(' · ')}</span>`,
-    side: ran ? `${pl != null ? `<span class="pr-s">pole ${dCode(pl)}</span>` : ''}${fl != null ? `<span class="pr-s">fastest lap ${dCode(fl)}</span>` : ''}` : ''}); }).join('');
+    side: ran ? `${pl != null ? `<span class="pr-s">pole ${dCode(pl)}</span>` : ''}${flHTML(fl)}` : ''}); }).join('');
   const ran = rs.filter(x => x.r[9]);
   return {title: `${flag(g[2] || (CIR[latest.r[11]] || [])[5])} ${esc(g[1])}`, body: `<div class="gp-h">${trackSVG(latest && latest.r[12], ' big')}<div class="who-b">
       <div class="who-nat"><span class="who-cap">Held in</span> ${[...new Map([...circ.keys()].map(cid => CIR[cid] || []).map(c => [c[4] + c[5], c])).values()].map(c => `<span class="nw">${esc(c[4] || '')}, <span class="hv" data-cty="${esc(c[5] || '')}">${flag(c[5])} ${esc(cname(c[5]))}</span></span>`).join(' · ')}</div>
@@ -998,7 +998,7 @@ function helpPanel() {
   ${row(icon('compare'), 'Compare drivers', 'Open a driver and press “Compare with another driver”, then pick the next one on the map or in the search. In the comparison, “+ Add a driver” adds more (up to 4), “remove” takes one out. (Shift+click on the map does the same.)')}
   ${row(icon('order'), 'Team order', 'Left to right, teams still racing come first, by default the one with the longest history; retired teams fill the space after them. Change it with the “Order” menu: titles, wins, history length, age, A–Z.')}
   ${row(icon('calendar'), 'Click a year', 'The full season: standings, every race winner, pole and fastest lap, engines, rule changes.')}
-  ${row(icon('info'), 'Data', `F1DB ${esc(F.meta.f1db)} (results through ${esc(F.meta.lastRace)}, ${esc(F.meta.lastDate)}), Wikipedia, FIA, Formula 1 and Formula 1 Wiki (events and rules), Wikipedia and Wikidata (bases), linked sources (nicknames), formula1.com (current team emblems and driver portraits), Wikimedia Commons and linked archives (historical portraits and emblems), F1Technical and linked sources (archival emblems). Flags: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener">Twemoji</a>, CC BY 4.0.`)}
+  ${row(icon('info'), 'Data', `F1DB${F.meta.f1db ? ' ' + esc(F.meta.f1db) : ''} (results through ${esc(F.meta.lastRace)}, ${esc(F.meta.lastDate)}), Wikipedia, FIA, Formula 1 and Formula 1 Wiki (events and rules), Wikipedia and Wikidata (bases), linked sources (nicknames), formula1.com (current team emblems and driver portraits), Wikimedia Commons and linked archives (historical portraits and emblems), F1Technical and linked sources (archival emblems). Flags: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener">Twemoji</a>, CC BY 4.0.`)}
   ${row(icon('link'), 'Share', 'The address bar keeps the selected driver, e.g. #lewis-hamilton. Esc clears everything.')}`};
 }
 // Legend toggles: a second press closes the panel while it shows the legend
@@ -1053,6 +1053,14 @@ const carNumber = (n, color) => `<span class="car-number" style="--number-color:
 // list rows: lead (position, round, year), media (portrait or team mark), name link with a sub-line, numbers on the right
 const av = (d, c) => face(d, {cls: 'av', c});
 const fxD = d => `<span class="fx-d">${av(d)}<span class="lk" tabindex="0" role="link" data-d="${d}">${esc(last(D[d][0]))}</span></span>`;
+// fastest lap: one driver, or a list when several set the same time
+// drivers who shared the fastest time: two fit as codes; more show the first and "+N", all named in the tip
+const flHTML = fl => {
+  const ds = fl == null ? [] : [].concat(fl);
+  if (!ds.length) return '';
+  const all = ds.map(d => D[d][0]).join(', '), more = ds.length > 2 ? ds.length - 1 : 0;
+  return `<span class="pr-s">${ds.length > 1 ? 'joint fastest lap' : 'fastest lap'} ${(more ? ds.slice(0, 1) : ds).map(dCode).join(' ')}${more ? ` <span class="fl-more" data-tip="Joint fastest lap: ${esc(all)}" aria-label="and ${more} more: ${esc(all)}">+${more}</span>` : ''}</span>`;
+};
 const dLink = (d, fl = true) => `<span class="lk" tabindex="0" role="link" data-d="${d}">${esc(D[d][0])}</span>${fl ? ' ' + flag(D[d][2]) : ''}`;
 const dCode = d => `<span class="mini">${av(d)}<span class="lk" tabindex="0" role="link" data-d="${d}" data-tip="${esc(D[d][0])}">${esc(D[d][1])}</span></span>`;
 const linOf = (c, y) => L.find(l => l.c[y] && l.c[y].s.some(s => s[0] === c));
@@ -1272,7 +1280,7 @@ function yearPanel(y) {
     media: ran && ws[0] != null ? av(ws[0]) : '<span class="av"></span>',
     title: `<span data-tip="${esc(circ)} · ${esc(date)}">${flag(ca)} ${gpLink(gid, gpn)}</span>`,
     sub: ran ? `${ws.map(w => dLink(w, false)).join(' / ')}${wc.length ? ' · ' + wc.map(c => tLink(c, y)).join(' / ') : ''}` : `${esc(date)} · not run yet`,
-    side: ran ? `${pl != null ? `<span class="pr-s">pole ${dCode(pl)}</span>` : ''}${fl != null ? `<span class="pr-s">fastest lap ${dCode(fl)}</span>` : ''}` : ''})).join(''))}<p class="note">Hover a Grand Prix for circuit and date. Data: F1DB.</p>` : ''}
+    side: ran ? `${pl != null ? `<span class="pr-s">pole ${dCode(pl)}</span>` : ''}${flHTML(fl)}` : ''})).join(''))}<p class="note">Hover a Grand Prix for circuit and date. Data: F1DB.</p>` : ''}
   ${eraOf(y) ? `<h3>Era</h3><div class="callout"><b>${esc(eraOf(y).t)}</b> <span class="note">${eraOf(y).y0}–${eraOf(y).y1}</span><p>${esc(eraOf(y).s)} <a href="${esc(eraOf(y).u)}" target="_blank" rel="noopener">Wikipedia</a></p></div>` : ''}
   ${ptsOf(y) ? `<h3 id="ys-pts">Points system</h3><p><b>${esc(ptsOf(y).pts)}</b>${ptsOf(y).fl ? ` · +${esc(ptsOf(y).fl)} for fastest lap` : ''} <span class="note">(${esc(ptsOf(y).seasons)}; positions 1st, 2nd, …)</span> <a href="${esc(ptsOf(y).u)}" target="_blank" rel="noopener">Wikipedia</a></p>` : ''}
   ${v.tyres ? `<h3>Tyres${war(y) ? ' (tyre war)' : ''}</h3><div class="tags">${v.tyres.map(([k, n]) => `<span class="tag">${tyLogo(k)}${esc(tyn(k))} ${flag(T[k] && T[k][1])}<span class="tag-n">${n} team${n > 1 ? 's' : ''}</span></span>`).join('')}</div>` : ''}

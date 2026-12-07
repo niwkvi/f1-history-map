@@ -516,6 +516,7 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
 .av.tm{display:flex;align-items:center;justify-content:center;background:none;box-shadow:none;border-radius:0}
 .av.tm .ico.lg{width:32px;height:22px;margin:0}
 .pr-s .lk{font-weight:600}
+.fl-more{font-weight:600;color:var(--ink);cursor:help}
 .pr-v{display:grid;justify-items:end;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pr-v b{font-size:15px}
 .pr-v .ico.lg.sm{margin:0 0 0 4px}

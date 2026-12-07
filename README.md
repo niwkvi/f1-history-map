@@ -67,14 +67,12 @@ The published data is checked in. To regenerate it, use Python 3.12 or later and
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-mkdir -p data/f1db
-curl -fL https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip -o data/f1db.zip
-unzip -o data/f1db.zip -d data/f1db
+python scripts/fetch_f1db.py v2026.23.0
 python scripts/fetch_wiki.py
 python scripts/build_history_map.py
 ```
 
-Wikipedia pages can change between builds. To reuse downloaded inputs, run the builder with `--data-dir /path/to/data`, where the directory contains `f1db/` and `wiki/`.
+Wikipedia pages can change between builds. To reuse downloaded inputs, run the builder with `--data-dir /path/to/data`, where the directory contains `f1db/` and `wiki/`. `fetch_f1db.py` checks the archive against the release checksums and writes `f1db/release.json`; the builder takes the F1DB version shown on the site from that file.
 
 </details>
 

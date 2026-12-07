@@ -2128,5 +2128,13 @@
       "short": "2026 power units",
       "s": "New power units take about half their output from electric power and run on fully sustainable fuel. Cars are smaller and lighter with movable aerodynamics, and Audi and Cadillac join the grid."
     }
+  },
+  "season_intros": {
+    "_": "Used in place of the Wikipedia lead while that article still describes the season in the present tense",
+    "2026": {
+      "s": "The 2026 FIA Formula One World Championship was the 77th running of the Formula One World Championship. The season comprised 23 Grands Prix and concluded in Abu Dhabi on 6 December. Kimi Antonelli won the Drivers' Championship and Mercedes won the Constructors' Championship.",
+      "u": "https://www.formula1.com/en/results/2026/races",
+      "label": "Formula 1"
+    }
   }
 }

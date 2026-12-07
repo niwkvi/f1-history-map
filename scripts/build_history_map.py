@@ -349,6 +349,15 @@ def team_staff(D, lineages):
     return out
 
 
+def f1db_release():
+    """The F1DB tag recorded by scripts/fetch_f1db.py; the version is never guessed from file names."""
+    manifest = F1DB / "release.json"
+    if not manifest.exists():
+        print(f"warning: {manifest} is missing, the data will not name an F1DB release (use scripts/fetch_f1db.py)")
+        return None
+    return json.loads(manifest.read_text())["tag"]
+
+
 def main():
     history_notes = json.loads((SOURCES / "history_notes.json").read_text(encoding="utf-8"))
     races = t("races")
@@ -466,7 +475,8 @@ def main():
     # ---- calendar (winners, poles, fastest laps) and full constructors' table ----
     circ = t("circuits").set_index("id")
     fl = t("races-fastest-laps")
-    fl1 = fl[fl.positionNumber == 1].groupby("raceId").driverId.first()
+    # drivers who share the fastest time are all listed (e.g. seven at the 1954 British GP)
+    fl1 = fl[fl.positionNumber == 1].groupby("raceId").driverId.apply(lambda ds: list(dict.fromkeys(ds)))
     win = res[res.positionNumber == 1].groupby("raceId")
     pole = res[res.polePosition == True].groupby("raceId").driverId.first()  # noqa: E712
     ran = set(res.raceId)
@@ -497,7 +507,7 @@ def main():
             circ["name"].get(r.circuitId, ""),
             [didx[d] for d in w.driverId] if w is not None else [],
             list(dict.fromkeys(w.constructorId)) if w is not None else [],
-            didx.get(pole.get(r.id)), didx.get(fl1.get(r.id)), r.id in ran,
+            didx.get(pole.get(r.id)), (lambda f: None if not f else didx[f[0]] if len(f) == 1 else [didx[d] for d in f])(fl1.get(r.id)), r.id in ran,
             r.grandPrixId, r.circuitId, layout_for(r.circuitId, y),
             int(r.laps) if pd.notna(r.laps) else None, float(r.distance) if pd.notna(r.distance) else None,
         ])
@@ -681,10 +691,10 @@ def main():
         "D": D, "W": [i for i, d in enumerate(used) if drivers.loc[d].gender == "FEMALE"], "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
         "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "staff": team_staff(D, {l["k"] for l in L}), "eras": with_era_notes((eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {})), "points": wiki_points(),
-        "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
+        "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros() | {y: v for y, v in history_notes.get("season_intros", {}).items() if not y.startswith("_")}, "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,
-            "f1db": (F1DB / "checksums_sha256.txt").exists() and "v2026.23.0",
+            "f1db": f1db_release(),
             "built": pd.Timestamp.now().strftime("%Y-%m-%d"),
         },
     }
