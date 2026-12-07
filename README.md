@@ -4,38 +4,38 @@ Explore Formula 1 team lineages, driver careers and race history from **1950 to 
 
 **[Open the interactive map ↗](https://niwkvi.github.io/f1-history-map/)** · [Image credits](#image-credits)
 
-[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-06c.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-07.webp)](https://niwkvi.github.io/f1-history-map/#teams)
 
 ## Explore the archive
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-06c.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-07.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
       <strong>Drivers</strong><br>
       Follow Max Verstappen’s career, filter drivers by country, or compare up to four profiles.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-06c.webp" alt="The 1994 season, showing champions, standings and regulation changes" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-07.webp" alt="The completed 2026 season with champions, standings and the Abu Dhabi penalty note" width="100%"></a><br>
       <strong>Seasons</strong><br>
       Browse champions, standings, race winners and regulation changes by year.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-06c.webp" alt="Belgian Grand Prix profile showing Spa’s historical layouts and named corners" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-07.webp" alt="Abu Dhabi Grand Prix profile showing Yas Marina and its race history" width="100%"></a><br>
       <strong>Grands Prix</strong><br>
       Look up every edition of a Grand Prix and see how its circuit layouts changed.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-06c.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-07.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
       <strong>Events</strong><br>
       Search race stories, controversies and fatal accidents with links to sources.
     </td>
   </tr>
 </table>
 
-F1 History Map is an independent fan project. The results snapshot runs through the 2026 Qatar Grand Prix on 29 November 2026.
+F1 History Map is an independent fan project. The results snapshot runs through the 2026 Abu Dhabi Grand Prix on 6 December 2026.
 
 ## Development
 
@@ -68,7 +68,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p data/f1db
-curl -fL https://github.com/f1db/f1db/releases/download/v2026.22.0/f1db-csv.zip -o data/f1db.zip
+curl -fL https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip -o data/f1db.zip
 unzip -o data/f1db.zip -d data/f1db
 python scripts/fetch_wiki.py
 python scripts/build_history_map.py
@@ -80,7 +80,7 @@ Wikipedia pages can change between builds. To reuse downloaded inputs, run the b
 
 ## Sources and credits
 
-- **Race data.** [F1DB v2026.22.0](https://github.com/f1db/f1db/releases/tag/v2026.22.0) supplies results, standings, entries, driver records and team chronology. The browser dataset transforms the source tables. F1DB is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Race data.** [F1DB v2026.23.0](https://github.com/f1db/f1db/releases/tag/v2026.23.0) supplies results, standings, entries, driver records and team chronology. The browser dataset transforms the source tables. F1DB is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **History and rules.** [Wikipedia](https://en.wikipedia.org/wiki/History_of_Formula_One) supplies season and regulation excerpts and event listings under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Excerpts may be shortened or reformatted, and the site links to the original articles. The [reviewed notes](sources/history_notes.json) also cite FIA decisions, Formula 1 reports and [Formula 1 Wiki](https://f1.fandom.com/wiki/Formula_1_Wiki). [Nickname origins](sources/nickname_origins.json), [team bases](sources/team_bases.json) and [team principals and technical directors](sources/team_staff.json) carry their own references. Staff years before the 1990s are approximate.
 - **Race incidents.** [Formula 1 Race Events on Kaggle](https://www.kaggle.com/datasets/jtrotman/formula-1-race-events) supplements the [Wikipedia register of driver fatalities](https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities) with red-flag, safety-car and track-worker records. The site links to the reports and decisions used for each reviewed incident.
 - **Driver photos.** [Wikimedia Commons](https://commons.wikimedia.org/) via Wikipedia and [Wikidata](https://www.wikidata.org/), [Formula 1](https://www.formula1.com/en/drivers) and its historical archive, [Indianapolis Motor Speedway Museum](https://imsmuseum.org/), and the [Hispano Suiza press archive](https://www.hispanosuizacars.com/).

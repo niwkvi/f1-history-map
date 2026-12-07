@@ -1660,6 +1660,28 @@
           "https://www.fia.com/news/fia-statement-treatment-tyres-2023-fia-formula-1-qatar-grand-prix-update"
         ]
       ]
+    },
+    {
+      "y": 2026,
+      "date": "2026-12-06",
+      "raceId": 1172,
+      "placement": "standings",
+      "t": "Abu Dhabi: Norris penalty changes third place",
+      "s": "Lando Norris crossed the line fourth but dropped to fifth after a five-second penalty for leaving the track and gaining an advantage while defending against George Russell. The penalty cost McLaren two points: Red Bull finished third on 485, ahead of McLaren on 484. Without the penalty, McLaren would have had 486. The FIA classification records McLaren’s notice of intention to appeal. The standings shown include the penalty and may change if it is overturned.",
+      "sources": [
+        [
+          "FIA: stewards’ decision",
+          "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf"
+        ],
+        [
+          "FIA: classification and appeal notice",
+          "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf"
+        ],
+        [
+          "Formula 1: constructors’ standings",
+          "https://www.formula1.com/en/results/2026/team"
+        ]
+      ]
     }
   ],
   "track_staff_accidents": [

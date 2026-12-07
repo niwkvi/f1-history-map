@@ -684,7 +684,7 @@ def main():
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros(), "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,
-            "f1db": (F1DB / "checksums_sha256.txt").exists() and "v2026.22.0",
+            "f1db": (F1DB / "checksums_sha256.txt").exists() and "v2026.23.0",
             "built": pd.Timestamp.now().strftime("%Y-%m-%d"),
         },
     }
