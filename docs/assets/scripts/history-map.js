@@ -683,7 +683,7 @@ function lineChanges(y) {
 }
 function seasonCard(y) {
   const v = Y[y], w = v.wdc, era = eraOf(y), pts = ptsOf(y), intro = F.intro && F.intro[y], regs = F.regs && F.regs[y], ev = evBy[y] || {k: [], c: []};
-  const champ = d => { const m = mainIn(d, y); return `<div class="champ">${face(d, {empty: 'ph0'})}<div><span class="note" data-tip="World Drivers’ Champion">${WDC}${v.done < v.total ? ' (decided)' : ''}</span><b>${dLink(d)}</b>${m ? `${tdot(m.l, m.r[8])}${esc(cn(m.r[8]))} · ${P[d] && P[d][y] ? P[d][y][1] + ' pts' : ''}` : ''}</div></div>`; };
+  const champ = d => { const m = mainIn(d, y); return `<div class="champ">${face(d, {empty: 'ph0'})}<div><span class="note" data-tip="World Drivers’ Champion">${WDC}${v.done < v.total ? ' (decided)' : ''}</span><b>${dLink(d)}</b>${m ? `${tLink(m.r[8], y, m.l)} · ${P[d] && P[d][y] ? P[d][y][1] + ' pts' : ''}` : ''}</div></div>`; };
   const wins = {}, poles = {}; for (const r of v.races || []) { if (!r[9]) continue; for (const d of r[5]) wins[d] = (wins[d] || 0) + 1; if (r[7] != null) poles[r[7]] = (poles[r[7]] || 0) + 1; }
   const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
   const tw = top(wins), tp = top(poles);
@@ -1009,11 +1009,23 @@ $('theme').onclick = () => { const t = document.documentElement.dataset.theme ==
 let panelRequest = 0;
 // true while the panel shows the selected driver (or the comparison), so closing it also clears that selection
 let selPanel = false;
+// Pin the phone card to the visible screen even when mobile Safari zooms the page.
+function fitPhonePanel() {
+  const panel = $('panel'), viewport = window.visualViewport;
+  if (!isPhone() || !viewport) return;
+  for (const [key, value] of Object.entries({
+    x: viewport.offsetLeft, y: viewport.offsetTop, width: viewport.width, height: viewport.height
+  })) panel.style.setProperty(`--panel-${key}`, `${value}px`);
+}
+window.visualViewport?.addEventListener('resize', fitPhonePanel);
+window.visualViewport?.addEventListener('scroll', fitPhonePanel);
+PHONE.addEventListener('change', fitPhonePanel);
 function open(content, wide = false, onReady) {
   selPanel = false;
   $('pmin').classList.add('hide');
   const panel = $('panel'), body = $('pc'), title = $('panel-title'), request = ++panelRequest;
   panel.dataset.card = '';
+  fitPhonePanel();
   panel.classList.add('open');
   panel.classList.toggle('wide', wide);
   const deferred = typeof content === 'function';
@@ -1313,7 +1325,7 @@ function showSelectionPanel() {
   else if (st.sel.length) open(driverPanel(st.sel[0]));
   else if (selPanel) $('panel').classList.remove('open');
   selPanel = st.sel.length > 0;
-  $('pmin').classList.toggle('hide', !selPanel || !['teams', 'drivers'].includes(st.view));
+  $('pmin').classList.toggle('hide', !selPanel);
 }
 function driverRowFill(d) {
   const index = st.sel.indexOf(d);
@@ -1389,8 +1401,8 @@ function route(h = hashRef()) {
   cmpMode = false;
   select(driver, false, 'auto');
 }
-function renderPick() { updSel(); const onMap = ['teams', 'drivers'].includes(st.view);
-  $('pick').classList.toggle('hide', !onMap);  // chips only where the selection is drawn
+function renderPick() { updSel();
+  $('pick').classList.toggle('hide', !st.sel.length); // keep a way to reopen a collapsed card in every view
   $('pick').innerHTML = st.sel.map((d, i) => `<span style="background:${SELC[i]};color:${txtOn(SELC[i])}" data-o="${d}" title="Open ${esc(D[d][0])}">${esc(D[d][1])} <button data-x="${d}" aria-label="Remove">${icon('close')}</button></span>`).join('') + (st.sel.length >= 2 ? `<button id="cmpbtn">Compare ${st.sel.length}</button>` : ''); }
 $('pick').onclick = e => {
   if (e.target.id === 'cmpbtn') { showSelectionPanel(); return; }
@@ -2020,6 +2032,9 @@ function setView(v, defer = false) {
     selPanel = false;
   }
   st.view = v;
+  const collapseLabel = ['teams', 'drivers'].includes(v) ? 'Collapse the card, keep the lines' : 'Collapse the driver card';
+  $('pmin').setAttribute('aria-label', collapseLabel);
+  $('pmin').dataset.tip = collapseLabel;
   $('opts').classList.toggle('hide', v === 'gp');
   renderPick();
   for (const k of VIEWS) { $('v-' + k).setAttribute('aria-pressed', k === v); $(BOX[k]).classList.toggle('hide', k !== v); }

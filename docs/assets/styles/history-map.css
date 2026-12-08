@@ -650,7 +650,8 @@ aside h3 .h3n{margin-left:6px;color:var(--mut);font-weight:700;letter-spacing:0}
   .tb.open .optsb::after{transform:translateY(2px) rotate(-135deg)}
   .tb:not(.open)>:is(#cmode,.ns,.grp,.dec-nav){display:none!important}
   .tb .dec-nav{overflow-x:auto;max-width:100%;flex-wrap:nowrap}
-  aside{position:fixed;inset:0;width:100%!important;z-index:15;border-left:0}
+  .tb input[type=search]{font-size:16px} /* avoid iOS zooming small search fields */
+  #panel{position:fixed;inset:var(--panel-y,0px) auto auto var(--panel-x,0px);width:var(--panel-width,100%);height:var(--panel-height,100%);z-index:15;border-left:0}
   aside .panel-heading{position:relative;z-index:1;background:var(--pan)}
   #tip{max-width:calc(100vw - 16px);font-size:14px}
 }
