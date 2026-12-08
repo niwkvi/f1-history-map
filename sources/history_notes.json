@@ -14,7 +14,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/re-writing-the-f1-rule-book-part-1-from-wing-cars-to-flat-bottoms.EJZ73Lnn0c6EgcMKMAWOU"
         ]
-      ]
+      ],
+      "h": "Lotus 88 twin chassis banned"
     },
     {
       "y": 1982,
@@ -30,7 +31,8 @@
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/1982_San_Marino_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "Pironi defies Villeneuve at Imola"
     },
     {
       "y": 1982,
@@ -44,7 +46,8 @@
       ],
       "raceId": 358,
       "date": "1982-01-23",
-      "major": true
+      "major": true,
+      "h": "Drivers strike over super licences"
     },
     {
       "y": 1982,
@@ -62,7 +65,8 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "Piquet and Rosberg disqualified over water tanks"
     },
     {
       "y": 1984,
@@ -82,7 +86,8 @@
           "Motor Sport archive",
           "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/"
         ]
-      ]
+      ],
+      "h": "Tyrrell excluded from the season"
     },
     {
       "y": 1992,
@@ -98,7 +103,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/beyond-the-grid-perry-mccarthy-on-driving-for-1990s-f1-non-starters-andrea.7hwGk6cDPe9n085g1VAAUD"
         ]
-      ]
+      ],
+      "h": "Andrea Moda thrown out"
     },
     {
       "y": 1994,
@@ -114,7 +120,8 @@
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/1994_Australian_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "Schumacher and Hill collide for the title"
     },
     {
       "y": 1994,
@@ -130,7 +137,8 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "Benetton cheating allegations"
     },
     {
       "y": 1994,
@@ -148,7 +156,8 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "Schumacher ignores the black flag"
     },
     {
       "y": 1997,
@@ -162,7 +171,8 @@
       ],
       "raceId": 614,
       "date": "1997-10-26",
-      "major": true
+      "major": true,
+      "h": "Schumacher excluded after the Jerez collision"
     },
     {
       "y": 2005,
@@ -184,7 +194,8 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "BAR disqualified and banned for two races"
     },
     {
       "y": 2005,
@@ -206,7 +217,8 @@
         ]
       ],
       "raceId": 740,
-      "date": "2005-06-19"
+      "date": "2005-06-19",
+      "h": "Only six cars start at Indianapolis"
     },
     {
       "y": 2007,
@@ -226,7 +238,9 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "Spygate: McLaren excluded and fined",
+      "date": "2007-09-13"
     },
     {
       "y": 2008,
@@ -248,7 +262,8 @@
           "Autosport reporting",
           "https://www.autosport.com/f1/news/a-journalists-notes-on-the-crashgate-scandal-5080573/5080573/"
         ]
-      ]
+      ],
+      "h": "Crashgate"
     },
     {
       "y": 2013,
@@ -265,7 +280,8 @@
           "FIA International Tribunal",
           "https://www.fia.com/news/international-tribunal-0"
         ]
-      ]
+      ],
+      "h": "Mercedes' secret tyre test"
     },
     {
       "y": 2014,
@@ -281,7 +297,8 @@
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/2014_Australian_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "Ricciardo disqualified over fuel flow"
     },
     {
       "y": 2020,
@@ -298,7 +315,8 @@
           "FIA statement",
           "https://api.fia.com/news/fia-statement-following-communication-seven-formula-1-teams"
         ]
-      ]
+      ],
+      "h": "Ferrari's confidential engine settlement"
     },
     {
       "y": 2020,
@@ -315,7 +333,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/formula-1-fia-and-agpc-announce-cancellation-of-the-2020-season-grand.KKpXZDcd77WbO6T0MGoO7"
         ]
-      ]
+      ],
+      "h": "Melbourne cancelled over COVID-19"
     },
     {
       "y": 2021,
@@ -331,7 +350,8 @@
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/2021_Belgian_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "A race without racing at Spa"
     },
     {
       "y": 2021,
@@ -347,7 +367,8 @@
           "Formula 1 Wiki",
           "https://f1.fandom.com/wiki/2021_Abu_Dhabi_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "Final-lap restart decides the title"
     },
     {
       "y": 2021,
@@ -369,7 +390,8 @@
           "Autosport",
           "https://www.autosport.com/f1/news/the-biggest-incidents-of-f1-cheating-spygate-crashgate-and-more/6552372/"
         ]
-      ]
+      ],
+      "h": "Hamilton's rear wing fails a test"
     },
     {
       "y": 2022,
@@ -387,7 +409,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/formula-1-and-fia-statement-on-the-saudi-arabian%20grand-prix.2iapJERWPKRQeByhgeO3cj"
         ]
-      ]
+      ],
+      "h": "Attack near the Jeddah circuit"
     },
     {
       "y": 2022,
@@ -405,7 +428,8 @@
           "FIA recovery review",
           "https://www.fia.com/sites/default/files/2022_f1_japanese_gp_car_recovery_review_final_v3_rdl.pdf"
         ]
-      ]
+      ],
+      "h": "Recovery vehicle on track in the rain"
     },
     {
       "y": 2022,
@@ -422,7 +446,8 @@
           "FIA breach agreement",
           "https://www.fia.com/news/accepted-breach-agreement-between-red-bull-racing-team-and-fia-breach-2021-fia-formula-one"
         ]
-      ]
+      ],
+      "h": "Red Bull breaches the cost cap"
     },
     {
       "y": 2023,
@@ -434,7 +459,8 @@
           "Formula 1 practice report",
           "https://www.formula1.com/en/latest/article/what-the-teams-said-thursday-practice-in-las-vegas.2by0P03zUTFfMYDJpiPwYR.2by0P03zUTFfMYDJpiPwYR"
         ]
-      ]
+      ],
+      "h": "Drain cover wrecks Sainz's Ferrari"
     },
     {
       "y": 2023,
@@ -452,7 +478,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/breaking-fernando-alonsos-saudi-arabian-grand-prix-podium-reinstated-after.1QaHGAtZu9W5k6nYsnR1id"
         ]
-      ]
+      ],
+      "h": "Alonso's podium taken and returned"
     },
     {
       "y": 2023,
@@ -474,7 +501,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Three red flags in Melbourne"
     },
     {
       "y": 2024,
@@ -492,7 +520,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/piastri-wins-hungarian-grand-prix-as-norris-belatedly-hands-back-lead-in.70F4mNzYrbmvNYaj8KXm18"
         ]
-      ]
+      ],
+      "h": "McLaren asks Norris to give back the lead"
     },
     {
       "y": 1997,
@@ -508,7 +537,8 @@
           "McLaren",
           "https://www.mclaren.com/racing/latest-news/mclarenracing/article/mclaren-extra-pedal-3153421/"
         ]
-      ]
+      ],
+      "h": "McLaren's brake-steer pedal"
     },
     {
       "y": 2011,
@@ -526,10 +556,785 @@
           "https://press.pirelli.com/vettel-continues-his-leadership-with-pirelli-in-belgium/"
         ]
       ],
-      "major": true
+      "major": true,
+      "h": "Blistering tyres at Spa"
+    },
+    {
+      "y": 1975,
+      "t": "1975 Spanish Grand Prix",
+      "h": "Stommelen's crash stops Montjuïc",
+      "s": "Drivers had protested about poorly fitted barriers at Montjuïc. Rolf Stommelen's Hill lost its rear wing and crashed over the barrier, killing four people. The race was stopped and half points were awarded; Lella Lombardi's sixth place made her the only woman to score in a championship race.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1975_Spanish_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1976,
+      "t": "1976 British Grand Prix",
+      "h": "Hunt disqualified from his home win",
+      "s": "James Hunt was caught in a first-corner crash that stopped the race. He took the restart in his repaired McLaren and won, but after protests from Ferrari and others the FIA disqualified him and gave the win to Niki Lauda.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1976_British_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1985,
+      "t": "1985 South African Grand Prix",
+      "h": "Teams stay away over apartheid",
+      "s": "Ligier and Renault did not take part after the French government called for a boycott of South Africa over apartheid. It was the last South African Grand Prix until 1992.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1985_South_African_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1989,
+      "t": "1989 Japanese Grand Prix",
+      "h": "Senna disqualified after the Suzuka collision",
+      "s": "Ayrton Senna and Alain Prost collided at the chicane. Senna rejoined through the escape road and won, but was disqualified for missing the chicane, which handed the win to Alessandro Nannini and the title to Prost.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1989_Japanese_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1990,
+      "t": "1990 Japanese Grand Prix",
+      "h": "Senna takes Prost out at the first corner",
+      "s": "Ayrton Senna and Alain Prost collided at the first corner, a year after their clash at the same circuit. Both retired, and the title went to Senna.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1990_Japanese_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1998,
+      "t": "1998 Australian Grand Prix",
+      "h": "Coulthard hands Häkkinen the win",
+      "s": "Mika Häkkinen lost the lead after an unplanned pit stop. Late in the race David Coulthard let him back past, honouring a pre-race agreement that whoever led at the first corner should win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1998_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1998,
+      "t": "1998 British Grand Prix",
+      "h": "Schumacher wins in the pit lane",
+      "s": "Michael Schumacher was given a late stop-go penalty in a wet race. He served it on the last lap and crossed the finish line in the pit lane, and the win stood because the penalty had been issued incorrectly.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/1998_British_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2002,
+      "t": "2002 Austrian Grand Prix",
+      "h": "Barrichello yields on the last lap",
+      "s": "Ferrari told Rubens Barrichello to let Michael Schumacher past for the win at the finish. The crowd booed, Ferrari and both drivers were fined over the podium ceremony, and team orders that affect the result were banned from 2003.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2002_Austrian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2003,
+      "t": "2003 Brazilian Grand Prix",
+      "h": "Fisichella's win confirmed after the race",
+      "s": "The race was stopped after crashes on lap 55 and Kimi Räikkönen was declared the winner. Jordan's appeal showed that Giancarlo Fisichella had already started the next lap, so the result was recalculated and he was given his first win.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2003_Brazilian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2006,
+      "t": "2006 Monaco Grand Prix",
+      "h": "Schumacher stops at Rascasse",
+      "s": "Michael Schumacher stopped his Ferrari at Rascasse late in qualifying while on provisional pole, spoiling rivals' last laps. The stewards judged it deliberate and sent him to the back of the grid.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2006_Monaco_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2006,
+      "t": "2006 Turkish Grand Prix",
+      "h": "Trophy ceremony draws an FIA fine",
+      "s": "Felipe Massa's first win was followed by a podium ceremony at which Mehmet Ali Talat presented the trophy as President of the Turkish Republic of Northern Cyprus. The FIA fined the race organisers for bringing politics into the ceremony.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2006_Turkish_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2007,
+      "t": "2007 Hungarian Grand Prix",
+      "h": "Alonso holds Hamilton in the pits",
+      "s": "In qualifying Fernando Alonso waited in the McLaren pit box and stopped Lewis Hamilton from setting a final lap. The stewards gave Alonso a five-place grid penalty and McLaren scored no constructors' points from the race.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2007_Hungarian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2008,
+      "t": "2008 Belgian Grand Prix",
+      "h": "Hamilton loses Spa win for cutting the chicane",
+      "s": "Lewis Hamilton cut the final chicane while fighting Kimi Räikkönen and gave the place back before passing him again. A 25-second penalty dropped him to third, Felipe Massa won, and McLaren's appeal was ruled inadmissible.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2008_Belgian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2009,
+      "t": "2009 Australian Grand Prix",
+      "h": "Hamilton disqualified for misleading the stewards",
+      "s": "Lewis Hamilton and McLaren gave the stewards a misleading account of Jarno Trulli passing him behind the safety car. Trulli's penalty was withdrawn and Hamilton was disqualified from third place.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2009_Australian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2010,
+      "t": "2010 German Grand Prix",
+      "h": "'Fernando is faster than you'",
+      "s": "Ferrari's radio message to leader Felipe Massa let Fernando Alonso through to win. Ferrari was fined for breaking the ban on team orders, and the rule was dropped for 2011.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2010_German_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2011,
+      "t": "2011 Bahrain Grand Prix",
+      "h": "Race cancelled amid protests",
+      "s": "The season opener in Bahrain was postponed after anti-government protests. The World Motor Sport Council reinstated it for later in the year, but after criticism from teams and others the organisers withdrew it.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2011_Bahrain_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2012,
+      "t": "2012 Bahrain Grand Prix protests",
+      "h": "Race held amid protests",
+      "s": "Formula 1 went back to Bahrain a year after the cancellation while anti-government protests continued. The decision was widely criticised, and a Force India team car was caught near a petrol-bomb attack.",
+      "date": "2012-04-22",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2012_Bahrain_Grand_Prix_protests"
+        ]
+      ]
+    },
+    {
+      "y": 2013,
+      "t": "2013 Malaysian Grand Prix",
+      "h": "Multi 21: Vettel ignores team orders",
+      "s": "Red Bull told its drivers to hold position after the last stops. Sebastian Vettel passed Mark Webber anyway and won, and the coded instruction 'Multi 21' became shorthand for the row.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2013_Malaysian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2019,
+      "t": "2019 Canadian Grand Prix",
+      "h": "Vettel loses Montreal win to a penalty",
+      "s": "Sebastian Vettel crossed the line first but a five-second penalty for an unsafe return to the track gave the win to Lewis Hamilton. Vettel swapped the first- and second-place boards in parc fermé.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2019_Canadian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "t": "2021 Bahrain Grand Prix",
+      "h": "Track limits at Turn 4",
+      "s": "Max Verstappen passed Lewis Hamilton for the lead outside the track limits at Turn 4 and had to give the place back. Hamilton won, and the inconsistent track-limits rules were widely criticised.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_Bahrain_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2021,
+      "t": "2021 Saudi Arabian Grand Prix",
+      "h": "Verstappen and Hamilton clash in Jeddah",
+      "s": "Lewis Hamilton ran into the back of Max Verstappen when Verstappen slowed while being told to give a place back. Verstappen received two time penalties, including one for erratic driving, and Hamilton won to level the points.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2021_Saudi_Arabian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2022,
+      "t": "2022 Italian Grand Prix",
+      "h": "Monza finishes behind the safety car",
+      "s": "Daniel Ricciardo's McLaren stopped with six laps left, and the race ended behind the safety car because marshals could not move the car in time. Max Verstappen won as the crowd booed.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2022_Italian_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2023,
+      "t": "2023 United States Grand Prix",
+      "h": "Hamilton and Leclerc disqualified for plank wear",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2023_United_States_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 2026,
+      "t": "2026 Monaco Grand Prix",
+      "h": "Monaco result goes to appeal",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix"
+        ]
+      ]
+    },
+    {
+      "y": 1978,
+      "t": "Brabham BT46B",
+      "h": "Brabham's fan car wins once",
+      "s": "Brabham's BT46B used a fan, said to cool the engine, that also sucked the car to the track. Niki Lauda won with it in Sweden. Brabham withdrew the car after that race, although the FIA had said it could keep racing for the rest of the season.",
+      "date": "1978-06-17",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Brabham_BT46B"
+        ]
+      ]
+    },
+    {
+      "y": 1999,
+      "t": "Ferrari F399",
+      "h": "Ferrari disqualified, then reinstated",
+      "s": "Both Ferraris were disqualified after the Malaysian Grand Prix because their bargeboards were outside the permitted dimensions. The FIA Court of Appeal reinstated them a week later, which kept the title fight open until the last race.",
+      "date": "1999-10-17",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Ferrari_F399"
+        ]
+      ]
+    },
+    {
+      "y": 2009,
+      "t": "FIA–FOTA dispute",
+      "h": "Teams threaten a breakaway series",
+      "s": "The teams' association FOTA opposed the FIA's plan for an optional budget cap with separate technical rules. FOTA announced its own championship before a compromise kept the teams in Formula 1.",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FIA–FOTA_dispute"
+        ]
+      ]
+    },
+    {
+      "y": 1982,
+      "t": "FISA–FOCA war",
+      "h": "FISA–FOCA war",
+      "s": "The governing body FISA and the teams' association FOCA fought over rules, money and control of the sport. It came to a head when FOCA-aligned teams boycotted the 1982 San Marino Grand Prix.",
+      "major": true,
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/FISA–FOCA_war"
+        ]
+      ]
+    },
+    {
+      "y": 2012,
+      "t": "Mercedes F1 W03",
+      "h": "Mercedes' double DRS protested",
+      "s": "Lotus protested the Mercedes system that used the DRS to stall the front wing. The stewards in China rejected the protest, and Nico Rosberg won the race.",
+      "date": "2012-04-15",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Mercedes_F1_W03"
+        ]
+      ]
+    },
+    {
+      "y": 2011,
+      "t": "Off-throttle blown diffuser",
+      "h": "Blown diffuser ban at Silverstone",
+      "s": "The FIA restricted exhaust blowing when drivers were off the throttle from the British Grand Prix. Exemptions for some engines were changed during the weekend, and the restriction was dropped again from the next race.",
+      "date": "2011-07-10",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Off-throttle_blown_diffuser"
+        ]
+      ]
+    },
+    {
+      "y": 2020,
+      "t": "Racing Point RP20",
+      "h": "'Pink Mercedes' brake ducts",
+      "s": "Renault protested Racing Point's car, which closely resembled the 2019 Mercedes. The stewards ruled that its rear brake ducts had been copied illegally, fined the team and deducted 15 constructors' points.",
+      "date": "2020-08-07",
+      "sources": [
+        [
+          "Wikipedia",
+          "https://en.wikipedia.org/wiki/Racing_Point_RP20"
+        ]
+      ]
     }
   ],
   "regulations": {
+    "1950": {
+      "Engine formula": {
+        "s": "Cars ran to the Formula One rules adopted in 1948: 1.5-litre engines with a supercharger or 4.5-litre engines without one.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "The first five finishers scored 8, 6, 4, 3 and 2 points, and the fastest lap earned one more. Drivers who shared a car split its points, and only each driver's best four results counted.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+          ]
+        ]
+      },
+      "Indianapolis 500": {
+        "s": "The Indianapolis 500 counted towards the championship but ran to American AAA rules, and no regular Grand Prix drivers took part.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1950_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1951": {
+      "Rules unchanged": {
+        "s": "The 1.5-litre supercharged or 4.5-litre formula stayed. Alfa Romeo's thirsty supercharged engines needed more fuel stops than Ferrari's 4.5-litre cars, which won for the first time. It was the formula's last championship season: from 1952 the title ran to Formula Two rules.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1951_Formula_One_season"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "8, 6, 4, 3 and 2 points for the first five and one for the fastest lap; points for a shared drive were split equally, and each driver's best four results counted.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1951_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1953": {
+      "Formula Two rules": {
+        "s": "For the second and last year the championship ran to Formula Two rules: 2-litre engines without a supercharger or 750 cc with one. Formula One rules stayed in place for non-championship races.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1953_Formula_One_season"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "Only each driver's best four results counted. When two drivers set the same fastest lap, timed in whole seconds, they shared its point.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1953_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1955": {
+      "Rules unchanged": {
+        "s": "The second season of the 2.5-litre formula (750 cc with a supercharger), introduced in 1954.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "After Le Mans": {
+        "s": "Following the Le Mans disaster in June, four Grands Prix were cancelled and Switzerland banned circuit racing, so the Swiss Grand Prix was never held again.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1955_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1956": {
+      "Shared cars": {
+        "s": "Drivers could still take over a teammate's car and share its points. Juan Manuel Fangio won his fourth title after Peter Collins handed him his Ferrari at Monza.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1956_Formula_One_season"
+          ]
+        ]
+      },
+      "Rules unchanged": {
+        "s": "The 2.5-litre formula continued, with no minimum weight.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      }
+    },
+    "1957": {
+      "Last points for shared drives": {
+        "s": "It was the last season in which drivers who shared a car split its points. From 1958 a driver who took over a car scored nothing.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1957_Formula_One_season"
+          ]
+        ]
+      },
+      "Rules unchanged": {
+        "s": "The 2.5-litre formula continued. Rising fuel prices after the Suez Crisis led to three Grands Prix being cancelled, and from 1958 commercial petrol replaced alcohol-based racing fuels.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1957_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1959": {
+      "Last point for fastest lap": {
+        "s": "The fastest lap earned a championship point for the last time until 2019. From 1960 sixth place scored a point instead.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ]
+        ]
+      },
+      "Rules unchanged": {
+        "s": "The 2.5-litre formula on commercial petrol continued; the 1.5-litre formula that replaced it from 1961 had already been announced.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      }
+    },
+    "1962": {
+      "1.5-litre formula": {
+        "s": "The second year of the formula introduced in 1961: engines of 1.3 to 1.5 litres without a supercharger, a minimum weight of 450 kg, pump fuel, roll bars, a self-starter and a dual braking system.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "9, 6, 4, 3, 2 and 1 point for the first six, unchanged since 1961; only each driver's best five results counted.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1962_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1963": {
+      "Rules unchanged": {
+        "s": "The 1.5-litre formula continued with a 450 kg minimum weight.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "Only each driver's best six results counted. Jim Clark won seven races and scored the maximum possible 54 points.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1963_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1964": {
+      "Rules unchanged": {
+        "s": "The 1.5-litre formula continued with a 450 kg minimum weight.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "Dropped scores": {
+        "s": "Only each driver's best six results counted. Graham Hill scored 41 points in all but only 39 counted, and John Surtees took the title with 40.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1964_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1965": {
+      "Last year of 1.5 litres": {
+        "s": "The final season of the 1.5-litre formula. For 1966 engine capacity doubled to 3 litres (1.5 litres with a supercharger) and the minimum weight rose to 500 kg.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "Points": {
+        "s": "Only each driver's best six results counted. Jim Clark won six races and scored the maximum 54 points.",
+        "sources": [
+          [
+            "Wikipedia: Formula One points systems",
+            "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems"
+          ],
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1965_Formula_One_season"
+          ]
+        ]
+      }
+    },
+    "1978": {
+      "Fan car": {
+        "s": "Brabham's BT46B used a fan, said to cool the engine, that also sucked the car to the ground. It won the Swedish Grand Prix and was then withdrawn; the fan was not allowed again.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia: Brabham BT46",
+            "https://en.wikipedia.org/wiki/Brabham_BT46"
+          ]
+        ]
+      },
+      "Safety after Monza": {
+        "s": "Ronnie Peterson's death after the start crash at Monza led to wide safety changes over the next seasons, starting with medical air piped to the driver's helmet in 1979.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      }
+    },
+    "1980": {
+      "Medical facilities": {
+        "s": "Every circuit had to have a permanent medical centre staffed by FIA-approved doctors.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ]
+        ]
+      },
+      "Spanish Grand Prix": {
+        "s": "The race at Jarama went ahead during the FISA–FOCA dispute without the factory teams and was later stripped of championship status.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/1980_Formula_One_season"
+          ],
+          [
+            "Wikipedia: 1980 Spanish Grand Prix",
+            "https://en.wikipedia.org/wiki/1980_Spanish_Grand_Prix"
+          ]
+        ]
+      }
+    },
+    "2017": {
+      "Wider, faster cars": {
+        "s": "Cars grew from 1,800 to 2,000 mm wide, with a wider front wing, a lower rear wing and a bigger diffuser, aiming for laps four to five seconds faster.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2017_Formula_One_World_Championship"
+          ]
+        ]
+      },
+      "Wider tyres": {
+        "s": "Tyres became 25% wider: 305 mm at the front instead of 245, and 405 mm at the rear instead of 325.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2017_Formula_One_World_Championship"
+          ]
+        ]
+      },
+      "Weight and fuel": {
+        "s": "The minimum weight with the driver rose from 702 to 728 kg, and the race fuel allowance from 100 to 105 kg.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2017_Formula_One_World_Championship"
+          ]
+        ]
+      }
+    },
+    "2018": {
+      "Halo": {
+        "s": "The halo, a titanium frame over the cockpit, became compulsory to protect drivers' heads.",
+        "sources": [
+          [
+            "Wikipedia: History of Formula One regulations",
+            "https://en.wikipedia.org/wiki/History_of_Formula_One_regulations"
+          ],
+          [
+            "Wikipedia: Halo (safety device)",
+            "https://en.wikipedia.org/wiki/Halo_(safety_device)"
+          ]
+        ]
+      },
+      "Power unit limits": {
+        "s": "Each driver could use three combustion engines, turbochargers and MGU-Hs, and two MGU-Ks, energy stores and control electronics, for a 21-race season. Engine makers had to supply customers with the same specification as their own team.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2018_Formula_One_World_Championship"
+          ]
+        ]
+      },
+      "Oil burning": {
+        "s": "Oil consumption was capped at 0.6 litres per 100 km, half the rate some teams had used in 2017, and each car had to use one declared oil.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2018_Formula_One_World_Championship"
+          ]
+        ]
+      }
+    },
     "2022": {
       "Points system for shortened races": {
         "s": "After the rain-shortened 2021 Belgian Grand Prix, the FIA adopted a graduated points scale for races suspended and unable to restart. The leader had to complete at least two laps without Safety Car or Virtual Safety Car intervention for points to be awarded. The points scale then depended on the percentage of the scheduled distance completed.",
@@ -541,6 +1346,54 @@
           [
             "Formula 1 Wiki",
             "https://f1.fandom.com/wiki/2022_Formula_One_Season"
+          ]
+        ]
+      }
+    },
+    "2026": {
+      "_replace": "The Wikipedia section was written before the season, in the present and future tense; these notes summarise it after the season",
+      "Financial regulation": {
+        "s": "The cost cap for team operating spending rose from $135 million to $215 million, mainly because costs that had been exempt were brought under it. Driver pay, the three highest-paid staff, marketing, travel and infrastructure stayed outside the cap. The separate cap for power-unit makers rose from $95 million to $130 million.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship#Regulation_changes"
+          ]
+        ]
+      },
+      "Power units": {
+        "s": "The 1.6-litre turbocharged V6 stayed, but the MGU-H was dropped. The MGU-K's output rose from 120 kW to 350 kW and the combustion engine's fell from about 630 kW to 400 kW, so electric power supplied close to half the total. Fuel flow was limited by energy rather than mass, and the fuel was fully sustainable.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship#Regulation_changes"
+          ]
+        ]
+      },
+      "Car size and aerodynamics": {
+        "s": "Cars became shorter, with a 3.4 m wheelbase instead of 3.6 m, and narrower, at 1.9 m instead of 2 m. The minimum mass fell by 30 kg and the tyres were narrower. Movable front and rear wings replaced DRS, alongside an overtake mode for extra electric power. Downforce fell by about 15%, and the floors relied less on ground effect.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship#Regulation_changes"
+          ]
+        ]
+      },
+      "Safety features": {
+        "s": "A two-stage front impact structure, stronger side protection and a roll hoop tested to 20 g instead of 16 g were required. Lights on the side of the car showed the state of the energy recovery system when a car stopped on track.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship#Regulation_changes"
+          ]
+        ]
+      },
+      "Sporting regulations": {
+        "s": "Drivers could change their race number with FIA permission. At least 55% of the car seen from the side and above had to be painted or covered by livery. Cooling vests became mandatory when the FIA declared a heat hazard. Stewards could reopen a decision on new evidence, and the mandatory two-stop strategy at Monaco was dropped.",
+        "sources": [
+          [
+            "Wikipedia",
+            "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship#Regulation_changes"
           ]
         ]
       }
@@ -562,7 +1415,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/who-was-giuseppe-farina-f1s-first-winner-and-world-champion.2F9v3g8tSavnqiL9wUjYAx"
         ]
-      ]
+      ],
+      "h": "First World Championship race"
     },
     {
       "y": 1950,
@@ -583,7 +1437,8 @@
           "Indianapolis Motor Speedway",
           "https://www.imscdn.com/pdfs/500/stats/rain_postponements.pdf"
         ]
-      ]
+      ],
+      "h": "Indianapolis 500 joins the championship"
     },
     {
       "y": 1950,
@@ -600,7 +1455,8 @@
           "Formula 1",
           "https://www.formula1.com/en/information/drivers-hall-of-fame-nino-farina.42vZMEuSei8avz76yMDHpf"
         ]
-      ]
+      ],
+      "h": "Farina becomes the first champion"
     },
     {
       "y": 1951,
@@ -613,7 +1469,8 @@
         ]
       ],
       "raceId": 11,
-      "date": "1951-07-01"
+      "date": "1951-07-01",
+      "h": "Fagioli and Fangio share a win"
     },
     {
       "y": 1951,
@@ -630,7 +1487,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/moments-in-time-the-spanish-grand-prix.3xbR37rPAzRLLis33fy9Mj"
         ]
-      ]
+      ],
+      "h": "Fangio's first title"
     },
     {
       "y": 1953,
@@ -651,7 +1509,8 @@
           "Formula 1",
           "https://www.formula1.com/en/results/1953/races/117/argentina/race-result"
         ]
-      ]
+      ],
+      "h": "Crowd tragedy in Buenos Aires"
     },
     {
       "y": 1955,
@@ -668,7 +1527,8 @@
           "Formula 1",
           "https://www.formula1.com/en/results/1955/races"
         ]
-      ]
+      ],
+      "h": "Fangio outlasts the Buenos Aires heat"
     },
     {
       "y": 1955,
@@ -685,7 +1545,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/90-years-on-why-monaco-still-retains-the-magic.OUHMG1RZHuF7lWv3m3Gpy"
         ]
-      ]
+      ],
+      "h": "Ascari ends up in the harbour"
     },
     {
       "y": 1956,
@@ -702,7 +1563,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/10-times-the-title-fight-was-separated-by-a-point-or-less-at-the-halfway.3vbrKRFtNi6mCCetGVk8W5"
         ]
-      ]
+      ],
+      "h": "Collins hands Fangio his car"
     },
     {
       "y": 1957,
@@ -719,7 +1581,8 @@
           "Formula 1",
           "https://www.formula1.com/en/results/1957/races/154/great-britain/race-result"
         ]
-      ]
+      ],
+      "h": "First win for a British car"
     },
     {
       "y": 1957,
@@ -736,7 +1599,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd"
         ]
-      ]
+      ],
+      "h": "Fangio's Nürburgring comeback"
     },
     {
       "y": 1958,
@@ -753,7 +1617,8 @@
           "Formula 1",
           "https://www.formula1.com/en/results/1958/drivers"
         ]
-      ]
+      ],
+      "h": "Hawthorn takes the title by a point"
     },
     {
       "y": 1959,
@@ -770,7 +1635,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/moments-in-time-united-states-special.2KYqYutdoSJMnSXtrEIuwr"
         ]
-      ]
+      ],
+      "h": "Brabham pushes his Cooper home"
     },
     {
       "y": 1960,
@@ -787,7 +1653,8 @@
           "Formula 1",
           "https://www.formula1.com/en/information/drivers-hall-of-fame-jim-clark.2xXQsIYM7LBHJrP4Gw6rRD"
         ]
-      ]
+      ],
+      "h": "Two drivers killed at Spa"
     },
     {
       "y": 1961,
@@ -804,7 +1671,8 @@
           "Formula 1",
           "https://www.formula1.com/en/results/1961/races/194/italy/race-result"
         ]
-      ]
+      ],
+      "h": "Von Trips killed at Monza"
     },
     {
       "y": 1964,
@@ -821,7 +1689,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF"
         ]
-      ]
+      ],
+      "h": "Surtees wins a three-way decider"
     },
     {
       "y": 1966,
@@ -838,7 +1707,8 @@
           "Formula 1",
           "https://www.formula1.com/en/information/drivers-hall-of-fame-jackie-stewart.18715uErEG7LS83UDkeqP4"
         ]
-      ]
+      ],
+      "h": "Stewart trapped in his car at Spa"
     },
     {
       "y": 1968,
@@ -867,7 +1737,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/floods-flying-cars-and-collapsing-drivers-5-crazy-street-circuit-debuts-from.2N6plQjV1gmTRxsmedA1Ca"
         ]
-      ]
+      ],
+      "h": "High wings fail at Montjuïc"
     },
     {
       "y": 1970,
@@ -884,7 +1755,8 @@
           "Formula 1",
           "https://www.formula1.com/en/information/drivers-hall-of-fame-jochen-rindt.297CPloKgJFry8fsI3oVyx"
         ]
-      ]
+      ],
+      "h": "Rindt's posthumous title confirmed"
     },
     {
       "y": 1971,
@@ -901,7 +1773,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/the-italian-grand-prix-did-you-know-.12zbRsRdzLygIjM41RNBh0.html"
         ]
-      ]
+      ],
+      "h": "Gethin wins by a hundredth"
     },
     {
       "y": 1973,
@@ -922,7 +1795,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "First safety car"
     },
     {
       "y": 1975,
@@ -947,7 +1821,8 @@
           "Wikipedia driver fatality register",
           "https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities"
         ]
-      ]
+      ],
+      "h": "Brambilla wins, then spins"
     },
     {
       "y": 1976,
@@ -960,7 +1835,8 @@
         ]
       ],
       "raceId": 274,
-      "date": "1976-08-01"
+      "date": "1976-08-01",
+      "h": "Lauda's Nürburgring crash"
     },
     {
       "y": 1976,
@@ -977,7 +1853,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/on-this-day-50-years-ago-the-iconic-1976-formula-1-season-that-inspired-rush.Otn39lw7ILaJlV0jR0KOo"
         ]
-      ]
+      ],
+      "h": "Hunt wins the title in the Fuji rain"
     },
     {
       "y": 1978,
@@ -1002,7 +1879,8 @@
           "Wikipedia driver fatality register",
           "https://en.wikipedia.org/wiki/List_of_Formula_One_fatalities"
         ]
-      ]
+      ],
+      "h": "Peterson's fatal crash at Monza"
     },
     {
       "y": 1981,
@@ -1023,7 +1901,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Fatal pit-lane accident at Zolder"
     },
     {
       "y": 1982,
@@ -1040,7 +1919,8 @@
         ]
       ],
       "raceId": 363,
-      "date": "1982-05-23"
+      "date": "1982-05-23",
+      "h": "Patrese wins a chaotic finish"
     },
     {
       "y": 1982,
@@ -1061,7 +1941,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Paletti killed at the start"
     },
     {
       "y": 1984,
@@ -1082,7 +1963,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Rain stops Senna's charge"
     },
     {
       "y": 1984,
@@ -1099,7 +1981,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/floods-flying-cars-and-collapsing-drivers-5-crazy-street-circuit-debuts-from.2N6plQjV1gmTRxsmedA1Ca"
         ]
-      ]
+      ],
+      "h": "Track breaks up in the Dallas heat"
     },
     {
       "y": 1985,
@@ -1116,7 +1999,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/he-obliterated-the-opposition-remembering-sennas-first-f1-win.1nwtFllIepudRwA7iesUaj"
         ]
-      ]
+      ],
+      "h": "Senna's first win"
     },
     {
       "y": 1985,
@@ -1129,7 +2013,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/watch-ride-onboard-for-the-first-ever-live-in-car-broadcast-from-the-1985.366JgHubT0fbZRtQdOldvY"
         ]
-      ]
+      ],
+      "h": "First live onboard camera"
     },
     {
       "y": 1986,
@@ -1146,7 +2031,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/formula-one-racings-greatest-title-showdowns.73LmegYX1AuPDL9cnWR1no"
         ]
-      ]
+      ],
+      "h": "Mansell's tyre fails in Adelaide"
     },
     {
       "y": 1988,
@@ -1167,7 +2053,8 @@
           "Formula 1 results",
           "https://www.formula1.com/en/results/1988/races/538/italy/race-result"
         ]
-      ]
+      ],
+      "h": "Ferrari one-two after Enzo Ferrari's death"
     },
     {
       "y": 1988,
@@ -1184,7 +2071,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/10-moments-of-ayrton-senna-brilliance-f1.5IhUxFnCQEJEXjLTqwUUg0"
         ]
-      ]
+      ],
+      "h": "Senna's first title"
     },
     {
       "y": 1989,
@@ -1201,7 +2089,8 @@
           "Gerhard Berger interview",
           "https://www.grandprix.com/features/joe-saward/interview-gerhard-berger.html"
         ]
-      ]
+      ],
+      "h": "Berger's fire at Tamburello"
     },
     {
       "y": 1991,
@@ -1222,7 +2111,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Shortest race: 14 laps in the rain"
     },
     {
       "y": 1992,
@@ -1239,7 +2129,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/what-makes-the-formula-1-monaco-grand-prix-special-and-why-you-should-see-it.2oXLTe7OTB8EUf0VWSi5qQ"
         ]
-      ]
+      ],
+      "h": "Senna holds off Mansell"
     },
     {
       "y": 1994,
@@ -1252,7 +2143,8 @@
         ]
       ],
       "raceId": 551,
-      "date": "1994-05-01"
+      "date": "1994-05-01",
+      "h": "Ratzenberger and Senna killed at Imola"
     },
     {
       "y": 1995,
@@ -1269,7 +2161,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/do-you-remember-alesis-one-and-only-grand-prix-win-in-canada.3QowEmSCVJp6uGjIr6Vde2"
         ]
-      ]
+      ],
+      "h": "Alesi's only win"
     },
     {
       "y": 1996,
@@ -1286,7 +2179,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/in-numbers-the-monaco-grand-prix.5xT8qxP0u6LKmBeaxAeMEE"
         ]
-      ]
+      ],
+      "h": "Panis wins with three cars running"
     },
     {
       "y": 1996,
@@ -1303,7 +2197,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/watch-live-join-our-stream-of-schumachers-first-ferrari-win-the-1996-spanish.5NNSlONZoOcnpv1sQA0fLD"
         ]
-      ]
+      ],
+      "h": "Schumacher's first Ferrari win"
     },
     {
       "y": 1998,
@@ -1324,7 +2219,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Pile-up and a Schumacher–Coulthard clash"
     },
     {
       "y": 1999,
@@ -1341,7 +2237,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/greatest-races-19-herbert-delivers-a-sensational-shock-victory-for-stewart.38tFIgjEgLjVnctdGEMhPN"
         ]
-      ]
+      ],
+      "h": "Stewart Grand Prix's only win"
     },
     {
       "y": 2000,
@@ -1358,7 +2255,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/10-of-ferraris-most-iconic-triumphs-on-their-path-to-250-f1-wins.6wf1BhBDKNHI8G6N52Mfp8"
         ]
-      ]
+      ],
+      "h": "Schumacher ends Ferrari's title wait"
     },
     {
       "y": 2007,
@@ -1375,7 +2273,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn"
         ]
-      ]
+      ],
+      "h": "Räikkönen champion by one point"
     },
     {
       "y": 2008,
@@ -1392,7 +2291,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/9-thrilling-title-deciding-finales-from-f1-history.57lx35G8vIsWRCOL5LV6cF"
         ]
-      ]
+      ],
+      "h": "Hamilton's last-lap title"
     },
     {
       "y": 2009,
@@ -1413,7 +2313,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Rain stops the race at Sepang"
     },
     {
       "y": 2009,
@@ -1430,7 +2331,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/f1-brazil-gp-title-deciders-championship.6j9s6gmm57ar9xJlxUTlQn"
         ]
-      ]
+      ],
+      "h": "Button and Brawn clinch the titles"
     },
     {
       "y": 2010,
@@ -1447,7 +2349,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/the-story-of-the-2010-abu-dhabi-gp-when-four-drivers-went-into-the-season.3Bs0B2zKyXmB8ZccveoPTG"
         ]
-      ]
+      ],
+      "h": "Vettel snatches the title"
     },
     {
       "y": 2011,
@@ -1468,7 +2371,8 @@
           "Formula 1 Race Events (Kaggle)",
           "https://www.kaggle.com/datasets/jtrotman/formula-1-race-events"
         ]
-      ]
+      ],
+      "h": "Button wins the longest race"
     },
     {
       "y": 2012,
@@ -1485,7 +2389,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/moments-in-time-the-brazilian-grand-prix.5dr3Egu9lleFLsheSjlkQ0"
         ]
-      ]
+      ],
+      "h": "Vettel's third title after a first-lap spin"
     },
     {
       "y": 2014,
@@ -1502,7 +2407,8 @@
           "Wikipedia",
           "https://en.wikipedia.org/wiki/2014_Chinese_Grand_Prix"
         ]
-      ]
+      ],
+      "h": "Chequered flag shown a lap early"
     },
     {
       "y": 2014,
@@ -1519,7 +2425,8 @@
         ]
       ],
       "raceId": 912,
-      "date": "2014-10-05"
+      "date": "2014-10-05",
+      "h": "Bianchi's accident at Suzuka"
     },
     {
       "y": 2014,
@@ -1536,7 +2443,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/doing-the-double-hamiltons-route-to-the-2014-title.4DLsOZa9qZk00FoYf2aD6Z"
         ]
-      ]
+      ],
+      "h": "Double-points finale"
     },
     {
       "y": 2016,
@@ -1553,7 +2461,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/verstappen-stuns-with-maiden-win-in-spain.5fOZ6lEa2nGeQCXgG5VD2x"
         ]
-      ]
+      ],
+      "h": "Mercedes clash, Verstappen's first win"
     },
     {
       "y": 2020,
@@ -1570,7 +2479,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi"
         ]
-      ]
+      ],
+      "h": "Gasly's surprise win"
     },
     {
       "y": 2020,
@@ -1587,7 +2497,8 @@
           "FIA investigation",
           "https://www.fia.com/news/fia-concludes-investigation-romain-grosjeans-accident-2020-bahrain-formula-1-grand-prix-and"
         ]
-      ]
+      ],
+      "h": "Grosjean escapes the fire"
     },
     {
       "y": 2020,
@@ -1604,7 +2515,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV"
         ]
-      ]
+      ],
+      "h": "Pérez's first win"
     },
     {
       "y": 2021,
@@ -1625,7 +2537,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/hamilton-explains-switch-issue-that-led-to-him-dropping-from-p2-to-p15-at.4HxJPbl9KNIu4azlCXRlrG.4HxJPbl9KNIu4azlCXRlrG"
         ]
-      ]
+      ],
+      "h": "Tyre failure and a restart lock-up"
     },
     {
       "y": 2021,
@@ -1642,7 +2555,8 @@
           "Formula 1",
           "https://www.formula1.com/en/latest/article/ricciardo-leads-stunning-mclaren-1-2-at-monza-after-verstappen-and-hamilton.2BH4g9dpznux3HTK3SXj9B"
         ]
-      ]
+      ],
+      "h": "Verstappen and Hamilton collide at Monza"
     },
     {
       "y": 2023,
@@ -1659,7 +2573,8 @@
           "FIA tyre decision",
           "https://www.fia.com/news/fia-statement-treatment-tyres-2023-fia-formula-1-qatar-grand-prix-update"
         ]
-      ]
+      ],
+      "h": "Tyre limits force three stops"
     },
     {
       "y": 2026,
@@ -2064,69 +2979,80 @@
     }
   ],
   "era_notes": {
-    "1950-1950": {
-      "short": "Pre-war rules",
-      "s": "Formula One was defined in 1946 from the pre-war Grand Prix rules: 1.5-litre supercharged or 4.5-litre unsupercharged engines. The World Championship began at Silverstone on 13 May 1950, and Alfa Romeo’s pre-war 158 won every round except the Indianapolis 500, with Giuseppe Farina the first champion."
-    },
     "1950-1957": {
       "short": "Front-engined factory cars",
-      "s": "Factory teams from Italy and Germany won with front-engined cars: Alfa Romeo, Ferrari, Maserati and Mercedes-Benz. Juan Manuel Fangio took five titles with four different teams. The championship ran to Formula Two rules in 1952 and 1953, then to a 2.5-litre formula from 1954."
+      "s": "Factory teams from Italy and Germany won with front-engined cars: Alfa Romeo, Ferrari, Maserati and Mercedes-Benz. Juan Manuel Fangio took five titles with four different teams. The championship ran to Formula Two rules in 1952 and 1953, then to a 2.5-litre formula from 1954.",
+      "t": "Front-engined factory cars"
     },
     "1958-1961": {
       "short": "Rear-engine revolution",
-      "s": "Small British teams such as Cooper and Lotus, the \"garagistes\", put the engine behind the driver. Cooper won the 1959 and 1960 titles with Jack Brabham, and within three years the front-engined car was obsolete. The Constructors’ Championship began in 1958, won by Vanwall, and Ferrari’s \"sharknose\" 156 won the first 1.5-litre season in 1961."
+      "s": "Small British teams such as Cooper and Lotus, the \"garagistes\", put the engine behind the driver. Cooper won the 1959 and 1960 titles with Jack Brabham, and within three years the front-engined car was obsolete. The Constructors’ Championship began in 1958, won by Vanwall, and Ferrari’s \"sharknose\" 156 won the first 1.5-litre season in 1961.",
+      "t": "Rear-engine revolution"
     },
     "1962-1967": {
       "short": "1.5-litre engines",
-      "s": "British teams and drivers dominated the 1.5-litre formula. Lotus brought the monocoque chassis with the 25 in 1962, and Jim Clark, Graham Hill and John Surtees shared the titles. Engines doubled to 3 litres in 1966, and Jack Brabham became champion in a car bearing his own name."
+      "s": "British teams and drivers dominated the 1.5-litre formula. Lotus brought the monocoque chassis with the 25 in 1962, and Jim Clark, Graham Hill and John Surtees shared the titles. Engines doubled to 3 litres in 1966, and Jack Brabham became champion in a car bearing his own name.",
+      "t": "1.5-litre engines"
     },
     "1968-1976": {
       "short": "Cosworth DFV and sponsors",
-      "s": "The Cosworth DFV V8, sold to any team, powered most of the grid and won 155 Grands Prix between 1967 and 1985. Sponsors’ liveries arrived in 1968 with Lotus’s Gold Leaf colours, and wings appeared the same year. Ferrari’s flat-12 answered with Niki Lauda’s 1975 title."
+      "s": "The Cosworth DFV V8, sold to any team, powered most of the grid and won 155 Grands Prix between 1967 and 1985. Sponsors’ liveries arrived in 1968 with Lotus’s Gold Leaf colours, and wings appeared the same year. Ferrari’s flat-12 answered with Niki Lauda’s 1975 title.",
+      "t": "Cosworth DFV and sponsors"
     },
     "1977-1982": {
       "short": "Ground effect",
-      "s": "Lotus’s 78 and 79 used shaped underbodies to suck the car to the track, and Mario Andretti won the 1978 title. Renault brought the first turbocharged engine in 1977. The FISA-FOCA war over control of the sport was settled by the first Concorde Agreement in 1981; sliding skirts were banned that year, and ground-effect underbodies were outlawed for 1983."
+      "s": "Lotus’s 78 and 79 used shaped underbodies to suck the car to the track, and Mario Andretti won the 1978 title. Renault brought the first turbocharged engine in 1977. The FISA-FOCA war over control of the sport was settled by the first Concorde Agreement in 1981; sliding skirts were banned that year, and ground-effect underbodies were outlawed for 1983.",
+      "t": "Ground effect"
     },
     "1983-1988": {
       "short": "Turbo era",
-      "s": "Turbocharged engines took over, reaching well over 1,000 hp in qualifying trim, and flat bottoms replaced ground effect. McLaren with TAG-Porsche power and Williams with Honda power won most of the titles; in 1988 Ayrton Senna and Alain Prost won 15 of 16 races for McLaren-Honda."
+      "s": "Turbocharged engines took over, reaching well over 1,000 hp in qualifying trim, and flat bottoms replaced ground effect. McLaren with TAG-Porsche power and Williams with Honda power won most of the titles; in 1988 Ayrton Senna and Alain Prost won 15 of 16 races for McLaren-Honda.",
+      "t": "Turbo era"
     },
     "1989-1993": {
       "short": "3.5 litres and electronics",
-      "s": "Turbos were banned and 3.5-litre naturally aspirated engines took over. Electronics changed the cars: semi-automatic gearboxes, traction control and active suspension, which carried Williams-Renault to the 1992 and 1993 titles. The Senna-Prost rivalry decided the 1989 and 1990 championships with collisions at Suzuka."
+      "s": "Turbos were banned and 3.5-litre naturally aspirated engines took over. Electronics changed the cars: semi-automatic gearboxes, traction control and active suspension, which carried Williams-Renault to the 1992 and 1993 titles. The Senna-Prost rivalry decided the 1989 and 1990 championships with collisions at Suzuka.",
+      "t": "3.5 litres and electronics"
     },
     "1994-1994": {
       "short": "Safety",
-      "s": "Driver aids were banned and refuelling returned. At Imola, Roland Ratzenberger and Ayrton Senna were killed on consecutive days, and the FIA answered with sweeping safety changes. Michael Schumacher won his first title after a collision with Damon Hill in Adelaide."
+      "s": "Driver aids were banned and refuelling returned. At Imola, Roland Ratzenberger and Ayrton Senna were killed on consecutive days, and the FIA answered with sweeping safety changes. Michael Schumacher won his first title after a collision with Damon Hill in Adelaide.",
+      "t": "Safety"
     },
     "1995-1999": {
       "short": "3-litre engines",
-      "s": "Engines were cut to 3 litres. Schumacher won again with Benetton in 1995 before moving to Ferrari, and Williams took the 1996 and 1997 titles with Damon Hill and Jacques Villeneuve. Narrower cars on grooved tyres arrived in 1998, and Mika Hakkinen won twice for McLaren-Mercedes."
+      "s": "Engines were cut to 3 litres. Schumacher won again with Benetton in 1995 before moving to Ferrari, and Williams took the 1996 and 1997 titles with Damon Hill and Jacques Villeneuve. Narrower cars on grooved tyres arrived in 1998, and Mika Hakkinen won twice for McLaren-Mercedes.",
+      "t": "3-litre engines"
     },
     "2000-2005": {
       "short": "V10s and car makers",
-      "s": "3-litre V10 engines became mandatory, and car makers such as BMW, Toyota, Honda, Renault and Mercedes joined as teams or partners. Schumacher and Ferrari won five drivers’ titles in a row from 2000 to 2004, until Fernando Alonso and Renault ended the run in 2005."
+      "s": "3-litre V10 engines became mandatory, and car makers such as BMW, Toyota, Honda, Renault and Mercedes joined as teams or partners. Schumacher and Ferrari won five drivers’ titles in a row from 2000 to 2004, until Fernando Alonso and Renault ended the run in 2005.",
+      "t": "V10s and car makers"
     },
     "2006-2008": {
       "short": "2.4-litre V8s",
-      "s": "Engines shrank to 2.4-litre V8s, and from 2007 Bridgestone was the only tyre supplier. Alonso, Kimi Raikkonen and Lewis Hamilton won the three titles; 2007 was overshadowed by the McLaren spy case."
+      "s": "Engines shrank to 2.4-litre V8s, and from 2007 Bridgestone was the only tyre supplier. Alonso, Kimi Raikkonen and Lewis Hamilton won the three titles; 2007 was overshadowed by the McLaren spy case.",
+      "t": "2.4-litre V8s"
     },
     "2009-2013": {
       "short": "Cost cutting",
-      "s": "New aerodynamic rules, slick tyres and KERS came in 2009, the year Brawn GP won both titles from the remains of Honda’s team. Honda, BMW and Toyota left, and new budget teams joined in 2010. Red Bull and Sebastian Vettel won four double titles in a row; DRS arrived in 2011, when Pirelli replaced Bridgestone."
+      "s": "New aerodynamic rules, slick tyres and KERS came in 2009, the year Brawn GP won both titles from the remains of Honda’s team. Honda, BMW and Toyota left, and new budget teams joined in 2010. Red Bull and Sebastian Vettel won four double titles in a row; DRS arrived in 2011, when Pirelli replaced Bridgestone.",
+      "t": "Cost cutting"
     },
     "2014-2021": {
       "short": "Hybrid V6",
-      "s": "1.6-litre turbocharged V6 hybrid power units replaced the V8s. Mercedes won eight constructors’ titles in a row, and Lewis Hamilton won six drivers’ titles, Nico Rosberg one. The halo became mandatory in 2018, a budget cap arrived in 2021, and Max Verstappen won a disputed 2021 decider in Abu Dhabi."
+      "s": "1.6-litre turbocharged V6 hybrid power units replaced the V8s. Mercedes won eight constructors’ titles in a row, and Lewis Hamilton won six drivers’ titles, Nico Rosberg one. The halo became mandatory in 2018, a budget cap arrived in 2021, and Max Verstappen won a disputed 2021 decider in Abu Dhabi.",
+      "t": "Hybrid V6"
     },
     "2022-2025": {
       "short": "Ground effect returns",
-      "s": "Ground-effect underbodies returned so that cars could follow each other closely, together with 18-inch wheels. Max Verstappen and Red Bull dominated 2022 and 2023, Verstappen winning 19 of 22 races in 2023, and he kept the drivers’ title in 2024. McLaren took the constructors’ titles in 2024 and 2025, and Lando Norris became champion in 2025."
+      "s": "Ground-effect underbodies returned so that cars could follow each other closely, together with 18-inch wheels. Max Verstappen and Red Bull dominated 2022 and 2023, Verstappen winning 19 of 22 races in 2023, and he kept the drivers’ title in 2024. McLaren took the constructors’ titles in 2024 and 2025, and Lando Norris became champion in 2025.",
+      "t": "Ground effect returns"
     },
     "2026-2030": {
       "short": "2026 power units",
-      "s": "New power units take about half their output from electric power and run on fully sustainable fuel. Cars are smaller and lighter with movable aerodynamics, and Audi and Cadillac join the grid."
+      "s": "New power units take about half their output from electric power and run on fully sustainable fuel. Cars are smaller and lighter with movable aerodynamics, and Audi and Cadillac join the grid.",
+      "t": "2026 power units"
     }
   },
   "season_intros": {
@@ -2136,5 +3062,40 @@
       "u": "https://www.formula1.com/en/results/2026/races",
       "label": "Formula 1"
     }
+  },
+  "fatal_outside_f1": {
+    "_": "Deaths in old Formula One cars at events that were not Formula One races: club, historic, hillclimb and formula libre meetings. They stay on the driver's card but are left out of Events, the year rail and season cards.",
+    "list": [
+      [
+        "Martin Brain",
+        "1970-05-25",
+        "Nottingham Sports Car Club meeting"
+      ],
+      [
+        "Brian McGuire",
+        "1977-08-29",
+        "Shellsport International Series, formula libre"
+      ],
+      [
+        "John Dawson-Damer",
+        "2000-06-24",
+        "Goodwood Festival of Speed hillclimb"
+      ],
+      [
+        "Fritz Glatz",
+        "2002-07-14",
+        "EuroBOSS Czech Superprix"
+      ],
+      [
+        "Denis Welch",
+        "2014-07-27",
+        "Silverstone Classic historic race"
+      ],
+      [
+        "David Ferrer",
+        "2017-09-02",
+        "Historic Grand Prix Zandvoort"
+      ]
+    ]
   }
 }

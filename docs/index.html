@@ -6,10 +6,10 @@
 <title>F1 History Map</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
-<link rel="stylesheet" href="assets/styles/history-map.css?v=20261208-1">
+<link rel="stylesheet" href="assets/styles/history-map.css?v=20261209-2">
 </head>
 <body>
-<script src="assets/scripts/theme.js"></script>
+<script src="assets/scripts/theme.js?v=20261209-1"></script>
 <header class="top">
   <h1>F1 History Map</h1>
   <span class="sub" id="sub" role="status">Loading data…</span>
@@ -34,6 +34,7 @@
     <select id="lab" aria-label="What the driver roundels show" data-cap="Show"><option value="photo">Photos</option><option value="code">Driver codes</option><option value="num">Car numbers</option></select>
     <label class="ck" data-tip="Off: lines only for selected drivers and the selected team"><input type="checkbox" role="switch" id="lines" checked> All moves</label>
     <label class="ck"><input type="checkbox" role="switch" id="small"> Minor teams</label>
+    <label class="ck" data-tip="Only teams on the current grid, with all their earlier names"><input type="checkbox" role="switch" id="cur"> Current teams only</label>
     <select id="tsort" aria-label="Team order, left to right" data-cap="Order"><option value="span">Longest history</option><option value="races">Most races</option><option value="wcc">Most constructors’ titles</option><option value="wdc">Most drivers’ titles</option><option value="wins">Most wins</option><option value="old">Oldest first</option><option value="new">Newest first</option><option value="az">A–Z</option></select>
   </span>
   <span class="dv-only grp hide">
@@ -65,7 +66,6 @@
   <div class="sc rail hide" id="sv"></div>
   <div class="sc hide" id="gv"></div>
   <nav id="yrail" class="hide" aria-label="Years: click or drag to move"></nav>
-  <div class="sc hide" id="qv"></div>
   <div id="startup-loading" class="startup-loading" aria-hidden="true">
     <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
     <div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block"></div>
@@ -89,7 +89,7 @@
     <div class="skeleton-block" aria-hidden="true"></div>
   </div>
 </template>
-<script defer src="assets/data/history-map-data.js?v=20261207-3"></script>
-<script defer src="assets/scripts/history-map.js?v=20261208-1" data-circuit-layouts="assets/data/circuit-layouts.js?v=20261205-60"></script>
+<script defer src="assets/data/history-map-data.js?v=20261209-2"></script>
+<script defer src="assets/scripts/history-map.js?v=20261209-2" data-circuit-layouts="assets/data/circuit-layouts.js?v=20261209-1"></script>
 </body>
 </html>

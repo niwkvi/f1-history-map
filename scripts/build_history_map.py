@@ -15,6 +15,7 @@ Reviewed historical notes, nickname origins, and team bases live in sources/.
 import argparse
 import html
 import json
+import math
 import re
 import unicodedata
 import urllib.parse
@@ -34,6 +35,7 @@ TEAM_LOGOS = IMAGES / "team-logos"
 STAFF_IMAGES = IMAGES / "staff"
 IMAGE_CREDITS = SOURCES / "image-credits"
 CIRCUIT_LAYOUTS = SOURCES / "circuit-layouts" / "layouts.json"
+CIRCUIT_ORIENTATION = SOURCES / "circuit-layouts" / "orientation.json"
 LAYOUTS_OUT = SITE / "assets" / "data" / "circuit-layouts.js"
 CIRCUIT_ALIAS = {"sirius": "sochi"}  # F1DB id -> layout set id
 OUT = SITE / "assets" / "data" / "history-map-data.js"
@@ -85,7 +87,10 @@ CONTROVERSY_WORDS = re.compile(
     r"exclu|cheat|espionage|collid|collision|crash|withdr|dispute|appeal|stewards|legal|investigat|fatal|died|killed|"
     r"injur|criticis|deliberate|safety car|tyre|outcry|forfeit|spygate|crashgate", re.I)
 MAJOR = re.compile(r"controvers|dispute|war\b|protests|allegation|death of|scandal", re.I)
-NOT_EVENTS = {"Formula 1 97", "Caterham F1"}
+# not events, or covered elsewhere: Senna's death is in the fatalities and the 1994 San Marino story,
+# 2008 Singapore under the Renault crash controversy; the others have no incident in their intro
+NOT_EVENTS = {"Formula 1 97", "Caterham F1", "Death of Ayrton Senna", "2008 Singapore Grand Prix", "1994 Pacific Grand Prix",
+              "2007 Japanese Grand Prix", "Mission Winnow"}
 GENERIC = re.compile(r"^[A-Z][A-Za-z ]+ Grand Prix$")
 
 
@@ -119,8 +124,79 @@ def wiki_controversies(reviewed):
         out.append({"y": year, "t": title, "s": summary, "u": e.get("url"), "k": "controversy", "major": major})
     events = {event["t"]: event for event in out}
     for event in reviewed:
-        events[event["t"]] = {**event, "k": "controversy"}
+        events[event["t"]] = {**events.get(event["t"], {}), **event, "k": "controversy"}
     return list(events.values())
+
+
+def path_points(d, per_segment=24):
+    """Points along an SVG path (M L H V C S Q T A Z, absolute or relative), enough to measure its extent."""
+    toks = re.findall(r"[A-Za-z]|-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?", d)
+    pts, i, cmd = [], 0, None
+    x = y = sx = sy = 0.0
+    cx2 = cy2 = None  # last control point, for S and T
+    nums = lambda n: [float(t) for t in toks[i:i + n]]
+    arity = {"M": 2, "L": 2, "H": 1, "V": 1, "C": 6, "S": 4, "Q": 4, "T": 2, "A": 7, "Z": 0}
+    while i < len(toks):
+        if toks[i].isalpha():
+            cmd = toks[i]; i += 1
+            if cmd in "Zz":
+                x, y = sx, sy; pts.append((x, y)); cx2 = None; continue
+        C, rel = cmd.upper(), cmd.islower()
+        v = nums(arity[C]); i += arity[C]
+        ox, oy = (x, y) if rel else (0.0, 0.0)
+        if C == "M":
+            x, y = v[0] + ox, v[1] + oy; sx, sy = x, y; pts.append((x, y)); cmd = "l" if rel else "L"; cx2 = None
+        elif C in "LHV":
+            if C == "H": x = v[0] + (x if rel else 0)
+            elif C == "V": y = v[0] + (y if rel else 0)
+            else: x, y = v[0] + ox, v[1] + oy
+            pts.append((x, y)); cx2 = None
+        elif C in "CSQT":
+            if C == "C": p1 = (v[0] + ox, v[1] + oy); p2 = (v[2] + ox, v[3] + oy); end = (v[4] + ox, v[5] + oy)
+            elif C == "S": p1 = (2 * x - cx2[0], 2 * y - cx2[1]) if cx2 else (x, y); p2 = (v[0] + ox, v[1] + oy); end = (v[2] + ox, v[3] + oy)
+            elif C == "Q": p1 = p2 = (v[0] + ox, v[1] + oy); end = (v[2] + ox, v[3] + oy)
+            else: p1 = p2 = (2 * x - cx2[0], 2 * y - cx2[1]) if cx2 else (x, y); end = (v[0] + ox, v[1] + oy)
+            for k in range(1, per_segment + 1):
+                t = k / per_segment; u = 1 - t
+                if C in "CS":
+                    pts.append((u**3 * x + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t**3 * end[0],
+                                u**3 * y + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t**3 * end[1]))
+                else:
+                    pts.append((u * u * x + 2 * u * t * p1[0] + t * t * end[0], u * u * y + 2 * u * t * p1[1] + t * t * end[1]))
+            cx2 = p2; x, y = end
+        else:  # A: endpoint to centre parametrisation (SVG implementation notes, F.6.5)
+            rx, ry, phi, large, sweep = abs(v[0]), abs(v[1]), math.radians(v[2]), v[3] != 0, v[4] != 0
+            ex, ey = v[5] + ox, v[6] + oy
+            if rx == 0 or ry == 0 or (ex, ey) == (x, y):
+                x, y = ex, ey; pts.append((x, y)); cx2 = None; continue
+            cp, sp = math.cos(phi), math.sin(phi)
+            x1 = cp * (x - ex) / 2 + sp * (y - ey) / 2; y1 = -sp * (x - ex) / 2 + cp * (y - ey) / 2
+            lam = x1 * x1 / (rx * rx) + y1 * y1 / (ry * ry)
+            if lam > 1: rx *= math.sqrt(lam); ry *= math.sqrt(lam)
+            num = rx * rx * ry * ry - rx * rx * y1 * y1 - ry * ry * x1 * x1
+            co = math.sqrt(max(0.0, num / (rx * rx * y1 * y1 + ry * ry * x1 * x1))) * (-1 if large == sweep else 1)
+            cxp, cyp = co * rx * y1 / ry, -co * ry * x1 / rx
+            ccx, ccy = cp * cxp - sp * cyp + (x + ex) / 2, sp * cxp + cp * cyp + (y + ey) / 2
+            ang = lambda ux, uy: math.atan2(uy, ux)
+            t1 = ang((x1 - cxp) / rx, (y1 - cyp) / ry); dt = ang((-x1 - cxp) / rx, (-y1 - cyp) / ry) - t1
+            if sweep and dt < 0: dt += 2 * math.pi
+            if not sweep and dt > 0: dt -= 2 * math.pi
+            for k in range(1, per_segment + 1):
+                t = t1 + dt * k / per_segment
+                pts.append((ccx + rx * math.cos(t) * cp - ry * math.sin(t) * sp, ccy + rx * math.cos(t) * sp + ry * math.sin(t) * cp))
+            x, y = ex, ey; cx2 = None
+    return pts
+
+
+def turned_view_box(d, deg):
+    """A viewBox that fits the drawing turned by deg about the origin, with a margin for the line, so every
+    drawing fills its thumbnail the same way whatever its shape."""
+    a = math.radians(deg); ca, sa = math.cos(a), math.sin(a)
+    rot = [(px * ca - py * sa, px * sa + py * ca) for px, py in path_points(d)]
+    xs, ys = [p[0] for p in rot], [p[1] for p in rot]
+    w, h = max(xs) - min(xs), max(ys) - min(ys)
+    m = max(w, h) * 0.05  # half the line (drawn at 1/28 of the longer side) plus air
+    return f"{min(xs) - m:.1f} {min(ys) - m:.1f} {w + 2 * m:.1f} {h + 2 * m:.1f}"
 
 
 def wiki_fatalities():
@@ -195,7 +271,9 @@ def cell_grid(table, transform=None):
 
 def clean(c):
     c = re.sub(r"<sup.*?</sup>|<style.*?</style>", "", c, flags=re.S)
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c))).strip()
+    c = re.sub(r'<span class="[^"]*\bmw-ext-cite-error\b.*?</span>', "", c, flags=re.S)  # MediaWiki's "Cite error" notices
+    c = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", c))).strip()
+    return re.sub(r"\s*Cite error:.*$", "", c)
 
 
 def wiki_eras():
@@ -242,10 +320,13 @@ def wiki_engine_eras(after):
 def with_era_notes(eras, notes):
     """Hand-written era notes (history_notes.json "era_notes", keyed "y0-y1"): a summary that replaces the article's
     opening sentences, and a short label that fits the era strip."""
+    # an era inside another one (the article's "1946–1950" section within 1950–1957) is dropped
+    eras = [e for e in eras if not any(o is not e and o["y0"] <= e["y0"] and e["y1"] <= o["y1"] and (o["y1"] - o["y0"]) > (e["y1"] - e["y0"]) for o in eras)]
     for era in eras:
         note = notes.get(f"{era['y0']}-{era['y1']}", {})
         era["s"] = note.get("s", era["s"])
         era["short"] = note.get("short", era["t"])
+        era["t"] = note.get("t", era["t"])  # reviewed titles in one style instead of the article's headings
     return eras
 
 
@@ -271,8 +352,11 @@ def wiki_season_regs(reviewed):
             out[y] = {"u": "https://en.wikipedia.org/wiki/" + v["page"] + "#Regulation_changes", "items": items}
     for year, sections in reviewed.items():
         season = out.setdefault(year, {"items": []})
-        items = {item["h"]: item for item in season["items"]}
+        # "_replace": the reviewed notes stand in for the article's section (e.g. one written before the season)
+        items = {} if "_replace" in sections else {item["h"]: item for item in season["items"]}
         for heading, note in sections.items():
+            if heading.startswith("_"):
+                continue
             items[heading] = {"h": heading, **note}
         season["items"] = list(items.values())
     return out
@@ -403,6 +487,12 @@ def main():
         for y0, y1, key in spans.get(cid, []):
             if y0 <= year <= y1:
                 return key
+        # a year in a gap of the chronology (Sauber 2010, between BMW Sauber and Sauber) stays in the lineage
+        # whose spans surround it
+        inside = {key for _, _, key in spans.get(cid, [])
+                  if min(y0 for y0, _, k in spans[cid] if k == key) <= year <= max(y1 for _, y1, k in spans[cid] if k == key)}
+        if len(inside) == 1:
+            return inside.pop()
         if cid in spans:  # same name, different era (e.g. Renault 1977-85)
             first = min(s[0] for s in spans[cid])
             return f"{cid}~early" if year < first else f"{cid}~late"
@@ -512,7 +602,12 @@ def main():
             int(r.laps) if pd.notna(r.laps) else None, float(r.distance) if pd.notna(r.distance) else None,
         ])
     used_layouts = {row[12] for yy in Y.values() for row in yy.get("races", []) if row[12]}
-    paths = {l["id"]: [l["d"], l["vb"]] for c in lay_src.values() for l in c["layouts"] if l["id"] in used_layouts}
+    # each circuit is turned to match the official Formula 1 track map (sources/circuit-layouts/orientation.json)
+    turn = {k: v["rotate"] % 360 for k, v in json.loads(CIRCUIT_ORIENTATION.read_text())["circuits"].items()}
+    if unknown := set(turn) - set(lay_src):
+        raise SystemExit(f"orientation.json names circuits without drawings: {sorted(unknown)}")
+    paths = {l["id"]: [l["d"], turned_view_box(l["d"], turn.get(k, 0))] + ([turn[k]] if turn.get(k) else [])
+             for k, c in lay_src.items() for l in c["layouts"] if l["id"] in used_layouts}
     LAYOUTS_OUT.write_text("/* Circuit drawings: f1-circuits-svg by ROY Jules, MIT licence, "
                            "https://github.com/MisterSix2295/f1-circuits-svg; Madring: Wikimedia Commons, CC0 */\nwindow.F1L=" +
                            json.dumps(paths, separators=(",", ":")) + ";\n")
@@ -557,28 +652,64 @@ def main():
 
     # ---- seats: drivers of one entry who never raced in the same round share a car ----
     sed = t("seasons-entrants-drivers")
-    sed = sed[sed.testDriver != True]  # noqa: E712
-    for (y, ent, cid), g in sed.groupby(["year", "entrantId", "constructorId"]):
-        lin = lineage(cid, int(y))
-        cell = lanes.get(lin, {}).get(int(y))
+    # a test-driver row still counts when the driver also raced for the entry (F1DB flags Colapinto, Williams 2024,
+    # as a test driver); a regular row for the same driver wins
+    sed = sed[~(sed.testDriver.eq(True) & sed.duplicated(["year", "entrantId", "constructorId", "driverId"], keep=False))]
+    raced_rounds = {}
+    for r in res[["year", "round", "constructorId", "driverId"]].itertuples(index=False):
+        raced_rounds.setdefault((int(r.year), r.constructorId, r.driverId), set()).add(int(r.round))
+
+    def round_ranges(rounds):
+        out = []
+        for n in rounds:
+            if out and n == out[-1][1] + 1:
+                out[-1][1] = n
+            else:
+                out.append([n, n])
+        return ", ".join(f"{a}-{b}" if a != b else str(a) for a, b in out)
+    # Rows are grouped by entrant, except from 1981 (one entrant, two cars per team) when all rows of a team's season
+    # form one group, so a change of entrant (Force India to Racing Point, 2018) or of engine keeps the same two cars.
+    groups = {}
+    for r in sed.itertuples():
+        y = int(r.year)
+        lin = lineage(r.constructorId, y)
+        groups.setdefault((y, lin) if y >= 1981 else (y, lin, r.entrantId), []).append(r)
+    for key, rows in groups.items():
+        y, lin = key[0], key[1]
+        cell = lanes.get(lin, {}).get(y)
         if not cell:
             continue
         present = {r[0] for r in cell["d"]}
-        drv = []
-        for r in g.itertuples():
+        rounds_of = {}
+        for r in rows:
             if r.driverId in didx and didx[r.driverId] in present:
-                rounds = sorted(int(x) for x in str(r.rounds).split(";") if x.strip().isdigit())
-                if rounds:
-                    drv.append((rounds, didx[r.driverId], r.roundsText))
-        drv.sort(key=lambda x: (x[0][0], -len(x[0])))
-        seats = []
-        for rounds, d, txt in drv:
-            seat = next((st for st in seats if st[-1][0][-1] < rounds[0]), None)
+                # the rounds the driver is in the race results for: entry lists also hold rounds a driver missed
+                # (Sainz, Saudi Arabia 2024) and test drivers' practice outings
+                rounds = set(raced_rounds.get((y, r.constructorId, r.driverId), set()))
+                if not rounds:
+                    rounds = {int(x) for x in str(r.rounds).split(";") if x.strip().isdigit()}
+                if rounds:  # one driver may have several rows (two entrants or engines): merge them
+                    rounds_of.setdefault(didx[r.driverId], set()).update(rounds)
+        # Full-season drivers take a car first; a stand-in then joins the car whose rounds his do not overlap, even when
+        # the regular driver comes back afterwards. A driver who switched cars mid-season is split into runs of
+        # consecutive rounds when that avoids an extra car.
+        seats = []  # [occupied rounds, [(rounds, driver)]]
+        def fits(rounds):
+            return next((s for s in seats if not (s[0] & rounds)), None)
+        for d, rounds in sorted(rounds_of.items(), key=lambda x: (-len(x[1]), min(x[1]))):
+            seat = fits(rounds)
+            if seat is None and seats:
+                runs = [set(range(a, b + 1)) & rounds for a, b in
+                        ((int(x.split("-")[0]), int(x.split("-")[-1])) for x in round_ranges(sorted(rounds)).split(", "))]
+                if len(runs) > 1 and all(fits(run) for run in runs):
+                    for run in runs:
+                        s = fits(run); s[0].update(run); s[1].append((run, d))
+                    continue
             if seat is None:
-                seats.append([(rounds, d, txt)])
-            else:
-                seat.append((rounds, d, txt))
-        cell.setdefault("st", []).extend([[[d, txt] for _, d, txt in seat] for seat in seats])
+                seat = [set(), []]; seats.append(seat)
+            seat[0].update(rounds); seat[1].append((rounds, d))
+        cell.setdefault("st", []).extend(
+            [[[d, round_ranges(sorted(rs))] for rs, d in sorted(members, key=lambda m: min(m[0]))] for _, members in seats])
     for cells in lanes.values():
         for y, cell in cells.items():
             st = cell.setdefault("st", [])
@@ -641,9 +772,11 @@ def main():
     for cid in used_c:
         m = cons.loc[cid]
         C[cid] = [m["name"], a2(m.countryId), m.fullName if isinstance(m.fullName, str) else m["name"], COLORS.get(cid),
-                  (2 if (TEAM_LOGOS / f"{cid}-w.png").exists() else 1)
+                  1
                   if (TEAM_LOGOS / f"{cid}.png").exists() else 0,
-                  (bases.get(cid) or {}).get("base")]
+                  # one place, or [place, from, to] per period so each name in a lineage shows the base of its own years
+                  [[b["place"], b["from"], b["to"]] for b in (bases.get(cid) or {})["bases"]] if (bases.get(cid) or {}).get("bases")
+                  else (bases.get(cid) or {}).get("base")]
     E = {}
     for eid in set(res.engineManufacturerId.dropna()):
         m = emf.loc[eid]
@@ -673,10 +806,26 @@ def main():
     track_staff = history_notes.get("track_staff_accidents", [])
     fat.extend({**entry, "kind": "championship", "d": None} for entry in track_staff)
     fat.sort(key=lambda entry: entry["date"])
+    outside = {(name, date) for name, date, _ in history_notes["fatal_outside_f1"]["list"]}
+    for f in fat:
+        if (f["name"], f["date"]) in outside:
+            f["outside"] = True
+    if missing := outside - {(f["name"], f["date"]) for f in fat if f.get("outside")}:
+        raise SystemExit(f"fatal_outside_f1 entries not in the fatalities list: {sorted(missing)}")
 
     stories = history_notes["race_stories"]
     story_titles = {story["t"] for story in stories}
     con = [event for event in wiki_controversies(history_notes["events"]) if event["t"] not in story_titles]
+    # an event named after a Grand Prix, or tied to a race, takes that race's date, name and circuit
+    race_by_title = {f"{int(r.year)} {gp.fullName.get(r.grandPrixId)}": r for r in races.itertuples()}
+    race_by_id = {int(r.id): r for r in races.itertuples()}
+    for event in con + stories + fat:
+        r = race_by_id.get(event.get("raceId")) or race_by_title.get(event.get("t")) or race_by_title.get(f"{event['y']} {event.get('event')}")
+        if r is None:
+            continue
+        event.setdefault("date", r.date)
+        event["gp"] = gp.fullName.get(r.grandPrixId)
+        event["ci"] = r.circuitId
     team_archive = json.loads((IMAGE_CREDITS / "team-archive-photos.json").read_text())
 
     last = races[races.id.isin(res.raceId)].sort_values("date").iloc[-1]
@@ -687,10 +836,13 @@ def main():
         didx[row.driverId]: [str(row.driverNumber), int(row.year)]
         for row in latest_number_rows.itertuples()
     }
+    eras = wiki_eras()
+    eras_out = with_era_notes(eras + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {}))
     out = {
         "D": D, "W": [i for i, d in enumerate(used) if drivers.loc[d].gender == "FEMALE"], "C": C, "E": E, "T": T, "GP": GP, "CI": CI, "LY": LY, "CNOTE": {k: v for k, v in json.loads((SOURCES / "circuit_notes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}, "RR": {str(k): v for k, v in RR.items()}, "TOT": {str(k): v for k, v in TOT.items()}, "CN": CN, "P": {str(k): v for k, v in pos.items()}, "Y": Y, "L": L,
         "family": {str(k): v for k, v in family.items()}, "latestNumbers": latest_numbers,
-        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "staff": team_staff(D, {l["k"] for l in L}), "eras": with_era_notes((eras := wiki_eras()) + wiki_engine_eras(max(e["y1"] for e in eras)), history_notes.get("era_notes", {})), "points": wiki_points(),
+        "fatal": fat, "contro": con, "stories": stories, "teamArchive": team_archive, "staff": team_staff(D, {l["k"] for l in L}), "points": wiki_points(),
+        "eras": [{**e, "y1": min(e["y1"], max(Y))} for e in eras_out],  # an era never runs past the last season
         "regs": wiki_season_regs(history_notes["regulations"]), "intro": wiki_season_intros() | {y: v for y, v in history_notes.get("season_intros", {}).items() if not y.startswith("_")}, "nick": nickname_origins(),
         "meta": {
             "lastRace": f"{int(last.year)} {last.gpName} (round {int(last['round'])})", "lastDate": last.date,

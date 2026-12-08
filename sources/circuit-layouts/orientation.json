@@ -1,0 +1,139 @@
+{
+  "_": "Turn of each circuit's drawings, in degrees clockwise, to match the official Formula 1 track map on formula1.com. Each angle was found by fitting our latest drawing of the circuit to the official map and checked by eye; older layouts of the same circuit share the drawing frame and take the same angle. Circuits without an official map keep the orientation of their source drawing.",
+  "circuits": {
+    "austin": {
+      "rotate": 28,
+      "source": "https://www.formula1.com/en/racing/2026/united-states"
+    },
+    "bahrain": {
+      "rotate": 0,
+      "source": "https://www.formula1.com/en/racing/2025/bahrain"
+    },
+    "baku": {
+      "rotate": 69,
+      "source": "https://www.formula1.com/en/racing/2026/azerbaijan"
+    },
+    "catalunya": {
+      "rotate": 36,
+      "source": "https://www.formula1.com/en/racing/2026/barcelona-catalunya"
+    },
+    "hockenheimring": {
+      "rotate": 22,
+      "source": "https://www.formula1.com/en/racing/2019/germany"
+    },
+    "hungaroring": {
+      "rotate": 53,
+      "source": "https://www.formula1.com/en/racing/2026/hungary"
+    },
+    "imola": {
+      "rotate": 358,
+      "source": "https://www.formula1.com/en/racing/2025/emiliaromagna"
+    },
+    "interlagos": {
+      "rotate": 90,
+      "source": "https://www.formula1.com/en/racing/2026/brazil"
+    },
+    "istanbul": {
+      "rotate": 15,
+      "source": "https://www.formula1.com/en/racing/2021/turkey"
+    },
+    "jeddah": {
+      "rotate": 0,
+      "source": "https://www.formula1.com/en/racing/2025/saudi-arabia"
+    },
+    "las-vegas": {
+      "rotate": 0,
+      "source": "https://www.formula1.com/en/racing/2026/las-vegas"
+    },
+    "lusail": {
+      "rotate": 359,
+      "source": "https://www.formula1.com/en/racing/2026/qatar"
+    },
+    "madring": {
+      "rotate": 1,
+      "source": "https://www.formula1.com/en/racing/2026/spain"
+    },
+    "marina-bay": {
+      "rotate": 0,
+      "source": "https://www.formula1.com/en/racing/2026/singapore"
+    },
+    "melbourne": {
+      "rotate": 314,
+      "source": "https://www.formula1.com/en/racing/2026/australia"
+    },
+    "mexico-city": {
+      "rotate": 351,
+      "source": "https://www.formula1.com/en/racing/2026/mexico"
+    },
+    "miami": {
+      "rotate": 347,
+      "source": "https://www.formula1.com/en/racing/2026/miami"
+    },
+    "monaco": {
+      "rotate": 47,
+      "source": "https://www.formula1.com/en/racing/2026/monaco"
+    },
+    "montreal": {
+      "rotate": 302,
+      "source": "https://www.formula1.com/en/racing/2026/canada"
+    },
+    "monza": {
+      "rotate": 265,
+      "source": "https://www.formula1.com/en/racing/2026/italy"
+    },
+    "mugello": {
+      "rotate": 163,
+      "source": "https://www.formula1.com/en/racing/2020/tuscany"
+    },
+    "nurburgring": {
+      "rotate": 39,
+      "source": "https://www.formula1.com/en/racing/2020/germany"
+    },
+    "paul-ricard": {
+      "rotate": 350,
+      "source": "https://www.formula1.com/en/racing/2022/france"
+    },
+    "portimao": {
+      "rotate": 13,
+      "source": "https://www.formula1.com/en/racing/2021/portugal"
+    },
+    "sepang": {
+      "rotate": 45,
+      "source": "https://www.formula1.com/en/racing/2026/bahrain",
+      "note": "Matched by eye: the two parallel straights merge in the official map and defeat the automatic fit"
+    },
+    "shanghai": {
+      "rotate": 23,
+      "source": "https://www.formula1.com/en/racing/2026/china"
+    },
+    "silverstone": {
+      "rotate": 89,
+      "source": "https://www.formula1.com/en/racing/2026/great-britain"
+    },
+    "sochi": {
+      "rotate": 325,
+      "source": "https://www.formula1.com/en/racing/2021/russia"
+    },
+    "spa-francorchamps": {
+      "rotate": 261,
+      "source": "https://www.formula1.com/en/racing/2026/belgium"
+    },
+    "spielberg": {
+      "rotate": 330,
+      "source": "https://www.formula1.com/en/racing/2026/austria"
+    },
+    "suzuka": {
+      "rotate": 359,
+      "source": "https://www.formula1.com/en/racing/2026/japan"
+    },
+    "yas-marina": {
+      "rotate": 100,
+      "source": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
+    },
+    "zandvoort": {
+      "rotate": 0,
+      "source": "https://www.formula1.com/en/racing/2026/netherlands",
+      "note": "Only the 1952-1985 layouts are drawn; matched by eye on the main straight and Tarzan, which the current track keeps"
+    }
+  }
+}

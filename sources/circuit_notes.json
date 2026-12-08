@@ -511,5 +511,161 @@
   ],
   "note": "Its one Grand Prix, the 1993 European GP, is remembered for Senna's opening lap in the rain.",
   "wiki": "https://en.wikipedia.org/wiki/Donington_Park"
+ },
+ "bremgarten": {
+  "corners": [],
+  "note": "Tree-lined roads in a Bern forest with no real main straight, only a chain of fast corners. Switzerland banned circuit racing after 1955, so the 1954 Swiss Grand Prix was the last.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Bremgarten"
+ },
+ "pedralbes": {
+  "corners": [],
+  "note": "Wide, sweeping avenues in Barcelona's western suburbs. It hosted the Spanish Grand Prix in 1951, when Fangio won his first title, and in 1954.",
+  "wiki": "https://en.wikipedia.org/wiki/Pedralbes_Circuit"
+ },
+ "rouen": {
+  "corners": [
+   "Nouveau Monde",
+   "Six Frères"
+  ],
+  "note": "Public roads through woods near Rouen, with a cobbled hairpin at Nouveau Monde. Jo Schlesser died at the fast Six Frères curve in 1968, the circuit's last French Grand Prix.",
+  "wiki": "https://en.wikipedia.org/wiki/Rouen-Les-Essarts"
+ },
+ "porto": {
+  "corners": [],
+  "note": "Streets of Porto, from the harbour front along Avenida da Boavista, which gave the circuit its name. Portuguese Grand Prix in 1958 and 1960.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuito_da_Boavista"
+ },
+ "ain-diab": {
+  "corners": [],
+  "note": "Coast road and the Casablanca–Azemmour road near Ain-Diab, built for 1957. Its only championship race, in 1958, decided the title for Mike Hawthorn.",
+  "wiki": "https://en.wikipedia.org/wiki/Ain-Diab_Circuit"
+ },
+ "monsanto": {
+  "corners": [],
+  "note": "Roads through Monsanto Forest Park near Lisbon, crossing several surfaces including tram lines. Portuguese Grand Prix in 1959.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuito_de_Monsanto"
+ },
+ "sebring": {
+  "corners": [],
+  "note": "An airfield course in Florida, home of the 12 Hours. Its only Formula 1 race, the 1959 United States Grand Prix, ended with Jack Brabham pushing his Cooper to the line.",
+  "wiki": "https://en.wikipedia.org/wiki/Sebring_International_Raceway"
+ },
+ "riverside": {
+  "corners": [],
+  "note": "A road course in the Southern California desert, used for the 1960 United States Grand Prix. The site is now a shopping mall.",
+  "wiki": "https://en.wikipedia.org/wiki/Riverside_International_Raceway"
+ },
+ "east-london": {
+  "corners": [],
+  "note": "A seaside road course in East London, South Africa, whose start-finish straight ran along the shore. Championship rounds in 1962, 1963 and 1965.",
+  "wiki": "https://en.wikipedia.org/wiki/Prince_George_Circuit"
+ },
+ "zeltweg": {
+  "corners": [],
+  "note": "Runways and taxiways of the Zeltweg military airfield. The bumpy concrete hosted the first Austrian Grand Prix in 1964.",
+  "wiki": "https://en.wikipedia.org/wiki/Zeltweg_Air_Base"
+ },
+ "clermont-ferrand": {
+  "corners": [],
+  "note": "Charade winds around an extinct volcano above Clermont-Ferrand. Loose stones were a hazard: one cost Helmut Marko an eye in 1972, its last French Grand Prix.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_de_Charade"
+ },
+ "bugatti": {
+  "corners": [
+   "Dunlop",
+   "La Chapelle",
+   "Le Musée",
+   "Garage Vert"
+  ],
+  "note": "A short permanent track sharing its pits and first corners with the Le Mans 24 Hours course. The 1967 French Grand Prix was its only one and drew a small crowd.",
+  "wiki": "https://en.wikipedia.org/wiki/Bugatti_Circuit"
+ },
+ "mosport": {
+  "corners": [
+   "Moss Corner"
+  ],
+  "note": "A fast, hilly road course east of Toronto. Formula 1 used a safety car for the first time here, in 1973.",
+  "wiki": "https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park"
+ },
+ "jarama": {
+  "corners": [],
+  "note": "A short main straight and tight, twisty corners north of Madrid made passing very hard. In 1981 Gilles Villeneuve held off four cars, and the first five finished within 1.24 seconds.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuito_del_Jarama"
+ },
+ "mont-tremblant": {
+  "corners": [],
+  "note": "A hilly road course near the Mont-Tremblant ski resort in Quebec, following the natural terrain. Canadian Grand Prix in 1968 and 1970.",
+  "wiki": "https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant"
+ },
+ "montjuic": {
+  "corners": [],
+  "note": "A fast street course over Montjuïc hill in a Barcelona park. It shared the Spanish Grand Prix with Jarama until Rolf Stommelen's 1975 crash killed four people.",
+  "wiki": "https://en.wikipedia.org/wiki/Montju%C3%AFc_Circuit"
+ },
+ "nivelles": {
+  "corners": [],
+  "note": "A flat circuit south of Brussels with large run-off areas, unusual for its time. Both of its Belgian Grands Prix, 1972 and 1974, went to Emerson Fittipaldi.",
+  "wiki": "https://en.wikipedia.org/wiki/Nivelles-Baulers"
+ },
+ "anderstorp": {
+  "corners": [
+   "Flight Straight",
+   "Norra"
+  ],
+  "note": "Built on marshland, with a straight that is also an airstrip and several banked corners. The only Nordic World Championship venue, 1973–78; the Brabham fan car won its last race.",
+  "wiki": "https://en.wikipedia.org/wiki/Anderstorp_Raceway"
+ },
+ "fuji": {
+  "corners": [
+   "100R",
+   "300R"
+  ],
+  "note": "At the foot of Mount Fuji, with a straight of about 1.5 km. Japan's first championship races were held here in 1976 and 1977; it returned in 2007 and 2008.",
+  "wiki": "https://en.wikipedia.org/wiki/Fuji_Speedway"
+ },
+ "caesars-palace": {
+  "corners": [],
+  "note": "A temporary, anticlockwise course in the car park of a Las Vegas hotel. Nelson Piquet won the 1981 title here and Keke Rosberg the 1982 one.",
+  "wiki": "https://en.wikipedia.org/wiki/Caesars_Palace_Grand_Prix"
+ },
+ "detroit": {
+  "corners": [],
+  "note": "Bumpy downtown streets around the Renaissance Center, with 22 corners, most of them right angles. Ayrton Senna won three in a row, 1986–88.",
+  "wiki": "https://en.wikipedia.org/wiki/Detroit_Street_Circuit"
+ },
+ "dallas": {
+  "corners": [],
+  "note": "A temporary course in the State Fair grounds at Fair Park. In 1984 the asphalt broke up in the heat; Keke Rosberg won and Nigel Mansell collapsed pushing his Lotus.",
+  "wiki": "https://en.wikipedia.org/wiki/1984_Dallas_Grand_Prix"
+ },
+ "phoenix": {
+  "corners": [],
+  "note": "Downtown streets near the Phoenix Civic Plaza. The United States Grand Prix ran here from 1989 to 1991 in front of small crowds.",
+  "wiki": "https://en.wikipedia.org/wiki/Phoenix_Street_Circuit"
+ },
+ "aida": {
+  "corners": [],
+  "note": "A tight track in the hills of Okayama Prefecture, then called TI Circuit Aida. It hosted the Pacific Grand Prix in 1994 and 1995.",
+  "wiki": "https://en.wikipedia.org/wiki/Okayama_International_Circuit"
+ },
+ "sepang": {
+  "corners": [],
+  "note": "Wide straights and sweeping corners, with the back straight and pit straight joined by one tight hairpin. Malaysian Grand Prix 1999–2017; in 2026 it stood in for Bahrain.",
+  "wiki": "https://en.wikipedia.org/wiki/Sepang_International_Circuit"
+ },
+ "valencia": {
+  "corners": [],
+  "note": "Streets around Valencia's port, crossing the harbour canal on a swing bridge. European Grand Prix 2008–12.",
+  "wiki": "https://en.wikipedia.org/wiki/Valencia_Street_Circuit"
+ },
+ "yeongam": {
+  "corners": [],
+  "note": "Built near Mokpo, 320 km south of Seoul, with a long back straight and a street-style final sector. Korean Grand Prix 2010–13.",
+  "wiki": "https://en.wikipedia.org/wiki/Korea_International_Circuit"
+ },
+ "buddh": {
+  "corners": [],
+  "note": "Near Delhi, with a 1.06 km main straight and a long banked double-apex right-hander. All three Indian Grands Prix, 2011–13, went to Sebastian Vettel.",
+  "wiki": "https://en.wikipedia.org/wiki/Buddh_International_Circuit"
  }
 }

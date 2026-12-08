@@ -4,33 +4,33 @@ Explore Formula 1 team lineages, driver careers and race history from **1950 to 
 
 **[Open the interactive map ↗](https://niwkvi.github.io/f1-history-map/)** · [Image credits](#image-credits)
 
-[![Teams view showing team lineages, season champions and driver routes](screenshots/teams-2026-12-07.webp)](https://niwkvi.github.io/f1-history-map/#teams)
+[![Teams view: one column per team lineage, its drivers each season and their moves between teams](screenshots/teams-2026-12-09.webp)](https://niwkvi.github.io/f1-history-map/#teams)
 
 ## Explore the archive
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-07.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#max-verstappen"><img src="screenshots/drivers-verstappen-2026-12-09.webp" alt="Drivers timeline with Max Verstappen’s profile, career stats and team moves" width="100%"></a><br>
       <strong>Drivers</strong><br>
       Follow Max Verstappen’s career, filter drivers by country, or compare up to four profiles.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-07.webp" alt="The completed 2026 season with champions, standings and the Abu Dhabi penalty note" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#seasons"><img src="screenshots/seasons-2026-12-09.webp" alt="The 1994 season with its champions, standings and regulation changes" width="100%"></a><br>
       <strong>Seasons</strong><br>
-      Browse champions, standings, race winners and regulation changes by year.
+      Browse champions, standings, race winners and the regulation changes of every season.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-07.webp" alt="Abu Dhabi Grand Prix profile showing Yas Marina and its race history" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#gp"><img src="screenshots/grands-prix-2026-12-09.webp" alt="Abu Dhabi Grand Prix profile with Yas Marina, its named corners and both layouts" width="100%"></a><br>
       <strong>Grands Prix</strong><br>
-      Look up every edition of a Grand Prix and see how its circuit layouts changed.
+      Look up every edition of a Grand Prix, its circuits and named corners, and compare its layouts drawn to the same scale.
     </td>
     <td width="50%" valign="top">
-      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-07.webp" alt="Events timeline listing race stories and controversies with links to sources" width="100%"></a><br>
+      <a href="https://niwkvi.github.io/f1-history-map/#events"><img src="screenshots/events-2026-12-09.webp" alt="Events timeline: event cards with the date, Grand Prix, circuit and drivers involved" width="100%"></a><br>
       <strong>Events</strong><br>
-      Search race stories, controversies and fatal accidents with links to sources.
+      Search race stories, controversies and fatal accidents. Each card shows when and where it happened, who was involved and its sources.
     </td>
   </tr>
 </table>
@@ -93,11 +93,10 @@ Wikipedia pages can change between builds. To reuse downloaded inputs, run the b
 Select an image name to view the copy used on the map, or open its original source for the full credit. Portraits were cropped or resized, and some logos were adapted for contrast. Images marked *Fair use (non-free)* are low-resolution non-free files from English Wikipedia, used here to identify the driver; their rights stay with the original holders. Rights and licence terms are set by the original sources.
 
 <details>
-<summary>Driver photos (889)</summary>
+<summary>Driver photos (849)</summary>
 
 | Driver | Original source | Author | Licence |
 | --- | --- | --- | --- |
-| [Adderly Fong](docs/assets/images/drivers/adderly-fong.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Add_s.jpg) | Kang326 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Adolf Brudes](docs/assets/images/drivers/adolf-brudes.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/adolf-brudes/) | — | Unverified |
 | [Adolfo Schwelm Cruz](docs/assets/images/drivers/adolfo-schwelm-cruz.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adolfo_Schwelm-Cruz_1952.jpg) | Unknown author | Public domain |
 | [Adrián Campos](docs/assets/images/drivers/adrian-campos.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/adrian-campos/) | — | Unverified |
@@ -124,7 +123,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Alessandro Nannini](docs/assets/images/drivers/alessandro-nannini.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/alessandro-nannini/) | — | Unverified |
 | [Alessandro Pesenti-Rossi](docs/assets/images/drivers/alessandro-pesenti-rossi.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/alessandro-pesenti-rossi/) | — | Unverified |
 | [Alex Caffi](docs/assets/images/drivers/alex-caffi.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/alex-caffi/) | — | Unverified |
-| [Álex Palou](docs/assets/images/drivers/alex-palou.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alex_Palou_at_2023_Indianapolis_500_%28cropped%29.jpg) | Governor Eric Holcomb | Public domain |
 | [Alex Ribeiro](docs/assets/images/drivers/alex-ribeiro.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alex_Ribeiro.jpg) | WikiFourSearch | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Alex Soler-Roig](docs/assets/images/drivers/alex-soler-roig.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alex_Soler-Roig%2C_Spain_1931.jpg) | MP Photography | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Alex Yoong](docs/assets/images/drivers/alex-yoong.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AlexYoong_0028_%28cropped%29.jpg) | photo taken by Jeff Ooi. | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
@@ -157,13 +155,11 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Archie Scott Brown](docs/assets/images/drivers/archie-scott-brown.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Archie_Scott_Brown_nonfree.jpg) | Unknown | Fair use (non-free) |
 | [Art Bisch](docs/assets/images/drivers/art-bisch.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/art-bisch/) | — | Unverified |
 | [Art Cross](docs/assets/images/drivers/art-cross.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/art-cross/) | — | Unverified |
-| [Artem Markelov](docs/assets/images/drivers/artem-markelov.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Artem_Markelov.JPG) | Lutz H | [CC BY 2.0 de](https://creativecommons.org/licenses/by/2.0/de/deed.en) |
 | [Arthur Legat](docs/assets/images/drivers/arthur-legat.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Arthur_Legat-1952.png) | Unknown | Fair use (non-free) |
 | [Arthur Owen](docs/assets/images/drivers/arthur-owen.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/arthur-owen/) | — | Unverified |
 | [Arturo Merzario](docs/assets/images/drivers/arturo-merzario.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arturo_Merzario_en_1973.jpg) | Panini | Public domain |
 | [Arvid Lindblad](docs/assets/images/drivers/arvid-lindblad.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7869%29_%28cropped%29.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Ayrton Senna](docs/assets/images/drivers/ayrton-senna.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Pesawat_RC_Cropped.jpg) | File:Ayrton Senna 2.jpg: Instituto Ayrton Senna derivative work: F1fans | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
-| [Bas Leinders](docs/assets/images/drivers/bas-leinders.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bas_Leinders_-_Minardi_PS04B_during_practice_for_the_2004_British_Grand_Prix_%2850831466926%29.jpg) | Martin Lee from London, UK | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Basil van Rooyen](docs/assets/images/drivers/basil-van-rooyen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photo_of_Basil_van_Rooyen.jpg) | Laravan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Bayliss Levrett](docs/assets/images/drivers/bayliss-levrett.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/bayliss-levrett/) | — | Unverified |
 | [Ben Pon](docs/assets/images/drivers/ben-pon.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ben_Pon_%281964%29.jpg) | Jack de Nijs for Anefo / Anefo | [CC BY-SA 3.0 nl](https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en) |
@@ -187,7 +183,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Bill Whitehouse](docs/assets/images/drivers/bill-whitehouse.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/bill-whitehouse/) | — | Unverified |
 | [Billy Garrett](docs/assets/images/drivers/billy-garrett.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/billy-garrett/) | — | Unverified |
 | [Birabongse Bhanudej](docs/assets/images/drivers/birabongse-bhanudej.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Air_cadets_learn_the_basics_of_flight_at_RNAS_St_Merryn_in_Cornwall%2C_February_1944._A22064-croponBirabongse_Bhanudej.jpg) | Unknown author | Public domain |
-| [Björn Wirdheim](docs/assets/images/drivers/bjorn-wirdheim.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Wirdheim_2016-04-20_002.jpg) | Daniel Ahlgren | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | [Bob Anderson](docs/assets/images/drivers/bob-anderson.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/bob-anderson/) | — | Unverified |
 | [Bob Bondurant](docs/assets/images/drivers/bob-bondurant.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bob_Portrait2_sm.jpg) | Lathe857 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Bob Christie](docs/assets/images/drivers/bob-christie.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/bob-christie/) | — | Unverified |
@@ -219,7 +214,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Bruno Senna](docs/assets/images/drivers/bruno-senna.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Senna_by_United_Autosports_team_04.jpg) | United Autosports | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Bud Tingelstad](docs/assets/images/drivers/bud-tingelstad.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/bud-tingelstad/) | — | Unverified |
 | [Cal Niday](docs/assets/images/drivers/cal-niday.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/cal-niday/) | — | Unverified |
-| [Callum Ilott](docs/assets/images/drivers/callum-ilott.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Callum_Ilott_GP_Macao_%28cropped%29.png) | Brunapickler | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Carel Godin de Beaufort](docs/assets/images/drivers/carel-godin-de-beaufort.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/carel-godin-de-beaufort/) | — | Unverified |
 | [Carl Forberg](docs/assets/images/drivers/carl-forberg.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/carl-forberg/) | — | Unverified |
 | [Carl Scarborough](docs/assets/images/drivers/carl-scarborough.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/carl-scarborough/) | — | Unverified |
@@ -232,7 +226,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Carroll Shelby](docs/assets/images/drivers/carroll-shelby.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CarrollShelbyVIR2007.jpg) | Sherry Lambert Stapleton from No.. I live in Halifax VA., USA! | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Cecil Green](docs/assets/images/drivers/cecil-green.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/cecil-green/) | — | Unverified |
 | [Cesare Perdisa](docs/assets/images/drivers/cesare-perdisa.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1966_Modena_Quattroporte_Orsi_Benvenuti_Perdisa.png) | Unknown photographer | Public domain |
-| [Chanoch Nissany](docs/assets/images/drivers/chanoch-nissany.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chanoch_Nissany.jpg) | en:User:Albinomonkey | Copyrighted free use |
 | [Charles de Tornaco](docs/assets/images/drivers/charles-de-tornaco.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Charles_de_Tornaco.jpg) | Unknown | Fair use (non-free) |
 | [Charles Leclerc](docs/assets/images/drivers/charles-leclerc.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg) | Gabriel Hutchinson | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Charles Pic](docs/assets/images/drivers/charles-pic.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Pic_Moscow_2013.jpg) | Antigorky | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -250,7 +243,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Christian Goethals](docs/assets/images/drivers/christian-goethals.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Christian_Goethals.jpg) | Unknown | Fair use (non-free) |
 | [Christian Klien](docs/assets/images/drivers/christian-klien.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christian_Klien_2.jpg) | — | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Christijan Albers](docs/assets/images/drivers/christijan-albers.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christijan_Albers_2006_%28cropped%29.JPG) | Christijan_Albers_2006.JPG: Mathieu Felten derivative work: Flyz1 | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) |
-| [Christophe Bouchut](docs/assets/images/drivers/christophe-bouchut.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christophe_Bouchut_Driver_of_Lotus%27s_Lotus_T128_%288668001529%29.jpg) | David Merrett from Daventry, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Chuck Arnold](docs/assets/images/drivers/chuck-arnold.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/chuck-arnold/) | — | Unverified |
 | [Chuck Daigh](docs/assets/images/drivers/chuck-daigh.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/chuck-daigh/) | — | Unverified |
 | [Chuck Stevenson](docs/assets/images/drivers/chuck-stevenson.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chuck_Stevenson_1952cr.jpg) | Associated Press | Public domain |
@@ -264,7 +256,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Clive Puzey](docs/assets/images/drivers/clive-puzey.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/clive-puzey/) | — | Unverified |
 | [Colin Chapman](docs/assets/images/drivers/colin-chapman.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colin_Chapman_%281965%29.jpg) | Joost Evers / Anefo; | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Colin Davis](docs/assets/images/drivers/colin-davis.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/colin-davis/) | — | Unverified |
-| [Colton Herta](docs/assets/images/drivers/colton-herta.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colton_Herta_%282021%29.jpg) | Wolkenjaeger | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Conny Andersson](docs/assets/images/drivers/conny-andersson.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/conny-andersson/) | — | Unverified |
 | [Consalvo Sanesi](docs/assets/images/drivers/consalvo-sanesi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Consalvo_Sanesi.jpg) | Indeciso42 at the Italian Wikipedia project. | Public domain |
 | [Corrado Fabi](docs/assets/images/drivers/corrado-fabi.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/corrado-fabi/) | — | Unverified |
@@ -273,7 +264,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Damien Magee](docs/assets/images/drivers/damien-magee.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/damien-magee/) | — | Unverified |
 | [Damon Hill](docs/assets/images/drivers/damon-hill.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_%28028A8241%29.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Dan Gurney](docs/assets/images/drivers/dan-gurney.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dan_Gurney_%281970%29.jpg) | Joost Evers / Anefo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| [Dani Clos](docs/assets/images/drivers/dani-clos.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dani_Clos.jpg) | Mar Vázquez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Daniel Ricciardo](docs/assets/images/drivers/daniel-ricciardo.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo_January_2024.jpg) | DaHuzyBru | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Daniil Kvyat](docs/assets/images/drivers/daniil-kvyat.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniil_Kvyat_2024_Suzuka_A2RL_%28cropped%29.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Danny Kladis](docs/assets/images/drivers/danny-kladis.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/danny-kladis/) | — | Unverified |
@@ -336,7 +326,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Emilio Zapico](docs/assets/images/drivers/emilio-zapico.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/emilio-zapico/) | — | Unverified |
 | [Emmanuel de Graffenried](docs/assets/images/drivers/emmanuel-de-graffenried.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toulo_de_Graffenried.gif) | Unknown author | Public domain |
 | [Enrico Bertaggia](docs/assets/images/drivers/enrico-bertaggia.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/enrico-bertaggia/) | — | Unverified |
-| [Enrico Toccacelo](docs/assets/images/drivers/enrico-toccacelo.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enrico_Toccacelo.JPG) | Lutz H | [CC BY 2.0 de](https://creativecommons.org/licenses/by/2.0/de/deed.en) |
 | [Enrique Bernoldi](docs/assets/images/drivers/enrique-bernoldi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enrique_Bernoldi_2007_Curitiba.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Eppie Wietzes](docs/assets/images/drivers/eppie-wietzes.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/eppie-wietzes/) | — | Unverified |
 | [Éric Bernard](docs/assets/images/drivers/eric-bernard.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/eric-bernard/) | — | Unverified |
@@ -346,7 +335,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Érik Comas](docs/assets/images/drivers/erik-comas.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comas_lm2005.jpg) | Nuvolari72 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Ernesto Brambilla](docs/assets/images/drivers/ernesto-brambilla.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tino_Ernesto_Brambilla.jpg) | Blue estel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Ernesto Prinoth](docs/assets/images/drivers/ernesto-prinoth.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/ernesto-prinoth/) | — | Unverified |
-| [Ernesto Viso](docs/assets/images/drivers/ernesto-viso.jpg) | Source unverified | — | Unverified |
 | [Ernie McCoy](docs/assets/images/drivers/ernie-mccoy.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/ernie-mccoy/) | — | Unverified |
 | [Ernie Pieterse](docs/assets/images/drivers/ernie-pieterse.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/ernie-pieterse/) | — | Unverified |
 | [Ernst Klodwig](docs/assets/images/drivers/ernst-klodwig.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/ernst-klodwig/) | — | Unverified |
@@ -359,9 +347,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Eugène Chaboud](docs/assets/images/drivers/eugene-chaboud.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Chaboud%2C_vainqueur_des_24_heures_du_Mans_1938.jpg) | Excelsior | Public domain |
 | [Eugène Martin](docs/assets/images/drivers/eugene-martin.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/eugene-martin/) | — | Unverified |
 | [Eugenio Castellotti](docs/assets/images/drivers/eugenio-castellotti.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eugenio_Castellotti.jpg) | Unknown author | Public domain |
-| [Fabio Leimer](docs/assets/images/drivers/fabio-leimer.jpg) | Source unverified | — | Unverified |
 | [Fabrizio Barbazza](docs/assets/images/drivers/fabrizio-barbazza.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fabrizio-barbazza/) | — | Unverified |
-| [Fairuz Fauzy](docs/assets/images/drivers/fairuz-fauzy.jpg) | Source unverified | — | Unverified |
 | [Felice Bonetto](docs/assets/images/drivers/felice-bonetto.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Felice_Bonetto_%28cropped%29.jpg) | Unknown author | Public domain |
 | [Felipe Massa](docs/assets/images/drivers/felipe-massa.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe_Massa.jpg) | TV Brasil Central AO VIVO | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | [Felipe Nasr](docs/assets/images/drivers/felipe-nasr.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piloto_Felipe_Nasr_fala_%C3%A0_imprensa_ap%C3%B3s_encontro_com_Temer_%2828412246304%29_%28cropped%29.jpg) | Agência Brasil Fotografias | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
@@ -381,11 +367,9 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Fred Agabashian](docs/assets/images/drivers/fred-agabashian.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fred-agabashian/) | — | Unverified |
 | [Fred Gamble](docs/assets/images/drivers/fred-gamble.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fred-gamble/) | — | Unverified |
 | [Fred Wacker](docs/assets/images/drivers/fred-wacker.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fred-wacker/) | — | Unverified |
-| [Freddie Slater](docs/assets/images/drivers/freddie-slater.jpg) | Source unverified | — | Unverified |
 | [Fritz d'Orey](docs/assets/images/drivers/fritz-dorey.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fritz-d-orey/) | — | Unverified |
 | [Fritz Riess](docs/assets/images/drivers/fritz-riess.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/fritz-riess/) | — | Unverified |
 | [Gabriel Bortoleto](docs/assets/images/drivers/gabriel-bortoleto.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Gabriele Mini](docs/assets/images/drivers/gabriele-mini.jpg) | Source unverified | — | Unverified |
 | [Gabriele Tarquini](docs/assets/images/drivers/gabriele-tarquini.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E3%81%93%E3%81%86%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B%E3%81%A8%E3%81%9F%E3%81%A0%E3%81%AE%E7%88%BA%E3%81%95%E3%82%93_%2815506042327%29.jpg) | nimame | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Gaetano Starrabba](docs/assets/images/drivers/gaetano-starrabba.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/gaetano-starrabba/) | — | Unverified |
 | [Gary Brabham](docs/assets/images/drivers/gary-brabham.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/gary-brabham/) | — | Unverified |
@@ -421,7 +405,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Gino Munaron](docs/assets/images/drivers/gino-munaron.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/gino-munaron/) | — | Unverified |
 | [Giorgio Bassi](docs/assets/images/drivers/giorgio-bassi.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/giorgio-bassi/) | — | Unverified |
 | [Giorgio Francia](docs/assets/images/drivers/giorgio-francia.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/giorgio-francia/) | — | Unverified |
-| [Giorgio Mondini](docs/assets/images/drivers/giorgio-mondini.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drivers_of_Audi_R10_TDi_for_Kolles.jpg) | David Merrett from Daventry, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Giorgio Pantano](docs/assets/images/drivers/giorgio-pantano.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giorgio_pantano_brandshatch2014.JPG) | Robk23oxf | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Giorgio Scarlatti](docs/assets/images/drivers/giorgio-scarlatti.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/giorgio-scarlatti/) | — | Unverified |
 | [Giovanna Amati](docs/assets/images/drivers/giovanna-amati.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/giovanna-amati/) | — | Unverified |
@@ -503,11 +486,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Jacques Villeneuve](docs/assets/images/drivers/jacques-villeneuve.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_at_Mont-Tremblant_2010_01.jpg) | Legends Of Motorsports | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Jacques Villeneuve, Sr.](docs/assets/images/drivers/jacques-villeneuve-sr.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/jacques-villeneuve-sr/) | — | Unverified |
 | [Jaime Alguersuari](docs/assets/images/drivers/jaime-alguersuari.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaime_Alguersuari.jpg) | Zoubin Navi | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
-| [Jak Crawford](docs/assets/images/drivers/jak-crawford.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jak_Crawford_2026.png) | Parkasity | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
-| [Jake Dennis](docs/assets/images/drivers/jake-dennis.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023-04-23_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2023_1DX_1754_by_Stepro.jpg) | Steffen Prößdorf | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [James Calado](docs/assets/images/drivers/james-calado.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:James_Calado_Monza_2023.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [James Hunt](docs/assets/images/drivers/james-hunt.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:J._Hunt_in_1977_%28cropped%29.jpg) | Uploader's father, digitized and altered by Mr.choppers | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| [Jan Charouz](docs/assets/images/drivers/jan-charouz.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Charouz_Driver_of_Lotus%27s_Lotus_T128_%288669119870%29.jpg) | David Merrett from Daventry, England | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Jan Flinterman](docs/assets/images/drivers/jan-flinterman.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Download_JanFlinterman.jpg) | Flintnl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jan Lammers](docs/assets/images/drivers/jan-lammers.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Lammers_LeMans24_2017.jpg) | Muztiko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jan Magnussen](docs/assets/images/drivers/jan-magnussen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Magnussen_%2837535519996%29_%28cropped%29.jpg) | Osajus Photography from Asheville, NC, United States | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
@@ -586,7 +565,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Jolyon Palmer](docs/assets/images/drivers/jolyon-palmer.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jolyon_Palmer_2016_Malaysia.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Jonathan Palmer](docs/assets/images/drivers/jonathan-palmer.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jonathan_Palmer_Profile.jpg) | Richardrandle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Jonathan Williams](docs/assets/images/drivers/jonathan-williams.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jonathan_Williams_1966.jpg) | Unknown author | Public domain |
-| [Jordan King](docs/assets/images/drivers/jordan-king.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2014_F3_HockenheimringII_Jordan_King_by_2eight_8SC4318.jpg) | Stefan Brending (2eight) | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) |
 | [Jorge Daponte](docs/assets/images/drivers/jorge-daponte.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/jorge-daponte/) | — | Unverified |
 | [Jos Verstappen](docs/assets/images/drivers/jos-verstappen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jos_Verstappen,_2006.jpg) | Chris Bloom | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [José Dolhem](docs/assets/images/drivers/jose-dolhem.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/jose-dolhem/) | — | Unverified |
@@ -599,7 +577,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Jud Larson](docs/assets/images/drivers/jud-larson.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/jud-larson/) | — | Unverified |
 | [Jules Bianchi](docs/assets/images/drivers/jules-bianchi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jules_Bianchi_2012-1.JPG) | Henry Mineur | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Julian Bailey](docs/assets/images/drivers/julian-bailey.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/julian-bailey/) | — | Unverified |
-| [Jüri Vips](docs/assets/images/drivers/juri-vips.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juri_Vips_Austria_2022.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Justin Wilson](docs/assets/images/drivers/justin-wilson.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Justin_Wilson_2013.jpg) | User:Wolkenjaeger | Public domain |
 | [Kamui Kobayashi](docs/assets/images/drivers/kamui-kobayashi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kamui_Kobayashi_2024_WEC_Fuji_2.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Karl Kling](docs/assets/images/drivers/karl-kling.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karl_Kling_El_Gr%C3%A1fico.jpg) | El Gráfico | Public domain |
@@ -661,9 +638,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Luigi Villoresi](docs/assets/images/drivers/luigi-villoresi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luis_Villoresi_-_El_Gr%C3%A1fico_1442.jpg) | El Gráfico | Public domain |
 | [Luis Pérez-Sala](docs/assets/images/drivers/luis-perez-sala.jpg) | [Hispano Suiza press archive](https://www.hispanosuizacars.com/press-release/luis-perez-sala-hispano-suiza-driver-ambassador-the-driver-behind-the-heart-and-soul-of-the-spanish-hypercar/) | — | Unverified |
 | [Luiz Bueno](docs/assets/images/drivers/luiz-bueno.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Correio_da_Manh%C3%A3_AN_191_%28cropped%29.jpg) | UnknownUnknown | Public domain |
-| [Luiz Razia](docs/assets/images/drivers/luiz-razia.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luiz_Razia_2011.JPG) | RusRayden | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | [Luki Botha](docs/assets/images/drivers/luki-botha.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/luki-botha/) | — | Unverified |
-| [Ma Qinghua](docs/assets/images/drivers/ma-qinghua.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ma_qing_hua_spafrancorchamps2014.JPG) | Robk23oxf | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Mack Hellings](docs/assets/images/drivers/mack-hellings.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mack_Hellings_1951.jpg) | Unknown author | Public domain |
 | [Manfred Winkelhock](docs/assets/images/drivers/manfred-winkelhock.jpg) | [Formula 1 archive](https://www.formula1.com/en/latest/article/from-the-stewarts-to-the-schumachers-the-brothers-who-raced-in-f1.QYClecc6l3LBYp1tanyLt) | — | Unverified |
 | [Manny Ayulo](docs/assets/images/drivers/manny-ayulo.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/manny-ayulo/) | — | Unverified |
@@ -695,7 +670,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Max Jean](docs/assets/images/drivers/max-jean.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/max-jean/) | — | Unverified |
 | [Max Papis](docs/assets/images/drivers/max-papis.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Max_Papis_NASCAR_Nationwide_Road_America_2011.jpg) | Royalbroil | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Max Verstappen](docs/assets/images/drivers/max-verstappen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg) | Steffen Prößdorf | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Michael Ammermüller](docs/assets/images/drivers/michael-ammermuller.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Ammermuller_100%25.jpg) | pajopo | Public domain |
 | [Michael Andretti](docs/assets/images/drivers/michael-andretti.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Andretti_%2853785910028%29_%28cropped%29.jpg) | MIDWST.BLUR | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Michael Bartels](docs/assets/images/drivers/michael-bartels.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Bartels_2024.jpg) | Petr Gabriel Photo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Michael Bleekemolen](docs/assets/images/drivers/michael-bleekemolen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Bleekemolen_2011.jpg) | Oliver Pohlmann | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -726,10 +700,8 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Myron Fohr](docs/assets/images/drivers/myron-fohr.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Myron_Fohr_%28circa_1946%29_%281%29.jpg) | Chicago Auto Racing Association | Public domain |
 | [Nanni Galli](docs/assets/images/drivers/nanni-galli.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1972_Targa_Florio_-_Nanni_Galli_(cropped).jpg) | Unknown author (derivative work: Danyele) | Public domain |
 | [Naoki Hattori](docs/assets/images/drivers/naoki-hattori.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naoki_Hattori_2008_Super_GT.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
-| [Naoki Yamamoto (racing driver)](docs/assets/images/drivers/naoki-yamamoto.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naoki_Yamamoto_2013_%2811151162736%29_%28cropped_2%29.jpg) | nimame | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Narain Karthikeyan](docs/assets/images/drivers/narain-karthikeyan.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Narain_Karthikeyan_2011_Malaysia2.jpg) | Narain_Karthikeyan_2011_Malaysia.jpg: Morio derivative work: cobra bubbles (talk) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Nasif Estéfano](docs/assets/images/drivers/nasif-estefano.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nasif_Est%C3%A9fano_-_El_Gr%C3%A1fico_2820.jpg) | El Gráfico | Public domain |
-| [Neel Jani](docs/assets/images/drivers/neel-jani.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neel_Jani_%282017%29.png) | Grecmaster | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Nello Pagani](docs/assets/images/drivers/nello-pagani.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Canzonissima_1972_-_Nello_Pagani.png) | Romolo Siena | Public domain |
 | [Nelson Piquet](docs/assets/images/drivers/nelson-piquet.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cerimonia_de_entrega_da_medalha_Bras%C3%ADlia_60_anos_-_16.jpg) | Agência Brasília | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Nelson Piquet Jr.](docs/assets/images/drivers/nelson-piquet-jr.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nelson_Piquet_Jr._2021.jpg) | Stock Car Brasil | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
@@ -743,7 +715,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Nigel Mansell](docs/assets/images/drivers/nigel-mansell.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nigel_Mansell_-_Mexican_Grand_Prix_01_%28cropped%29.jpeg) | ProtoplasmaKid | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Niki Lauda](docs/assets/images/drivers/niki-lauda.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg) | Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Nikita Mazepin](docs/assets/images/drivers/nikita-mazepin.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B0_%D0%9C%D0%B0%D0%B7%D0%B5%D0%BF%D0%B8%D0%BD_-_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8C%D1%8E_-_2019%2C_02.jpg) | Somanyhorsesru журнал | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
-| [Nikola Tsolov](docs/assets/images/drivers/nikola-tsolov.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%A6%D0%BE%D0%BB%D0%BE%D0%B2_-_%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0_%28Nikola_Tsolov%29_%28cropped%29_%28cropped%29.jpg) | ClubS1Video | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | [Nino Farina](docs/assets/images/drivers/nino-farina.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giuseppe_Farina_-_El_Gr%C3%A1fico_1750.jpg) | El Gráfico | Public domain |
 | [Nino Vaccarella](docs/assets/images/drivers/nino-vaccarella.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vaccarella%2C_Nino_1972-07-07.jpg) | Spurzem, Fotograf: Lothar Spurzem | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) |
 | [Norberto Fontana](docs/assets/images/drivers/norberto-fontana.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/norberto-fontana/) | — | Unverified |
@@ -822,7 +793,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Piers Courage](docs/assets/images/drivers/piers-courage.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piers_Courage_1968_N%C3%BCrburgring.JPG) | Raimund Kommer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Pietro Fittipaldi](docs/assets/images/drivers/pietro-fittipaldi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Fittipaldi_Stock_Car_2021.png) | Stock Car | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | [Rafael Câmara](docs/assets/images/drivers/rafael-camara.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rafael_C%C3%A2mara_in_2022.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Raffaele Marciello](docs/assets/images/drivers/raffaele-marciello.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raffaele_Marciello_2017.jpg) | Pietro.br | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Ralf Schumacher](docs/assets/images/drivers/ralf-schumacher.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ralf_Schumacher%2C_2016.png) | 9EkieraM1 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Ralph Firman](docs/assets/images/drivers/ralph-firman.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ralph_Firman_2008_Super_GT.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Raul Boesel](docs/assets/images/drivers/raul-boesel.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raul_Boesel_2007_Mil_Milhas_Brasil.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
@@ -852,8 +822,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Robert La Caze](docs/assets/images/drivers/robert-la-caze.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Robert_La_Caze.jpg) | Hubert Terrier | Fair use (non-free) |
 | [Robert Manzon](docs/assets/images/drivers/robert-manzon.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/robert-manzon/) | — | Unverified |
 | [Robert O'Brien](docs/assets/images/drivers/robert-obrien.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/robert-o-brien/) | — | Unverified |
-| [Robert Shwartzman](docs/assets/images/drivers/robert-shwartzman.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ROBERT_SHWARTZMAN_013_%2841185106000%29.jpg) | smtfhw from UK | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
-| [Robert Wickens](docs/assets/images/drivers/robert-wickens.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robert_Wickens_2011.JPG) | Henry Mineur (talk) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Roberto Bonomi](docs/assets/images/drivers/roberto-bonomi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roberto_Bonomi_-_El_Gr%C3%A1fico_1751.jpg) | El Gráfico | Public domain |
 | [Roberto Bussinello](docs/assets/images/drivers/roberto-bussinello.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/roberto-bussinello/) | — | Unverified |
 | [Roberto Guerrero](docs/assets/images/drivers/roberto-guerrero.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roberto_Guerrero_2010_Indy_500_Practice_Day_7.JPG) | Manningmbd | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
@@ -861,12 +829,10 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Roberto Merhi](docs/assets/images/drivers/roberto-merhi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Merhi_Sepang_25.jpg) | Thfeeder | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Roberto Mieres](docs/assets/images/drivers/roberto-mieres.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roberto_Mieres_-_El_Gr%C3%A1fico_1770.jpg) | El Gráfico | Public domain |
 | [Roberto Moreno](docs/assets/images/drivers/roberto-moreno.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roberto_Bud_suite_97.tif) | Cheryl Day Anderson | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| [Robin Frijns](docs/assets/images/drivers/robin-frijns.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robin_Frijns_in_2023.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Robin Montgomerie-Charrington](docs/assets/images/drivers/robin-montgomerie-charrington.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/robin-montgomerie-charrington/) | — | Unverified |
 | [Robin Widdows](docs/assets/images/drivers/robin-widdows.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robin_Widdows_1970_N%C3%BCrburgring.JPG) | Raimund Kommer | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Rodger Ward](docs/assets/images/drivers/rodger-ward.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rodger_Ward_1950.jpg) | Unknown | Public domain |
 | [Rodney Nuckey](docs/assets/images/drivers/rodney-nuckey.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/rodney-nuckey/) | — | Unverified |
-| [Rodolfo González (racing driver)](docs/assets/images/drivers/rodolfo-gonzalez.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GoPro_Grand_Prix_2015_31_-_Stierch.jpg) | Sarah Stierch | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | [Roelof Wunderink](docs/assets/images/drivers/roelof-wunderink.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Roelof_Wunderink_%281972%29.jpg) | Rob Croes for Anefo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Roger Laurent](docs/assets/images/drivers/roger-laurent.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/roger-laurent/) | — | Unverified |
 | [Roger Loyer](docs/assets/images/drivers/roger-loyer.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/roger-loyer/) | — | Unverified |
@@ -884,16 +850,13 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Rudolf Krause](docs/assets/images/drivers/rudolf-krause.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/rudolf-krause/) | — | Unverified |
 | [Rudolf Schoeller](docs/assets/images/drivers/rudolf-schoeller.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/rudolf-schoeller/) | — | Unverified |
 | [Rupert Keegan](docs/assets/images/drivers/rupert-keegan.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rupert_Keegan_leaves_the_drivers_briefing_at_the_1978_Monaco_GP_%2850047323536%29_%28cropped%29.jpg) | Original: Martin Lee from London, UK / Derivative work: Danyele | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
-| [Ryan Briscoe](docs/assets/images/drivers/ryan-briscoe.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ryan_Briscoe_-_August_2014_-_Sarah_Stierch.jpg) | SarahStierch | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | [Ryō Hirakawa](docs/assets/images/drivers/ryo-hirakawa.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_3.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Sakon Yamamoto](docs/assets/images/drivers/sakon-yamamoto.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sakon_Yamamoto_20220818.jpg) | 文部科学省 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | [Sam Hanks](docs/assets/images/drivers/sam-hanks.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sam_Hanks_USAC_circa_1957.jpg) | Trenton International Speedway | Public domain |
 | [Sam Posey](docs/assets/images/drivers/sam-posey.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Speed_tv_f1_panel_ims_stage_2006_%28cropped%29.jpg) | Rdikeman at English Wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Sam Tingle](docs/assets/images/drivers/sam-tingle.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/sam-tingle/) | — | Unverified |
 | [Satoru Nakajima](docs/assets/images/drivers/satoru-nakajima.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Satoru_Nakajima_2008_Motorsport_Japan_%28cropped%29.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
-| [Satoshi Motoyama](docs/assets/images/drivers/satoshi-motoyama.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Satoshi_Motoyama_2010_Motorsport_Japan.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Scott Speed](docs/assets/images/drivers/scott-speed.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scott_Speed_at_the_2025_Adelaide_Grand_Final_-_04.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Sean Gelael](docs/assets/images/drivers/sean-gelael.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sean_Gelael_2023_Monza.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Sebastian Vettel](docs/assets/images/drivers/sebastian-vettel.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_%28cropped%29.jpg) | Andrea Diodato | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | [Sébastien Bourdais](docs/assets/images/drivers/sebastien-bourdais.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sebastien_Bourdais_in_2021_%2851221641988%29_%28cropped%29.jpg) | Zach Catanzareti Photo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | [Sébastien Buemi](docs/assets/images/drivers/sebastien-buemi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa%2C_Brendon_Hartley_%26_Sebastien_Buemi_take_the_podium_for_2nd_in_Hypercar_at_the_2023_Le_Mans_%2853468554280%29_%28cropped%29.jpg) | Martin Lee from London, UK | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
@@ -915,7 +878,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Stirling Moss](docs/assets/images/drivers/stirling-moss.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stirling_Moss.jpg) | SAS Scandinavian Airlines | Public domain |
 | [Stoffel Vandoorne](docs/assets/images/drivers/stoffel-vandoorne.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2023-04-23_Motorsport%2C_ABB_FIA_Formula_E_World_Championship%2C_Berlin_E-Prix_2023_1DX_1774_by_Stepro_%28cropped%29.jpg) | Steffen Prößdorf | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Stuart Lewis-Evans](docs/assets/images/drivers/stuart-lewis-evans.jpg) | [Wikipedia (non-free file)](https://en.wikipedia.org/wiki/File:Stuart_Lewis-Evans_1958_Italian_Grand_Prix.jpg) | Hoch Zwei Photoagency | Fair use (non-free) |
-| [Susie Wolff](docs/assets/images/drivers/susie-wolff.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Susie_Wolff_Silverstone.jpg) | Denisruben DE | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Taki Inoue](docs/assets/images/drivers/taki-inoue.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/taki-inoue/) | — | Unverified |
 | [Takuma Sato](docs/assets/images/drivers/takuma-sato.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takuma_Sato_%282021%29.jpg) | Wolkenjaeger | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Tarso Marques](docs/assets/images/drivers/tarso-marques.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tarso_lifestyle_%2834%29.jpg) | Tarso Marques Concept | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
@@ -924,7 +886,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Teo Fabi](docs/assets/images/drivers/teo-fabi.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/teo-fabi/) | — | Unverified |
 | [Theo Fitzau](docs/assets/images/drivers/theo-fitzau.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/theo-fitzau/) | — | Unverified |
 | [Theo Helfrich](docs/assets/images/drivers/theo-helfrich.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/theo-helfrich/) | — | Unverified |
-| [Théo Pourchaire](docs/assets/images/drivers/theo-pourchaire.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pourchaire_Podium_Oschersleben_ADAC_F4_2019-2_%28cropped%29.jpg) | LoupDragon42 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Thierry Boutsen](docs/assets/images/drivers/thierry-boutsen.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thierry_Boutsen_at_the_2026_Adelaide_Motorsport_Festival_%28028A6498%29.jpg) | Yu Chu Chin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Tiago Monteiro](docs/assets/images/drivers/tiago-monteiro.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tiago_monteiro_spafrancorchamps2014_%28cropped%29.JPG) | Robk23oxf | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | [Tiff Needell](docs/assets/images/drivers/tiff-needell.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TiffNeedell.jpg) | Brian Snelson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
@@ -961,7 +922,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Vern Schuppan](docs/assets/images/drivers/vern-schuppan.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/vern-schuppan/) | — | Unverified |
 | [Vic Elford](docs/assets/images/drivers/vic-elford.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vic_Elford_Watkins_Glen_2010_%28cropped%29.jpg) | Legends Of Motorsports | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | [Vic Wilson](docs/assets/images/drivers/vic-wilson.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/vic-wilson/) | — | Unverified |
-| [Victor Martins](docs/assets/images/drivers/victor-martins.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victor_Martins_Austria_2022.jpg) | KVYTICAL | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Vincenzo Sospiri](docs/assets/images/drivers/vincenzo-sospiri.jpg) | [Formula One History](https://www.formulaonehistory.com/drivers/vincenzo-sospiri/) | — | Unverified |
 | [Vitaly Petrov](docs/assets/images/drivers/vitaly-petrov.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitaly_Petrov_2010_Malaysia_%28cropped%29.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | [Vitantonio Liuzzi](docs/assets/images/drivers/vitantonio-liuzzi.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitantonio_Liuzzi_2011_Malaysia.jpg) | Morio | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
@@ -1048,7 +1008,7 @@ Select an image name to view the copy used on the map, or open its original sour
 </details>
 
 <details>
-<summary>Team logos (150)</summary>
+<summary>Team logos (139)</summary>
 
 | Team | Original source | Author | Licence |
 | --- | --- | --- | --- |
@@ -1057,18 +1017,15 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Alfa Romeo](docs/assets/images/team-logos/alfa-romeo.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alfa_Romeo_F1_Team_Stake_Logo.svg) | Alfa Romeo - Sauber Group | Public domain |
 | [Alfa Special](docs/assets/images/team-logos/alfa-special.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alfa_Romeo_F1_Team_Stake_Logo.svg) | Alfa Romeo - Sauber Group | Public domain |
 | [AlphaTauri](docs/assets/images/team-logos/alphatauri.png) | [Worldvectorlogo](https://worldvectorlogo.com/logo/scuderia-alpha-tauri) | — | Unverified |
-| [Alpine (white variant)](docs/assets/images/team-logos/alpine-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Alpine](docs/assets/images/team-logos/alpine.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Alta](docs/assets/images/team-logos/alta.png) | [F1Technical](https://www.f1technical.net/f1db/teams/55) | — | Unverified |
 | [Amon](docs/assets/images/team-logos/amon.png) | [F1Technical](https://www.f1technical.net/f1db/teams/66) | — | Unverified |
 | [Andrea Moda](docs/assets/images/team-logos/andrea-moda.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Andrea_Moda.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Apollon](docs/assets/images/team-logos/apollon.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollon_logo.gif) | Apollon | Public domain |
 | [Arrows](docs/assets/images/team-logos/arrows.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png) | Arrows Grand Prix International | Public domain |
-| [Aston Martin (white variant)](docs/assets/images/team-logos/aston-martin-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Aston Martin](docs/assets/images/team-logos/aston-martin.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [ATS](docs/assets/images/team-logos/ats-wheels.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ATS_logo.gif) | The original uploader was Vici at Finnish Wikipedia. | Public domain |
 | [ATS](docs/assets/images/team-logos/ats.png) | [F1Technical](https://www.f1technical.net/f1db/teams/14) | — | Unverified |
-| [Audi (white variant)](docs/assets/images/team-logos/audi-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Audi](docs/assets/images/team-logos/audi.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [BAR](docs/assets/images/team-logos/bar.png) | [Seeklogo](https://seeklogo.com/vector-logo/472061/british-american-racing) | — | Unverified |
 | [Bellasi](docs/assets/images/team-logos/bellasi.png) | [F1Technical](https://www.f1technical.net/f1db/teams/15) | — | Unverified |
@@ -1081,7 +1038,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [BRM](docs/assets/images/team-logos/brm.png) | [British Racing Motors](https://www.britishracingmotors.co.uk/about-brm/) | — | Unverified |
 | [BRP](docs/assets/images/team-logos/brp.png) | [F1Technical](https://www.f1technical.net/f1db/teams/20) | — | Unverified |
 | [Bugatti](docs/assets/images/team-logos/bugatti.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bugatti_logo.svg) | Bugatti | Public domain |
-| [Cadillac (white variant)](docs/assets/images/team-logos/cadillac-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Cadillac](docs/assets/images/team-logos/cadillac.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Caterham](docs/assets/images/team-logos/caterham.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Caterham_F1_Team_logo.svg) | — | Fair use on Wikipedia |
 | [Coloni](docs/assets/images/team-logos/coloni.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coloni.png) | — | Public domain |
@@ -1098,7 +1054,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [ERA](docs/assets/images/team-logos/era.png) | [TheSportsDB](https://www.thesportsdb.com/team/151845-era) | — | Unverified |
 | [EuroBrun](docs/assets/images/team-logos/eurobrun.png) | [F1Technical](https://www.f1technical.net/f1db/teams/39) | — | Unverified |
 | [Ferguson](docs/assets/images/team-logos/ferguson.png) | [F1Technical](https://www.f1technical.net/f1db/teams/40) | — | Unverified |
-| [Ferrari (white variant)](docs/assets/images/team-logos/ferrari-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Ferrari](docs/assets/images/team-logos/ferrari.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Fittipaldi](docs/assets/images/team-logos/fittipaldi.png) | [TheSportsDB](https://www.thesportsdb.com/team/151711-fittipaldi-automotive) | — | Unverified |
 | [Fondmetal](docs/assets/images/team-logos/fondmetal.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Fondmetal.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
@@ -1108,7 +1063,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Frazer-Nash](docs/assets/images/team-logos/frazer-nash.png) | [F1Technical](https://www.f1technical.net/f1db/teams/45) | — | Unverified |
 | [Gilby](docs/assets/images/team-logos/gilby.png) | [F1Technical](https://www.f1technical.net/f1db/teams/48) | — | Unverified |
 | [Gordini](docs/assets/images/team-logos/gordini.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Logo_of_Gordini.svg) | — | Fair use on Wikipedia |
-| [Haas (white variant)](docs/assets/images/team-logos/haas-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Haas](docs/assets/images/team-logos/haas.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Hesketh](docs/assets/images/team-logos/hesketh.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hesketh.gif) | Unknown author | Public domain |
 | [Hill](docs/assets/images/team-logos/hill.png) | [F1Technical](https://www.f1technical.net/f1db/teams/51) | — | Unverified |
@@ -1138,9 +1092,7 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Marussia](docs/assets/images/team-logos/marussia.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mini_Free_Logo_Marussia.png) | MiniPictures | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | [Maserati](docs/assets/images/team-logos/maserati.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maserati_logo_2.svg) | Maserati | Public domain |
 | [Matra](docs/assets/images/team-logos/matra.png) | [F1Technical](https://www.f1technical.net/f1db/teams/78) | — | Unverified |
-| [McLaren (white variant)](docs/assets/images/team-logos/mclaren-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [McLaren](docs/assets/images/team-logos/mclaren.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
-| [Mercedes (white variant)](docs/assets/images/team-logos/mercedes-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Mercedes](docs/assets/images/team-logos/mercedes.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Midland](docs/assets/images/team-logos/midland.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Midland_F1_Racing_logo.png) | — | Fair use on Wikipedia |
 | [Minardi](docs/assets/images/team-logos/minardi.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Minardi_logo.png) | — | Fair use on Wikipedia |
@@ -1153,13 +1105,11 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Penske](docs/assets/images/team-logos/penske.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Team_Penske_logo.svg) | ™/®Penske Racing, Inc | Public domain |
 | [Porsche](docs/assets/images/team-logos/porsche.png) | [F1Technical](https://www.f1technical.net/f1db/teams/90) | — | Unverified |
 | [Prost](docs/assets/images/team-logos/prost.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prost_Grand_Prix_Formula_One_Logo.png) | https://www.freepng.es/ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| [Racing Bulls (white variant)](docs/assets/images/team-logos/racing-bulls-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Racing Bulls](docs/assets/images/team-logos/racing-bulls.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Racing Point](docs/assets/images/team-logos/racing-point.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BWT_Racing_Point_Logo.svg) | Racing Point UK Limited | Public domain |
 | [RAM](docs/assets/images/team-logos/ram.png) | [F1Technical](https://www.f1technical.net/f1db/teams/92) | — | Unverified |
 | [RB](docs/assets/images/team-logos/rb.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:VCARB_F1_logo.svg) | — | Fair use on Wikipedia |
 | [Rebaque](docs/assets/images/team-logos/rebaque.png) | [F1Technical](https://www.f1technical.net/f1db/teams/93) | — | Unverified |
-| [Red Bull (white variant)](docs/assets/images/team-logos/red-bull-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Red Bull](docs/assets/images/team-logos/red-bull.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Renault](docs/assets/images/team-logos/renault.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Renault_F1_Team_logo_2019.png) | Renault F1 Team | Public domain |
 | [Rial](docs/assets/images/team-logos/rial.png) | [TheSportsDB](https://www.thesportsdb.com/team/151693-rial-racing) | — | Unverified |
@@ -1188,7 +1138,6 @@ Select an image name to view the copy used on the map, or open its original sour
 | [Venturi](docs/assets/images/team-logos/venturi.png) | [TheSportsDB](https://www.thesportsdb.com/team/151887-venturi) | — | Unverified |
 | [Veritas](docs/assets/images/team-logos/veritas.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Veritas_logo.png) | PerOX | Public domain |
 | [Virgin](docs/assets/images/team-logos/virgin.png) | [English Wikipedia](https://en.wikipedia.org/wiki/File:Virgin_Racing_logo.png) | — | Fair use on Wikipedia |
-| [Williams (white variant)](docs/assets/images/team-logos/williams-w.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Williams](docs/assets/images/team-logos/williams.png) | [formula1.com](https://www.formula1.com/en/teams) | — | Unverified |
 | [Wolf-Williams](docs/assets/images/team-logos/wolf-williams.png) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlassian_Williams_F1_Team_logo.svg) | Atlassian Williams F1 Team | Public domain |
 | [Wolf](docs/assets/images/team-logos/wolf.png) | [F1Technical](https://www.f1technical.net/f1db/teams/11) | — | Unverified |
@@ -1387,6 +1336,6 @@ Select an image name to view the copy used on the map, or open its original sour
 <details>
 <summary>Circuit layout drawings</summary>
 
-Layout drawings come from [f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg) by ROY Jules under the [MIT licence](sources/circuit-layouts/LICENSE). The Madring drawing is [Madring Formula 1 Circuit.svg](https://commons.wikimedia.org/wiki/File:Madring_Formula_1_Circuit.svg) from Wikimedia Commons ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). Drawings were rescaled to a common frame. Lengths and turn counts come from F1DB. Corner names and circuit notes in [circuit_notes.json](sources/circuit_notes.json) summarise the linked Wikipedia articles.
+Layout drawings come from [f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg) by ROY Jules under the [MIT licence](sources/circuit-layouts/LICENSE). The Madring drawing is [Madring Formula 1 Circuit.svg](https://commons.wikimedia.org/wiki/File:Madring_Formula_1_Circuit.svg) from Wikimedia Commons ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). Each drawing is fitted to its own frame; in a Grand Prix card the layouts of one circuit share a scale set by their lap lengths, so their sizes compare. Circuits with an official track map on [formula1.com](https://www.formula1.com/en/racing/2026) (33, all from 2019 onwards) are turned to match it, older layouts of the same circuit included; the angles and source pages are in [orientation.json](sources/circuit-layouts/orientation.json). Other circuits keep the orientation of their drawing. Lengths and turn counts come from F1DB. Corner names and circuit notes in [circuit_notes.json](sources/circuit_notes.json) summarise the linked Wikipedia articles.
 
 </details>

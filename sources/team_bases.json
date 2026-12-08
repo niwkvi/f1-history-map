@@ -17,12 +17,29 @@
 "alfa-romeo": {
 "article": "Alfa Romeo in Formula One",
 "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
-"base": "Milan, Italy; (1950–1951, 1979–1985); Hinwil, Zürich, Switzerland; (2019–2023)"
+"bases": [
+{
+"place": "Milan, Italy",
+"from": 1950,
+"to": 1951
+},
+{
+"place": "Milan, Italy",
+"from": 1979,
+"to": 1985
+},
+{
+"place": "Hinwil, Zürich, Switzerland",
+"from": 2019,
+"to": 2023
+}
+]
 },
 "alfa-special": {
-"article": "Alfa Romeo in Formula One",
-"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
-"base": "Milan, Italy; (1950–1951, 1979–1985); Hinwil, Zürich, Switzerland; (2019–2023)"
+"article": null,
+"url": null,
+"base": null,
+"_": "South African special built by Peter de Klerk; no reviewed base"
 },
 "alphatauri": {
 "article": "Scuderia AlphaTauri",
@@ -57,7 +74,18 @@
 "arrows": {
 "article": "Arrows Grand Prix International",
 "url": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International",
-"base": "Milton Keynes, United Kingdom; (1977–1996); Leafield, United Kingdom; (1997–2002)"
+"bases": [
+{
+"place": "Milton Keynes, United Kingdom",
+"from": 1977,
+"to": 1996
+},
+{
+"place": "Leafield, United Kingdom",
+"from": 1997,
+"to": 2002
+}
+]
 },
 "arzani-volpini": {
 "article": "Arzani-Volpini",
@@ -72,7 +100,18 @@
 "aston-martin": {
 "article": "Aston Martin in Formula One",
 "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
-"base": "Newport Pagnell, Buckinghamshire, England; (1959–1960); Silverstone, Northamptonshire, England; (2021–present)"
+"bases": [
+{
+"place": "Newport Pagnell, Buckinghamshire, England",
+"from": 1959,
+"to": 1960
+},
+{
+"place": "Silverstone, Northamptonshire, England",
+"from": 2021,
+"to": null
+}
+]
 },
 "ats-wheels": {
 "article": "ATS Wheels",
@@ -112,7 +151,18 @@
 "benetton": {
 "article": "Benetton Formula",
 "url": "https://en.wikipedia.org/wiki/Benetton_Formula",
-"base": "Witney, England, UK; (1986–1991); Enstone, England, UK; (1992–2001)"
+"bases": [
+{
+"place": "Witney, England, UK",
+"from": 1986,
+"to": 1991
+},
+{
+"place": "Enstone, England, UK",
+"from": 1992,
+"to": 2001
+}
+]
 },
 "bmw-sauber": {
 "article": "BMW in Formula One",
@@ -132,7 +182,23 @@
 "brabham": {
 "article": "Brabham",
 "url": "https://en.wikipedia.org/wiki/Brabham",
-"base": "Weybridge, United Kingdom (1962–1977) ; Chessington, United Kingdom (1977–1989) ; Milton Keynes, United Kingdom (1990–1992)"
+"bases": [
+{
+"place": "Weybridge, United Kingdom",
+"from": 1962,
+"to": 1977
+},
+{
+"place": "Chessington, United Kingdom",
+"from": 1977,
+"to": 1989
+},
+{
+"place": "Milton Keynes, United Kingdom",
+"from": 1990,
+"to": 1992
+}
+]
 },
 "brawn": {
 "article": "Brawn GP",
@@ -302,7 +368,18 @@
 "fittipaldi": {
 "article": "Fittipaldi Automotive",
 "url": "https://en.wikipedia.org/wiki/Fittipaldi_Automotive",
-"base": "São Paulo, Brazil (1975–1977) and Reading, Berkshire, UK (1977–1982)"
+"bases": [
+{
+"place": "São Paulo, Brazil",
+"from": 1975,
+"to": 1977
+},
+{
+"place": "Reading, Berkshire, UK",
+"from": 1977,
+"to": 1982
+}
+]
 },
 "fondmetal": {
 "article": "Fondmetal",
@@ -547,7 +624,18 @@
 "marussia": {
 "article": "Marussia F1",
 "url": "https://en.wikipedia.org/wiki/Marussia_F1",
-"base": "Banbury, Oxfordshire, United Kingdom; (2012–2014); Dinnington, South Yorkshire, United Kingdom; (2015)"
+"bases": [
+{
+"place": "Banbury, Oxfordshire, United Kingdom",
+"from": 2012,
+"to": 2014
+},
+{
+"place": "Dinnington, South Yorkshire, United Kingdom",
+"from": 2015,
+"to": 2015
+}
+]
 },
 "maserati": {
 "article": "Maserati",
@@ -572,7 +660,18 @@
 "mercedes": {
 "article": "Mercedes-Benz in Formula One",
 "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
-"base": "Stuttgart, Baden-Württemberg, Germany (1954–1955); Brackley, England (2010–present)"
+"bases": [
+{
+"place": "Stuttgart, Baden-Württemberg, Germany",
+"from": 1954,
+"to": 1955
+},
+{
+"place": "Brackley, England",
+"from": 2010,
+"to": null
+}
+]
 },
 "merzario": {
 "article": "Merzario",
@@ -727,7 +826,23 @@
 "renault": {
 "article": "Renault in Formula One",
 "url": "https://en.wikipedia.org/wiki/Renault_in_Formula_One",
-"base": "Viry-Châtillon, Essonne, France (1977–1985); Enstone, Oxfordshire, England, UK (2002–2011, 2016–2020)"
+"bases": [
+{
+"place": "Viry-Châtillon, Essonne, France",
+"from": 1977,
+"to": 1985
+},
+{
+"place": "Enstone, Oxfordshire, England, UK",
+"from": 2002,
+"to": 2011
+},
+{
+"place": "Enstone, Oxfordshire, England, UK",
+"from": 2016,
+"to": 2020
+}
+]
 },
 "rial": {
 "article": "Rial Racing",
