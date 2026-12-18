@@ -1339,3 +1339,7 @@ Select an image name to view the copy used on the map, or open its original sour
 Layout drawings come from [f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg) by ROY Jules under the [MIT licence](sources/circuit-layouts/LICENSE). The Madring drawing is [Madring Formula 1 Circuit.svg](https://commons.wikimedia.org/wiki/File:Madring_Formula_1_Circuit.svg) from Wikimedia Commons ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). Each drawing is fitted to its own frame; in a Grand Prix card the layouts of one circuit share a scale set by their lap lengths, so their sizes compare. Circuits with an official track map on [formula1.com](https://www.formula1.com/en/racing/2026) (33, all from 2019 onwards) are turned to match it, older layouts of the same circuit included; the angles and source pages are in [orientation.json](sources/circuit-layouts/orientation.json). Other circuits keep the orientation of their drawing. Lengths and turn counts come from F1DB. Corner names and circuit notes in [circuit_notes.json](sources/circuit_notes.json) summarise the linked Wikipedia articles.
 
 </details>
+
+## Author
+
+- Natalya Inichkina
