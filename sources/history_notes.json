@@ -844,13 +844,18 @@
     {
       "y": 2026,
       "t": "2026 Monaco Grand Prix",
-      "h": "Monaco result goes to appeal",
+      "h": "Monaco podium restored on appeal",
       "sources": [
         [
           "Wikipedia",
           "https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix"
+        ],
+        [
+          "RaceFans: Court of Appeal ruling",
+          "https://www.racefans.net/2026/09/04/hadjar-regains-monaco-gp-podium-as-fia-court-of-appeal-reinstates-gasly-penalties/"
         ]
-      ]
+      ],
+      "s": "The stewards first gave Pierre Gasly two five-second penalties for pit-lane speeding, dropping him from third to seventh, then cancelled them after Formula One Management admitted an error in measuring the speed limit. McLaren and Red Bull appealed. In September the FIA International Court of Appeal reinstated the penalties, returning third place to Isack Hadjar."
     },
     {
       "y": 1978,
@@ -2582,19 +2587,19 @@
       "raceId": 1172,
       "placement": "standings",
       "t": "Abu Dhabi: Norris penalty changes third place",
-      "s": "Lando Norris crossed the line fourth but dropped to fifth after a five-second penalty for leaving the track and gaining an advantage while defending against George Russell. The penalty cost McLaren two points: Red Bull finished third on 485, ahead of McLaren on 484. Without the penalty, McLaren would have had 486. The FIA classification records McLaren’s notice of intention to appeal. The standings shown include the penalty and may change if it is overturned.",
+      "s": "Lando Norris crossed the line fourth but dropped to fifth after a five-second penalty for leaving the track and gaining an advantage while defending against George Russell. The penalty cost McLaren two points: Red Bull finished third on 485, ahead of McLaren on 484. Without the penalty, McLaren would have had 486. McLaren asked the stewards to review the penalty with onboard footage they had not seen. At a hearing on 11 December they accepted the footage as new and relevant but not significant, and turned the request down, so the penalty and the standings stand.",
       "sources": [
         [
           "FIA: stewards’ decision",
           "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf"
         ],
         [
-          "FIA: classification and appeal notice",
-          "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf"
-        ],
-        [
           "Formula 1: constructors’ standings",
           "https://www.formula1.com/en/results/2026/team"
+        ],
+        [
+          "Formula 1: right of review verdict",
+          "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD"
         ]
       ]
     }
